@@ -13,21 +13,9 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇮🇳 印度 (India) 02 - xiaoyu
-  server: 147.93.171.8
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
-  tls: true
-  servername: 147-93-171-8.sslip.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vpn-live
     headers:
-      Host: 147-93-171-8.sslip.io
-- name: 🇮🇳 印度 (India) 03 - xiaoyu
+      Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 02 - xiaoyu
   server: 178.212.35.198
   port: 443
   udp: true
@@ -39,7 +27,44 @@ proxies:
     short-id: 6bdc8320
   servername: www.cloudflare.com
   client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 03 - xiaoyu
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: in-152.67.8.205-0200
 - name: 🇮🇳 印度 (India) 04 - xiaoyu
+  server: 185.67.126.88
+  port: 443
+  udp: true
+  type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  tls: true
+  servername: kuruish.org
+  skip-cert-verify: false
+- name: 🇮🇳 印度 (India) 05 - xiaoyu
+  server: 147.93.171.8
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
+  tls: true
+  servername: 147-93-171-8.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vpn-live
+    headers:
+      Host: 147-93-171-8.sslip.io
+- name: 🇮🇳 印度 (India) 06 - xiaoyu
   server: 13.140.74.242
   port: 443
   udp: true
@@ -54,19 +79,6 @@ proxies:
     path: /0175469f14317d82
     headers:
       Host: xray-dmr3b3hy-calm-maple-7.cloady.io
-- name: 🇮🇳 印度 (India) 05 - xiaoyu
-  server: 152.67.8.205
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: in-152.67.8.205-0250
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +89,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaoyu
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
+  - 🇮🇳 印度 (India) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,5 +100,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaoyu
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
+  - 🇮🇳 印度 (India) 06 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -11,31 +11,15 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
-      "server": "147.93.171.8",
-      "server_port": 8443,
-      "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
-      "tls": {
-        "enabled": true,
-        "server_name": "147-93-171-8.sslip.io",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vpn-live",
+        "path": "/vless",
         "headers": {
-          "Host": "147-93-171-8.sslip.io"
+          "Host": "13.140.56.100"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
+      "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
       "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
@@ -54,8 +38,61 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0200"
+        }
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
+      "server": "185.67.126.88",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
+      "server": "147.93.171.8",
+      "server_port": 8443,
+      "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a",
+      "tls": {
+        "enabled": true,
+        "server_name": "147-93-171-8.sslip.io",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vpn-live",
+        "headers": {
+          "Host": "147-93-171-8.sslip.io"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 06 - xiaoyu",
       "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "06a5afa1-2bbc-a5d1-1770-becd1089c636",
@@ -77,21 +114,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "in-152.67.8.205-0250"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -100,7 +122,8 @@
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
         "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu"
+        "🇮🇳 印度 (India) 05 - xiaoyu",
+        "🇮🇳 印度 (India) 06 - xiaoyu"
       ]
     },
     {
@@ -111,7 +134,8 @@
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
         "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu"
+        "🇮🇳 印度 (India) 05 - xiaoyu",
+        "🇮🇳 印度 (India) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

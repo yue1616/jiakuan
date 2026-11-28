@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaoyu
-  server: 31.76.21.252
+  server: 83.143.112.79
   port: 443
   udp: true
   type: vless
@@ -13,35 +13,11 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
-    short-id: 190004e1840538bf
-  servername: lesson5.schoolpizorbz.xyz
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
-  server: 2.27.122.255
-  port: 443
-  udp: true
-  type: vless
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-  servername: sun9-37.userapi.com
-  client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
-  server: 65.109.171.194
-  port: 443
-  udp: true
-  type: vless
-  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
-  flow: xtls-rprx-vision
-  tls: true
-  servername: mail1.besttotaldns.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   server: 31.76.8.195
   port: 443
   udp: true
@@ -54,7 +30,57 @@ proxies:
     short-id: ae3cdc4eca7374a8
   servername: lesson12.schoolpizorbz.xyz
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
+  server: 201.58.176.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
+  server: 48.102.138.212
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU
+    short-id: 68bf8009e520f8da
+  servername: lesson13.schoolpizorbz.xyz
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  server: 65.109.171.194
+  port: 443
+  udp: true
+  type: vless
+  uuid: da14e323-6af7-406f-a5c2-1eb7975ada8b
+  flow: xtls-rprx-vision
+  tls: true
+  servername: mail1.besttotaldns.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaoyu
+  server: 31.76.21.252
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik
+    short-id: 190004e1840538bf
+  servername: lesson5.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
   server: 94.183.164.119
   port: 24433
   udp: true
@@ -62,6 +88,28 @@ proxies:
   password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   sni: 94.183.164.119
   skip-cert-verify: true
+- name: 🇫🇮 芬兰 (Finland) 08 - xiaoyu
+  server: 2.27.122.255
+  port: 443
+  udp: true
+  type: vless
+  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
+    short-id: d52d3ecf49447c2a
+  servername: sun9-37.userapi.com
+  client-fingerprint: qq
+- name: 🇫🇮 芬兰 (Finland) 09 - xiaoyu
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -72,6 +120,10 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 06 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 07 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 08 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,5 +134,9 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 03 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 06 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 07 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 08 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 09 - xiaoyu
 rules:
 - MATCH,PROXIES

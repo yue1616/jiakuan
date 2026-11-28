@@ -4,26 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaoyu",
-      "server": "147.78.1.170",
-      "server_port": 16670,
-      "method": "aes-128-gcm",
-      "password": "x4The06KGvUxCwzGHfyc061zlpsUXtvg"
+      "type": "vless",
+      "tag": "🇻🇳 越南 (Vietnam) 01 - xiaoyu",
+      "server": "150.95.109.109",
+      "server_port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 墨西哥 (Mexico) 01 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
