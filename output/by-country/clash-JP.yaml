@@ -12,62 +12,140 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
 - name: 🇯🇵 日本 (Japan) 02 - xiaoyu
-  server: 168.138.205.100
-  port: 53758
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-- name: 🇯🇵 日本 (Japan) 03 - xiaoyu
-  server: 8.216.9.42
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 04 - xiaoyu
-  server: 8.216.6.19
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 05 - xiaoyu
-  server: 8.216.3.160
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 06 - xiaoyu
-  server: 8.216.9.15
-  port: 5555
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-- name: 🇯🇵 日本 (Japan) 07 - xiaoyu
   server: 149.22.87.204
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-- name: 🇯🇵 日本 (Japan) 08 - xiaoyu
+- name: 🇯🇵 日本 (Japan) 03 - xiaoyu
+  server: 149.22.87.241
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇯🇵 日本 (Japan) 04 - xiaoyu
+  server: 47.91.15.111
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 05 - xiaoyu
+  server: 47.245.42.226
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 06 - xiaoyu
   server: 8.216.9.151
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
+- name: 🇯🇵 日本 (Japan) 07 - xiaoyu
+  server: 47.74.27.11
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 08 - xiaoyu
+  server: 8.216.8.185
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
 - name: 🇯🇵 日本 (Japan) 09 - xiaoyu
-  server: 8.216.9.217
+  server: 8.216.17.52
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
 - name: 🇯🇵 日本 (Japan) 10 - xiaoyu
+  server: 47.91.31.150
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 11 - xiaoyu
+  server: 47.74.0.207
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 12 - xiaoyu
+  server: jpa.123069.xyz
+  port: 53758
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+- name: 🇯🇵 日本 (Japan) 13 - xiaoyu
+  server: 8.216.4.146
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 14 - xiaoyu
+  server: 8.211.129.80
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 15 - xiaoyu
+  server: 8.216.17.86
+  port: 6666
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 16 - xiaoyu
+  server: 8.216.9.42
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 17 - xiaoyu
+  server: 8.216.4.158
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 18 - xiaoyu
+  server: 47.74.49.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 19 - xiaoyu
+  server: 8.216.8.0
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 (Japan) 20 - xiaoyu
+  server: 193.123.160.109
+  port: 8443
+  udp: true
+  type: trojan
+  password: F3NzMNuYnG7akU2mSlBY
+  sni: 193.123.160.109
+  skip-cert-verify: true
+- name: 🇯🇵 日本 (Japan) 21 - xiaoyu
   server: 158.101.151.157
   port: 443
   udp: true
@@ -80,105 +158,15 @@ proxies:
     short-id: 684c7531e599dec0
   servername: www.microsoft.com
   client-fingerprint: ''
-- name: 🇯🇵 日本 (Japan) 11 - xiaoyu
+- name: 🇯🇵 日本 (Japan) 22 - xiaoyu
   server: 43.130.234.128
   port: 8443
   udp: true
   type: hysteria2
   password: Yuike2026cat
   sni: 43-130-234-128.sslip.io
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 12 - xiaoyu
-  server: 172.237.14.205
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4796e022-f377-4a97-bc03-fbf525d7913c
-  tls: true
-  reality-opts:
-    public-key: dllB1KTn7oiEqa6OlmZl-j2kF5GN9bAQeoBinYV2cUQ
-    short-id: da26e5a2
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 13 - xiaoyu
-  server: 139.162.91.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: 911dce8c-a2d7-4267-acb4-1dec7cc360c4
-  tls: true
-  reality-opts:
-    public-key: s73obybmPs4rzBkigf3zyIwAJWbRUnhPk3m6keetT3c
-    short-id: d1244137
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 14 - xiaoyu
-  server: 172.237.27.143
-  port: 443
-  udp: true
-  type: vless
-  uuid: f17019c8-b994-4913-b6f6-a443786349c9
-  tls: true
-  reality-opts:
-    public-key: 9CQoJIcxVVzF6ByYdoWAV80kjWNwsoyv_3Sii1bc-UI
-    short-id: 27bb3638
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 15 - xiaoyu
-  server: 172.105.197.24
-  port: 443
-  udp: true
-  type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  tls: true
-  reality-opts:
-    public-key: EfNOl6-YAuW-WSg7Op-1YOqKZV9emIuLwH8YPhzc7ms
-    short-id: 772bef67
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- name: 🇯🇵 日本 (Japan) 16 - xiaoyu
-  server: 104.21.34.106
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🇯🇵 日本 (Japan) 17 - xiaoyu
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: 8.211.175.236
-  skip-cert-verify: true
-- name: 🇯🇵 日本 (Japan) 18 - xiaoyu
+- name: 🇯🇵 日本 (Japan) 23 - xiaoyu
   server: 168.138.43.75
   port: 80
   udp: true
@@ -190,7 +178,59 @@ proxies:
   ws-opts:
     path: /cctv13.m3u8
     headers:
-      Host: None
+      Host: jp01.a0a.xyz
+- name: 🇯🇵 日本 (Japan) 24 - xiaoyu
+  server: 172.105.203.15
+  port: 443
+  udp: true
+  type: vless
+  uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
+  tls: true
+  reality-opts:
+    public-key: HyAx05nhCz5mXxVxWXU1TrWRKdpYE0MHF4-V-LtyhTA
+    short-id: 0784b134
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- name: 🇯🇵 日本 (Japan) 25 - xiaoyu
+  server: 188.114.98.0
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇯🇵 日本 (Japan) 26 - xiaoyu
+  server: 43.130.234.128
+  port: 443
+  udp: true
+  type: vless
+  uuid: a2d4ddd8-4d3f-49f5-b78b-bdb3eebab9a6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DLYP4CSy4Ey15aYSzcYdwfW4XIuiw3_DuKunNLEDgS4
+  servername: www.microsoft.com
+  client-fingerprint: firefox
+- name: 🇯🇵 日本 (Japan) 27 - xiaoyu
+  server: 8.211.175.236
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  sni: 8.211.175.236
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -214,6 +254,15 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 16 - xiaoyu
   - 🇯🇵 日本 (Japan) 17 - xiaoyu
   - 🇯🇵 日本 (Japan) 18 - xiaoyu
+  - 🇯🇵 日本 (Japan) 19 - xiaoyu
+  - 🇯🇵 日本 (Japan) 20 - xiaoyu
+  - 🇯🇵 日本 (Japan) 21 - xiaoyu
+  - 🇯🇵 日本 (Japan) 22 - xiaoyu
+  - 🇯🇵 日本 (Japan) 23 - xiaoyu
+  - 🇯🇵 日本 (Japan) 24 - xiaoyu
+  - 🇯🇵 日本 (Japan) 25 - xiaoyu
+  - 🇯🇵 日本 (Japan) 26 - xiaoyu
+  - 🇯🇵 日本 (Japan) 27 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -237,5 +286,14 @@ proxy-groups:
   - 🇯🇵 日本 (Japan) 16 - xiaoyu
   - 🇯🇵 日本 (Japan) 17 - xiaoyu
   - 🇯🇵 日本 (Japan) 18 - xiaoyu
+  - 🇯🇵 日本 (Japan) 19 - xiaoyu
+  - 🇯🇵 日本 (Japan) 20 - xiaoyu
+  - 🇯🇵 日本 (Japan) 21 - xiaoyu
+  - 🇯🇵 日本 (Japan) 22 - xiaoyu
+  - 🇯🇵 日本 (Japan) 23 - xiaoyu
+  - 🇯🇵 日本 (Japan) 24 - xiaoyu
+  - 🇯🇵 日本 (Japan) 25 - xiaoyu
+  - 🇯🇵 日本 (Japan) 26 - xiaoyu
+  - 🇯🇵 日本 (Japan) 27 - xiaoyu
 rules:
 - MATCH,PROXIES
