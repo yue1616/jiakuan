@@ -5,41 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaoyu
-  server: 89.167.80.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
-- name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
-  server: 83.143.112.79
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
-    short-id: c9899c71959d69e4
-  servername: lesson10.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
-  server: 201.58.176.19
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
-    short-id: 06df4d3e93672c24
-  servername: lesson9.schoolpizorbz.xyz
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   server: 31.77.17.137
   port: 443
   udp: true
@@ -52,8 +17,8 @@ proxies:
     short-id: 32772060abd44e31
   servername: lesson6.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
-  server: 31.76.8.195
+- name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
+  server: 201.58.176.19
   port: 443
   udp: true
   type: vless
@@ -61,11 +26,24 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
-    short-id: ae3cdc4eca7374a8
-  servername: lesson12.schoolpizorbz.xyz
+    public-key: LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8
+    short-id: 06df4d3e93672c24
+  servername: lesson9.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
+  server: 83.143.112.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA
+    short-id: c9899c71959d69e4
+  servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - xiaoyu
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   server: 2.27.122.255
   port: 443
   udp: true
@@ -78,8 +56,8 @@ proxies:
     short-id: d52d3ecf49447c2a
   servername: sun9-37.userapi.com
   client-fingerprint: qq
-- name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
-  server: fi3.nucu4ka.space
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  server: 144.31.119.115
   port: 4443
   udp: true
   type: vless
@@ -91,6 +69,28 @@ proxies:
     short-id: b6e0c5d0f2d5f45d
   servername: bobaibiba.site
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - xiaoyu
+  server: 31.76.8.195
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pFmgbfd2eUSmge-8f0dF7Yjo8OFaZWuZ3UWC7EXjwmg
+    short-id: ae3cdc4eca7374a8
+  servername: lesson12.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
