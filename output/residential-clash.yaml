@@ -4,42 +4,35 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  server: 49.254.204.133
-  port: 1774
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 1234!@#$
-- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
-  server: 47.254.170.95
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  server: 0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com
   port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
-  server: rtifgjdr.df6h451rh.xin
-  port: 443
+  type: hysteria2
+  password: 91df5a86-fcdd-11ef-94aa-f23c913c8d2b
+  sni: 0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 (Singapore) 02 (移动家宽) - xiaoyu
+  server: 217.116.172.94
+  port: 39003
   udp: true
-  type: anytls
-  password: 2902c46c8493
-  sni: docs.microsoft.com
+  type: hysteria2
+  password: 94262efe-135e-4b79-ba5a-bd8ba221e47c
+  sni: www.bing.com
   skip-cert-verify: true
-- name: 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
-  server: 94.183.234.245
+- name: 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaoyu
+  server: 130.94.95.126
   port: 443
   udp: true
   type: vless
-  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  flow: xtls-rprx-vision
+  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   tls: true
   reality-opts:
-    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-    short-id: 7f1e29593aa94ad1
-  servername: www.bing.com
+    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
+    short-id: 2da72ce6
+  servername: navi.bankrate.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -47,6 +40,14 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
+  server: quick.634570.xyz
+  port: 34567
+  udp: true
+  type: hysteria2
+  password: alvin9999.com
+  sni: quick.634570.xyz
+  skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
@@ -60,10 +61,10 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  - 🇸🇬 新加坡 (Singapore) 02 (移动家宽) - xiaoyu
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
 - name: AUTO
@@ -71,10 +72,10 @@ proxy-groups:
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
-  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
-  - 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  - 🇸🇬 新加坡 (Singapore) 02 (移动家宽) - xiaoyu
+  - 🇮🇩 印尼 (Indonesia) 03 (移动家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
 rules:

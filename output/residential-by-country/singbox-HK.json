@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
-      "type": "anytls",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+      "server": "0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com",
+      "server_port": 443,
+      "password": "91df5a86-fcdd-11ef-94aa-f23c913c8d2b",
+      "tls": {
+        "enabled": true,
+        "server_name": "0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "anytls",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
       "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
@@ -16,18 +28,34 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu",
+      "server": "quick.634570.xyz",
+      "server_port": 34567,
+      "password": "alvin9999.com",
+      "tls": {
+        "enabled": true,
+        "server_name": "quick.634570.xyz",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -16,15 +16,33 @@ proxies:
     public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
     short-id: a3a578ab
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇱 以色列 (Israel) 02 - xiaoyu
-  server: Ir.wbzo.ir
-  port: 2030
+  server: 77.90.25.145
+  port: 8449
   udp: true
-  type: vmess
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+  tls: true
+  servername: arma2ra.ru
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: Arma2ra
+- name: 🇮🇱 以色列 (Israel) 03 - xiaoyu
+  server: 170.168.12.18
+  port: 8443
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6KaiI5it7aCo_e2Be495vchptwRKXsRy9FnNr8uRlAg
+    short-id: 583da7ff2ec7efa9
+  servername: betmenvpn.store
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +50,7 @@ proxy-groups:
   - AUTO
   - 🇮🇱 以色列 (Israel) 01 - xiaoyu
   - 🇮🇱 以色列 (Israel) 02 - xiaoyu
+  - 🇮🇱 以色列 (Israel) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +58,6 @@ proxy-groups:
   proxies:
   - 🇮🇱 以色列 (Israel) 01 - xiaoyu
   - 🇮🇱 以色列 (Israel) 02 - xiaoyu
+  - 🇮🇱 以色列 (Israel) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

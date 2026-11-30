@@ -12,6 +12,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - xiaoyu
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
+  server: leviko-se3307.shopingggg.ir
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -24,29 +46,33 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
-  server: 138.199.55.230
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
+  server: 201.24.122.43
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9a3d767f-b85b-029a-819c-ae31daf2a84d
+  tls: true
+  servername: gr.convexia.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc
+- name: 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
+  server: 179.253.154.154
+  port: 443
+  udp: true
+  type: vless
+  uuid: 75fd076a-5374-466d-a41e-2c24ca577351
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 0MrhgrveImRyxFaC9Q11Mm4-oN38uFlFFt4UnmGrxRo
+    short-id: 041a595c72d82db0
+  servername: reeltiles.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -57,6 +83,19 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- name: 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
+  server: ws.dhafhdtjdti.site
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 9f749472-c636-4c5a-af51-7f8feefaac81
+  tls: true
+  servername: ws.dhafhdtjdti.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,6 +106,9 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -77,5 +119,8 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
 rules:
 - MATCH,PROXIES

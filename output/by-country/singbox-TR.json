@@ -4,22 +4,17 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
-      "server": "tr.subscriptionservice.ir",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaoyu",
-      "server": "188.132.174.62",
-      "server_port": 42238,
-      "uuid": "d63b4d0c-dbec-403a-8597-8b4ab557337d",
+      "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "be0cf7bc-496f-4032-fc2a-112c8c94ce8b",
       "transport": {
         "type": "ws",
-        "path": "/websocket"
+        "path": "/",
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        }
       }
     },
     {
@@ -27,16 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaoyu"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
-        "🇹🇷 土耳其 (Turkey) 02 - xiaoyu"
+        "🇹🇷 土耳其 (Turkey) 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
