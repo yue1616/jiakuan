@@ -4,19 +4,11 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 01 - xiaoyu",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
-    },
-    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 - xiaoyu",
       "server": "210.0.244.192",
       "server_port": 443,
-      "uuid": "e94942af-e33f-4b1b-8b36-c1a8518d71c3",
+      "uuid": "ee221c1d-fd62-4b91-992e-3ea851436eb7",
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.com",
@@ -33,27 +25,31 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "httpst.mewangcai2",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu",
       "server": "202.146.222.174",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2fwangcai2",
+        "server_name": "https://t.me/wangcai2🇨🇳",
         "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu",
+      "server": "27.124.5.86",
+      "server_port": 8388,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
     },
     {
       "type": "hysteria2",
@@ -63,44 +59,13 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/clashv8\\u0001f1e8\\u0001f1f3",
+        "server_name": "https://t.me/clashv8🇨🇳",
         "insecure": true
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu",
-      "server": "uk.fusetea.ir",
-      "server_port": 154,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
-      "server": "27.124.5.86",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "j4DddfVh3zON1s3Wfbmdn2WWhLCWAaOJyKqdeKvxh4A="
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
-      "server": "23.141.172.229",
-      "server_port": 50541,
-      "password": "ePPsH1bMFD",
-      "tls": {
-        "enabled": true,
-        "server_name": "is1-ssl.mzstatic.com",
-        "insecure": true,
-        "alpn": [
-          "h3"
-        ]
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu",
       "server": "152.32.254.68",
       "server_port": 5010,
       "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
@@ -124,10 +89,7 @@
         "🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu"
       ]
     },
     {
@@ -139,10 +101,7 @@
         "🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -28,16 +28,16 @@ proxies:
   ws-opts:
     path: /
 - name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
-  server: 151.241.19.44
-  port: 1270
+  server: 95.174.68.188
+  port: 14430
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 proxy-groups:
 - name: PROXIES
   type: select

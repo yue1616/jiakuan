@@ -4,16 +4,42 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
-  server: 188.132.174.62
-  port: 42238
+- name: 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
+  server: 49.254.204.133
+  port: 1774
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 1234!@#$
+- name: 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
+  server: rtifgjdr.df6h451rh.xin
+  port: 443
+  udp: true
+  type: anytls
+  password: 2902c46c8493
+  sni: docs.microsoft.com
+  skip-cert-verify: true
+- name: 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
+  server: 94.183.234.245
+  port: 443
   udp: true
   type: vless
-  uuid: d63b4d0c-dbec-403a-8597-8b4ab557337d
-  network: ws
-  ws-opts:
-    path: /websocket
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
+    short-id: 7f1e29593aa94ad1
+  servername: www.bing.com
+  client-fingerprint: chrome
+- name: 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
   server: 5641sdds.df6h451rh.xin
   port: 443
   udp: true
@@ -21,15 +47,7 @@ proxies:
   password: 0324fbc29561
   sni: images.ctfassets.net
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 03 (家宽) - xiaoyu
-  server: 195.133.135.238
-  port: 10086
-  udp: true
-  type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
   server: mfjh645drfj1dr6j5.df6h451rh.xin
   port: 443
   udp: true
@@ -37,32 +55,27 @@ proxies:
   password: 0324fbc29561
   sni: px.ads.linkedin.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
-  server: 211.233.33.228
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇸🇬 新加坡 (Singapore) 03 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
+  - 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇸🇬 新加坡 (Singapore) 03 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 01 (家宽) - xiaoyu
+  - 🇩🇪 德国 (Germany) 02 (移动家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
+  - 🇨🇾 塞浦路斯 (Cyprus) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 05 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
