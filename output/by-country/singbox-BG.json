@@ -4,32 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu",
-      "server": "213.183.63.60",
-      "server_port": 9061,
-      "method": "aes-256-cfb",
-      "password": "4R3hUfZ2FHhDmNcP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu",
-      "server": "213.183.63.60",
-      "server_port": 9049,
-      "method": "aes-256-cfb",
-      "password": "PRBf4BS2HvJqtWxY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu",
-      "server": "213.183.63.60",
-      "server_port": 9066,
-      "method": "aes-256-cfb",
-      "password": "2KUaE2a8NWTvuCZ3"
-    },
-    {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu",
       "server": "170.168.43.28",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -50,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu",
       "server": "195.123.226.21",
       "server_port": 443,
       "uuid": "6589c320-db68-43cd-a273-b46299bab355",
@@ -70,70 +46,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu",
-      "server": "213.183.53.49",
-      "server_port": 8465,
-      "uuid": "9708a7c5-cf08-454c-bde8-c2100d854b56",
-      "tls": {
-        "enabled": true,
-        "server_name": "packs.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
-      "server": "213.183.63.60",
-      "server_port": 9098,
-      "method": "aes-256-cfb",
-      "password": "aLpQtfEZe445QyHk"
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu",
-      "server": "37.18.15.127",
-      "server_port": 444,
-      "uuid": "7dd69047-047e-422e-a2ba-ed773c34fd1a",
-      "tls": {
-        "enabled": true,
-        "server_name": "passport.yandex.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu"
+        "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu"
       ]
     },
     {
@@ -141,13 +59,7 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu"
+        "🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

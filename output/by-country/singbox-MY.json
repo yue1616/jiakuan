@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 (Thailand) 01 - xiaoyu",
-      "server": "th-xi.giize.com",
-      "server_port": 1081,
-      "method": "chacha20-ietf-poly1305",
-      "password": "7y5p39w3q87ndmj8"
+      "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaoyu",
+      "server": "130.94.69.15",
+      "server_port": 7001,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 泰国 (Thailand) 01 - xiaoyu"
+        "🇲🇾 马来西亚 (Malaysia) 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 泰国 (Thailand) 01 - xiaoyu"
+        "🇲🇾 马来西亚 (Malaysia) 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,27 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  server: game.celvixo.ir
-  port: 2087
+  server: 212.115.103.143
+  port: 443
   udp: true
   type: vless
-  uuid: be0cf7bc-496f-4032-fc2a-112c8c94ce8b
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cp.xelzano.ir
+  uuid: 81fca083-427c-4832-b8c8-b6186ce544ee
+  tls: true
+  servername: red.sorixset.ir
+  skip-cert-verify: true
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  server: t.shadowcrow.ir
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  server: 87.107.114.105
+  port: 900
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: db2cf3e21c83483c9084b9db1bd469fb
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -4,24 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu",
-      "server": "85.237.207.221",
+      "server": "103.115.109.49",
       "server_port": 443,
-      "uuid": "b59bcb5b-5150-4c6b-9227-681886197014",
-      "flow": "xtls-rprx-vision",
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lJz7AGWUC-ZTEIJaU5y1GRrROWJ9J_VzQRyrYPmOygs",
-          "short_id": "fd2fa5e06670120b"
-        }
+        "server_name": "103.115.109.49",
+        "insecure": true
       }
     },
     {
@@ -32,7 +23,7 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-tw-002.fastervpn.world",
+        "server_name": "css.rbxcdn.com",
         "insecure": true
       }
     },
@@ -48,39 +39,13 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu",
-      "server": "sclass-c2.catcat321.com",
-      "server_port": 20096,
-      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk.catxstar.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu",
         "🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu"
       ]
     },
     {
@@ -89,9 +54,7 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu",
         "🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

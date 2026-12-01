@@ -5,26 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
-  server: 138.16.200.248
+  server: 109.248.170.119
+  port: 13447
+  udp: true
+  type: vless
+  uuid: b573cefb-7bc7-4a42-b407-b8b534e66773
+  tls: true
+  reality-opts:
+    public-key: _0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE
+    short-id: '83'
+  servername: yahoo.com
+  client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
+  server: 38.107.234.57
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
+  server: 45.8.98.88
   port: 443
   udp: true
   type: vless
-  uuid: 7961285d-ede4-4548-841f-65cb7ed37bf9
+  uuid: 403eb770-0355-4406-be4a-4f73ffc83b71
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
-    short-id: 305321c34191f1f3
-  servername: kz1.stich.my
+    public-key: XvI859cO2DN486wcoT-bEMhwyzxfKdjTeilWGt3oiSc
+    short-id: e76f536369f582ce
+  servername: stats.vk-portal.net
   client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
-  server: n51.neproxy.net
-  port: 443
-  udp: true
-  type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  sni: n51.neproxy.net
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -32,6 +48,7 @@ proxy-groups:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -39,5 +56,6 @@ proxy-groups:
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
 rules:
 - MATCH,PROXIES
