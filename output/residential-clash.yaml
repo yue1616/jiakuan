@@ -12,36 +12,17 @@ proxies:
   password: 5DBEA857D0AAD6AF2D056DC38500E67E
   sni: a7x2a06a22.boredgamings.xyz
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  server: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 40639730-e027-11ea-87ad-f23c913c8d2b
-  sni: e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu
-  server: 47.254.170.95
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

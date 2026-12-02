@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 01 - xiaoyu",
-      "server": "187.127.191.9",
+      "server": "india.fastdbn.com",
       "server_port": 8443,
       "uuid": "e3b4183a-a631-4afa-ba34-e092ed662b6c",
       "tls": {
@@ -14,7 +14,7 @@
         "server_name": "ftp.debian.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "qq"
         },
         "reality": {
           "enabled": true,
@@ -30,6 +30,20 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "13.140.56.100"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -49,34 +63,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
-      "server": "185.67.126.88",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
-      "server": "178.212.35.198",
+      "server": "in.smrtai.top",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -84,7 +72,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -95,7 +83,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 (India) 06 - xiaoyu",
+      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
       "server": "13.140.74.242",
       "server_port": 443,
       "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
@@ -117,33 +105,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 07 - xiaoyu",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "in-152.67.8.205-0179"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 08 - xiaoyu",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -152,10 +113,7 @@
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
         "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu",
-        "🇮🇳 印度 (India) 06 - xiaoyu",
-        "🇮🇳 印度 (India) 07 - xiaoyu",
-        "🇮🇳 印度 (India) 08 - xiaoyu"
+        "🇮🇳 印度 (India) 05 - xiaoyu"
       ]
     },
     {
@@ -166,10 +124,7 @@
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
         "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu",
-        "🇮🇳 印度 (India) 06 - xiaoyu",
-        "🇮🇳 印度 (India) 07 - xiaoyu",
-        "🇮🇳 印度 (India) 08 - xiaoyu"
+        "🇮🇳 印度 (India) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

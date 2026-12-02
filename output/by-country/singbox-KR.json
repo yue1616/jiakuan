@@ -12,36 +12,55 @@
       "security": "auto"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇰🇷 韩国 (South Korea) 02 - xiaoyu",
-      "server": "49.254.204.133",
-      "server_port": 1774,
-      "method": "aes-256-cfb",
-      "password": "1234!@#$"
-    },
-    {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 (South Korea) 03 - xiaoyu",
+      "tag": "🇰🇷 韩国 (South Korea) 02 - xiaoyu",
       "server": "146.56.112.110",
       "server_port": 8888,
       "uuid": "e7c302f3-90d6-42dd-9d7d-94a3683a3707",
       "security": "auto"
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 03 - xiaoyu",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇰🇷 韩国 (South Korea) 04 - xiaoyu",
-      "server": "132.226.226.189",
-      "server_port": 50160,
-      "password": "1671a252e2a97dc2bda4e515475931da",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 (South Korea) 05 - xiaoyu",
+      "server": "151.245.106.49",
+      "server_port": 2053,
+      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
       "tls": {
         "enabled": true,
-        "server_name": "132.226.226.189",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
+          "short_id": "c78cf8492031bfb0"
+        }
       }
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 05 - xiaoyu",
+      "tag": "🇰🇷 韩国 (South Korea) 06 - xiaoyu",
       "server": "152.70.237.123",
       "server_port": 2053,
       "password": "maintell",
@@ -53,82 +72,26 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 06 - xiaoyu",
-      "server": "193.122.106.29",
-      "server_port": 20000,
-      "password": "C0DD7bgChaltqnh/T2az6ijM",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy2-kr.whuiy.xyz",
-        "insecure": false
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "C0DD7bgChaltqnh/T2az6ijM"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇰🇷 韩国 (South Korea) 07 - xiaoyu",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇰🇷 韩国 (South Korea) 08 - xiaoyu",
       "server": "152.67.200.82",
       "server_port": 50160,
       "password": "3d7634af8cb2c6cb4bac1c0efad8b43d",
       "tls": {
         "enabled": true,
-        "server_name": "css.rbxcdn.com",
+        "server_name": "speedtest.tinkoff.ru",
         "insecure": true
       }
     },
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 09 - xiaoyu",
-      "server": "151.245.106.49",
-      "server_port": 2053,
-      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 (South Korea) 08 - xiaoyu",
+      "server": "132.226.226.189",
+      "server_port": 50160,
+      "password": "1671a252e2a97dc2bda4e515475931da",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
-          "short_id": "c78cf8492031bfb0"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 (South Korea) 10 - xiaoyu",
-      "server": "8.220.198.29",
-      "server_port": 443,
-      "uuid": "91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4",
-          "short_id": "ad9e6079"
-        }
+        "server_name": "off",
+        "insecure": true
       }
     },
     {
@@ -143,9 +106,7 @@
         "🇰🇷 韩国 (South Korea) 05 - xiaoyu",
         "🇰🇷 韩国 (South Korea) 06 - xiaoyu",
         "🇰🇷 韩国 (South Korea) 07 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 08 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 09 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 10 - xiaoyu"
+        "🇰🇷 韩国 (South Korea) 08 - xiaoyu"
       ]
     },
     {
@@ -159,9 +120,7 @@
         "🇰🇷 韩国 (South Korea) 05 - xiaoyu",
         "🇰🇷 韩国 (South Korea) 06 - xiaoyu",
         "🇰🇷 韩国 (South Korea) 07 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 08 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 09 - xiaoyu",
-        "🇰🇷 韩国 (South Korea) 10 - xiaoyu"
+        "🇰🇷 韩国 (South Korea) 08 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

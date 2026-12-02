@@ -20,61 +20,19 @@ proxies:
   password: N7j3pdTYkKmsy8CR
 - name: 🇵🇱 波兰 (Poland) 03 - xiaoyu
   server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
+  server: 217.30.10.44
   port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
-  server: 201.58.178.236
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
-    short-id: d14566fcec627162
-  servername: lesson1.schoolpizorbz.xyz
-  client-fingerprint: random
 - name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
-  server: 45.194.66.177
-  port: 443
-  udp: true
-  type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
-  server: 177.202.76.30
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
-    short-id: d52f9a703c9bf2d9
-  servername: lesson14.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
-  server: 201.58.178.207
-  port: 443
-  udp: true
-  type: vless
-  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
-    short-id: fd417540c0fab072
-  servername: lesson2.schoolpizorbz.xyz
-  client-fingerprint: random
-- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
   server: 201.58.180.66
   port: 443
   udp: true
@@ -87,7 +45,30 @@ proxies:
     short-id: fda0df7561508080
   servername: lesson3.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
+  server: 45.194.66.177
+  port: 443
+  udp: true
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
+  server: 201.58.178.197
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
+    short-id: 0df067145606c0b0
+  servername: lesson4.schoolpizorbz.xyz
+  client-fingerprint: ios
+- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
   server: 85.117.240.238
   port: 443
   udp: true
@@ -100,20 +81,8 @@ proxies:
     short-id: 9735c9b8cc6b0277
   servername: 0d0f87t.pl9.h1clayd.click
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 11 - xiaoyu
-  server: 48.102.174.147
+- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
+  server: 201.58.178.207
   port: 443
   udp: true
   type: vless
@@ -121,10 +90,36 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
-    short-id: 4e1a1a1c3d18869e
-  servername: lesson15.schoolpizorbz.xyz
+    public-key: S8sWDQftwzUiNredawkRmbDxar70w2uX3y1EJISvQBo
+    short-id: fd417540c0fab072
+  servername: lesson2.schoolpizorbz.xyz
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
+  server: 177.202.76.30
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: G465rpA3czwxSTrjkcl0KK6HohO5G8do2MxjcRbULSA
+    short-id: d52f9a703c9bf2d9
+  servername: lesson14.schoolpizorbz.xyz
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 11 - xiaoyu
+  server: 201.58.178.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s
+    short-id: d14566fcec627162
+  servername: lesson1.schoolpizorbz.xyz
+  client-fingerprint: random
 - name: 🇵🇱 波兰 (Poland) 12 - xiaoyu
   server: 191.217.253.12
   port: 443
@@ -139,7 +134,19 @@ proxies:
   servername: 191.217.253.12
   client-fingerprint: chrome
 - name: 🇵🇱 波兰 (Poland) 13 - xiaoyu
-  server: 201.58.178.197
+  server: 6bab49t.pl4.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  tls: true
+  reality-opts:
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇵🇱 波兰 (Poland) 14 - xiaoyu
+  server: leviko-pl1122.shopingggg.ir
   port: 443
   udp: true
   type: vless
@@ -147,24 +154,24 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: EUuZAVtneL8O7MgjETmHvOyInaxqJu2RD6hiFQdDPwk
-    short-id: 0df067145606c0b0
-  servername: lesson4.schoolpizorbz.xyz
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 14 - xiaoyu
-  server: 82.118.22.161
+    public-key: Wpmzv6fsZD7Lgbxtad3Of-XEl6T2qnjq_GDLCh6eOAg
+    short-id: 4e1a1a1c3d18869e
+  servername: lesson15.schoolpizorbz.xyz
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 15 - xiaoyu
+  server: 144.31.171.12
   port: 443
   udp: true
   type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  flow: xtls-rprx-vision
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
   tls: true
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 15 - xiaoyu
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 16 - xiaoyu
   server: 150.251.113.34
   port: 443
   udp: true
@@ -197,6 +204,7 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 13 - xiaoyu
   - 🇵🇱 波兰 (Poland) 14 - xiaoyu
   - 🇵🇱 波兰 (Poland) 15 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 16 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -217,5 +225,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 13 - xiaoyu
   - 🇵🇱 波兰 (Poland) 14 - xiaoyu
   - 🇵🇱 波兰 (Poland) 15 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 16 - xiaoyu
 rules:
 - MATCH,PROXIES

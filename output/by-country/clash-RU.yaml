@@ -5,37 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
-  server: 138.124.98.244
-  port: 8446
-  udp: true
-  type: vless
-  uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
-  tls: true
-  servername: arma2ra.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: arma2ra-grpc
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
-  server: 185.22.152.168
-  port: 18443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  server: 136.148.83.69
+  server: 194.87.45.100
   port: 443
   udp: true
   type: vless
-  uuid: 7dff1be7-b930-0001-a8ad-dc7850168215
+  uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
+  flow: xtls-rprx-vision
   tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+    short-id: 6ba85179
+  servername: documentary-soundtrack-2022.poiskfilma.org
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  server: 145.249.109.248
+  port: 443
+  udp: true
+  type: vless
+  uuid: 85efb161-05b3-4329-a061-4a9acf11cd0c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4
+    short-id: 29455a3a790acbd0
+  servername: mcsp.67resserv67.info
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  server: 194.26.229.207
+  port: 4100
+  udp: true
+  type: vless
+  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+  network: ws
+  ws-opts:
+    path: /v1
+    headers:
+      Host: live.ok.ru
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  server: 201.51.12.98
+  server: 200.169.179.233
   port: 443
   udp: true
   type: vless
@@ -48,51 +55,6 @@ proxies:
   grpc-opts:
     grpc-service-name: mobile.api.Event
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
-  server: 194.26.229.207
-  port: 4100
-  udp: true
-  type: vless
-  uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
-  network: ws
-  ws-opts:
-    path: /v1
-    headers:
-      Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
-  server: 201.34.129.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
   server: 147.45.175.81
   port: 443
   udp: true
@@ -101,11 +63,20 @@ proxies:
   tls: true
   servername: xssite.webredirect.org
   skip-cert-verify: false
-  client-fingerprint: safari
+  client-fingerprint: ios
   network: grpc
   grpc-opts:
     grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
+  server: 136.148.83.70
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+  skip-cert-verify: false
+- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
   server: 159.194.229.179
   port: 443
   udp: true
@@ -118,105 +89,15 @@ proxies:
     short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
-  server: 45.80.69.225
-  port: 443
-  udp: true
-  type: vless
-  uuid: 3710fcb0-c186-48dc-a75f-08b39a50579a
-  tls: true
-  servername: v3.bebepf.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-bebepf-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
-  server: 194.87.69.12
-  port: 18443
+- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
+  server: 130.49.189.158
+  port: 43558
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-- name: 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
-  server: 79.182.70.232
+  cipher: chacha20-ietf-poly1305
+  password: Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk=
+- name: 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
+  server: 164.37.224.51
   port: 443
   udp: true
   type: vless
@@ -226,20 +107,20 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
-  server: 159.194.197.39
-  port: 8443
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
+  server: 83.141.70.167
+  port: 443
   udp: true
   type: vless
-  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  flow: xtls-rprx-vision
   tls: true
-  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+  reality-opts:
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+  servername: ch.primarymaster.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -255,16 +136,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -280,15 +151,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 09 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 10 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 11 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 12 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 13 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 14 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 15 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 16 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 17 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 18 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 19 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 20 - xiaoyu
 rules:
 - MATCH,PROXIES

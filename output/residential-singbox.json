@@ -16,42 +16,18 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
-      "server": "e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com",
-      "server_port": 443,
-      "password": "40639730-e027-11ea-87ad-f23c913c8d2b",
-      "tls": {
-        "enabled": true,
-        "server_name": "e310c2d4-tpneo0-tsr0am-z93q.hk3.hyhuawei.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu",
-      "server": "47.254.170.95",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu",
-        "🇩🇪 德国 (Germany) 03 (移动家宽) - xiaoyu"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
