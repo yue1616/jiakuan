@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu
-  server: 45.207.207.25
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: gj1+XKulKV0nmw6IThckOkkJh5DSM7+C
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
   server: 201.4.100.9
   port: 443
   udp: true
@@ -24,7 +17,7 @@ proxies:
     short-id: 29ec2393169cc890
   servername: betmenvpn.store
   client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
   server: 45.145.56.134
   port: 443
   udp: true
@@ -33,7 +26,6 @@ proxies:
   tls: true
   servername: de5.omgcloud.ru
   skip-cert-verify: false
-  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: ''
@@ -44,7 +36,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -52,6 +43,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
 rules:
 - MATCH,PROXIES
