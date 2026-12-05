@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu
+  server: render.com
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
   server: 2.27.243.120
   port: 443
   udp: true
@@ -19,21 +30,6 @@ proxies:
     path: /
     headers:
       Host: ''
-- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 09fc738a-92f2-434e-897b-a07e5d1c8b06
-  tls: true
-  servername: edge-ingest.cyou
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /catalog/loyalty/watch
-    headers:
-      Host: edge-ingest.cyou
 proxy-groups:
 - name: PROXIES
   type: select

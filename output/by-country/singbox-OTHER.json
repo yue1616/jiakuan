@@ -4,25 +4,65 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaoyu",
-      "server": "104.19.33.25",
+      "server": "US032021.ssgreen.org",
       "server_port": 443,
-      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
+      "uuid": "918206e7-0429-423a-b36d-6154fb801761",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "jp3.yohototo.top",
+        "server_name": "US032021.ssgreen.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wes",
+        "headers": {
+          "Host": "US032021.ssgreen.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 02 - xiaoyu",
+      "server": "US032021.ssgreen.org",
+      "server_port": 443,
+      "uuid": "918206e7-0429-423a-b36d-6154fb801761",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "US032021.ssgreen.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wes",
+        "headers": {
+          "Host": "US032021.ssgreen.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🌐 其他地区 (Other) 03 - xiaoyu",
+      "server": "chatgpt.com",
+      "server_port": 443,
+      "uuid": "55b3fd10-3658-40a2-8951-ec90932d1d30",
+      "tls": {
+        "enabled": true,
+        "server_name": "sinavm2.soft10.ir",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "tyxyws",
+        "path": "/SiNAVM-SiNAVM-SiNAVM-SiNAVM",
         "headers": {
-          "Host": "jp3.yohototo.top"
+          "Host": "sinavm2.soft10.ir"
         }
       }
     },
@@ -31,14 +71,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🌐 其他地区 (Other) 01 - xiaoyu"
+        "🌐 其他地区 (Other) 01 - xiaoyu",
+        "🌐 其他地区 (Other) 02 - xiaoyu",
+        "🌐 其他地区 (Other) 03 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🌐 其他地区 (Other) 01 - xiaoyu"
+        "🌐 其他地区 (Other) 01 - xiaoyu",
+        "🌐 其他地区 (Other) 02 - xiaoyu",
+        "🌐 其他地区 (Other) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

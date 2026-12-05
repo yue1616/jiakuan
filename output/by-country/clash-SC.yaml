@@ -18,6 +18,19 @@ proxies:
   servername: betmenvpn.store
   client-fingerprint: firefox
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
+  server: 45.145.56.134
+  port: 443
+  udp: true
+  type: vless
+  uuid: 881ae950-6a86-491e-aa90-7087d243637c
+  tls: true
+  servername: de5.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
   server: 45.145.56.45
   port: 443
   udp: true
@@ -30,30 +43,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
-  server: 45.145.56.134
-  port: 443
-  udp: true
-  type: vless
-  uuid: 881ae950-6a86-491e-aa90-7087d243637c
-  tls: true
-  servername: de5.omgcloud.ru
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu
-  server: ea22e7t.es4.nodegate.club
-  port: 443
+  server: 179.255.176.26
+  port: 20113
   udp: true
   type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
-    short-id: efe2b02155fac1e4
-  servername: ea22e7t.es4.nodegate.club
-  client-fingerprint: chrome
+    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
+    short-id: fcfff30694e4a94b
+  servername: betmenvpn.store
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select

@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaoyu
   server: 217.30.10.44
-  port: 9071
+  port: 9063
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
+  password: aQqJbtwFGcCCaeL3
 - name: 🇵🇱 波兰 (Poland) 02 - xiaoyu
   server: 217.30.10.44
   port: 9076
@@ -27,12 +27,38 @@ proxies:
   password: N7j3pdTYkKmsy8CR
 - name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
   server: 217.30.10.44
-  port: 9052
+  port: 9071
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
+  password: mENfxTFQpRKKh4As
 - name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
+  server: 177.3.252.240
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 0067e012-5c5b-44e1-83b2-e718483837ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SL9omNDVpeF6vWnbTPI5mN6ATl1L1eiMIKYx9XF7IVI
+    short-id: a1ab5a56bccba12e
+  servername: hub.zadonat.net
+  client-fingerprint: safari
+- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
   server: 45.194.66.177
   port: 443
   udp: true
@@ -43,7 +69,7 @@ proxies:
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
   server: 191.217.253.12
   port: 443
   udp: true
@@ -56,7 +82,7 @@ proxies:
     short-id: db04ce8bdb8900f1
   servername: 191.217.253.12
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
   server: 150.251.113.34
   port: 443
   udp: true
@@ -68,6 +94,18 @@ proxies:
     public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
     short-id: 150a627d15154cf2
   servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
+  server: 150.241.87.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  servername: pl.galacticworld.online
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -81,6 +119,9 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaoyu
   - 🇵🇱 波兰 (Poland) 06 - xiaoyu
   - 🇵🇱 波兰 (Poland) 07 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 08 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 09 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,5 +134,8 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 05 - xiaoyu
   - 🇵🇱 波兰 (Poland) 06 - xiaoyu
   - 🇵🇱 波兰 (Poland) 07 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 08 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 09 - xiaoyu
+  - 🇵🇱 波兰 (Poland) 10 - xiaoyu
 rules:
 - MATCH,PROXIES
