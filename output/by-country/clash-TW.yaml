@@ -5,6 +5,22 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
+  server: 103.246.219.152
+  port: 443
+  udp: true
+  type: hysteria2
+  password: YlijfGmWucFyK7CWFSvhzNw9
+  sni: sky1.tw.fastline0927.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -13,26 +29,13 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
-  server: 103.246.219.152
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg
-    short-id: 5524f861c3b5d537
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
   server: vpn-tw-002.fastervpn.world
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: www.bing.com
+  sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -42,6 +45,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -50,5 +54,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
 rules:
 - MATCH,PROXIES

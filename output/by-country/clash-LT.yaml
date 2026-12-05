@@ -20,18 +20,24 @@ proxies:
   password: qYEN5HX4JKeVCdEC
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
   server: 195.238.126.20
-  port: 9068
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: y9VURyNzJWNRYEGQ
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  server: 195.238.126.20
-  port: 9001
+  server: lt.glassgrove.cloud
+  port: 443
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
+  type: vless
+  uuid: bb91dcce-035d-4759-b2d5-bd5bd63a283c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
+    short-id: a1ab5a56bcca15
+  servername: lt.glassgrove.cloud
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
