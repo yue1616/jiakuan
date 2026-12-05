@@ -5,19 +5,25 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  server: trtn.fusetea.ir
-  port: 4050
+  server: 188.132.174.237
+  port: 44309
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: BnKDYrVWkGnkztVfjaeFt8VGjCV2238Z
+  type: vless
+  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  server: tr.subscriptionservice.ir
+  server: 107.181.155.208
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+  server: tr.subscriptionservice.ir
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +31,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +39,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -5,27 +5,48 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu
-  server: render.com
-  port: 2095
+  server: 2.27.243.120
+  port: 443
   udp: true
   type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  tls: true
+  servername: germanyhetz.onlineblog.ir
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: httpupgrade
   httpupgrade-opts:
     path: /
     headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
+      Host: ''
+- name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
+  server: 185.178.208.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 09fc738a-92f2-434e-897b-a07e5d1c8b06
+  tls: true
+  servername: edge-ingest.cyou
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /catalog/loyalty/watch
+    headers:
+      Host: edge-ingest.cyou
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
 rules:
 - MATCH,PROXIES

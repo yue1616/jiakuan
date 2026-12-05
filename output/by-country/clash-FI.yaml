@@ -18,6 +18,19 @@ proxies:
   servername: bobaibiba.site
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
+  server: 178.214.125.4
+  port: 443
+  udp: true
+  type: vless
+  uuid: 07162b3c-a9eb-4c05-8838-c2dd404bb274
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: ZxCwJxbsZWJYYCPzeWj7_fxJMVhwh4XGfpvjmEIQjHY
+    short-id: 6172ba9cffe9c22f
+  servername: 7k2mx9qvwp.mail.ru
+  client-fingerprint: ios
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
   server: 45.144.234.157
   port: 14430
   udp: true
@@ -26,7 +39,22 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
+  server: 77.83.247.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
+    short-id: 1b430b2d
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
   server: 45.15.186.177
   port: 23545
   udp: true
@@ -39,27 +67,6 @@ proxies:
     short-id: 4c9499e6fc251e0c
   servername: fi-1.udpstream.shop
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
-  server: 94.182.145.114
-  port: 5390
-  udp: true
-  type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-  alterId: 0
-  cipher: auto
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
-  server: 77.83.247.149
-  port: 443
-  udp: true
-  type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select

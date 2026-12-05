@@ -18,6 +18,13 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
+- name: 🇿🇦 南非 (South Africa) 03 - xiaoyu
+  server: 38.54.64.62
+  port: 17161
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: zUvUMD3P6QyYDRBV4RvAtkYYfLndc/tl
 proxy-groups:
 - name: PROXIES
   type: select
@@ -25,6 +32,7 @@ proxy-groups:
   - AUTO
   - 🇿🇦 南非 (South Africa) 01 - xiaoyu
   - 🇿🇦 南非 (South Africa) 02 - xiaoyu
+  - 🇿🇦 南非 (South Africa) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -32,5 +40,6 @@ proxy-groups:
   proxies:
   - 🇿🇦 南非 (South Africa) 01 - xiaoyu
   - 🇿🇦 南非 (South Africa) 02 - xiaoyu
+  - 🇿🇦 南非 (South Africa) 03 - xiaoyu
 rules:
 - MATCH,PROXIES
