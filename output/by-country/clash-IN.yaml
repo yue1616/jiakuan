@@ -37,6 +37,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
+    headers:
+      Host: 13.140.56.100
 - name: 🇮🇳 印度 (India) 04 - xiaoyu
   server: cdn2.plumstatic.com
   port: 443
@@ -50,6 +52,8 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
+    headers:
+      Host: cdn2.plumstatic.com
 proxy-groups:
 - name: PROXIES
   type: select

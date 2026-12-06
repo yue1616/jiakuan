@@ -20,6 +20,30 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 (South Korea) 03 - xiaoyu
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
+- name: 🇰🇷 韩国 (South Korea) 04 - xiaoyu
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 05 - xiaoyu
   server: 27.102.129.91
   port: 443
   udp: true
@@ -31,8 +55,8 @@ proxies:
     public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
     short-id: 0a8811f9c2090394
   servername: erp.earsheen.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 (South Korea) 04 - xiaoyu
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 06 - xiaoyu
   server: 132.226.226.189
   port: 50160
   udp: true
@@ -40,7 +64,24 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 05 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 07 - xiaoyu
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 (South Korea) 08 - xiaoyu
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: 152.67.200.82
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 (South Korea) 09 - xiaoyu
   server: 152.70.237.123
   port: 2053
   udp: true
@@ -48,15 +89,7 @@ proxies:
   password: maintell
   sni: 152.70.237.123
   skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 06 - xiaoyu
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 07 - xiaoyu
+- name: 🇰🇷 韩国 (South Korea) 10 - xiaoyu
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -67,24 +100,20 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: safari
-- name: 🇰🇷 韩国 (South Korea) 08 - xiaoyu
-  server: 152-69-231-175.liao.kdns.fr
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 (South Korea) 09 - xiaoyu
-  server: 152.69.226.63
-  port: 25555
+  client-fingerprint: firefox
+- name: 🇰🇷 韩国 (South Korea) 11 - xiaoyu
+  server: se1.kr.fastline0927.com
+  port: 443
   udp: true
   type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
+  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
+    short-id: eae565feb749662c
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -99,6 +128,8 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 08 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 09 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 10 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -113,5 +144,7 @@ proxy-groups:
   - 🇰🇷 韩国 (South Korea) 07 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 08 - xiaoyu
   - 🇰🇷 韩国 (South Korea) 09 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 10 - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 11 - xiaoyu
 rules:
 - MATCH,PROXIES

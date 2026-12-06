@@ -39,7 +39,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
@@ -49,6 +49,25 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu",
+      "server": "45.145.56.134",
+      "server_port": 443,
+      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
+      "tls": {
+        "enabled": true,
+        "server_name": "de5.omgcloud.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu",
       "server": "45.145.56.87",
       "server_port": 443,
       "uuid": "6ff8a124-831e-457f-b63b-1a87f82fe2cf",
@@ -69,42 +88,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu",
-      "server": "45.145.56.134",
-      "server_port": 443,
-      "uuid": "881ae950-6a86-491e-aa90-7087d243637c",
-      "tls": {
-        "enabled": true,
-        "server_name": "de5.omgcloud.ru",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - xiaoyu",
-      "server": "196.196.149.13",
-      "server_port": 25661,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "drive-spain.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
-          "short_id": "515609a16c7e755d"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -112,8 +95,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaoyu"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu"
       ]
     },
     {
@@ -123,8 +105,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaoyu"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
