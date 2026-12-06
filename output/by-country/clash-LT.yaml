@@ -13,26 +13,19 @@ proxies:
   password: xaupMUvhptwxdDUg
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
   server: 195.238.126.20
-  port: 9078
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  server: 195.238.126.20
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
   server: 195.238.126.20
-  port: 9086
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
   server: lt.glassgrove.cloud
   port: 443
   udp: true
@@ -44,7 +37,7 @@ proxies:
     public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
     short-id: a1ab5a56bcca15
   servername: lt.glassgrove.cloud
-  client-fingerprint: random
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -54,7 +47,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -64,6 +56,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
 rules:
 - MATCH,PROXIES

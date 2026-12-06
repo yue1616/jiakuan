@@ -5,20 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - xiaoyu
-  server: 151.241.19.29
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - xiaoyu
   server: 151.241.19.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - xiaoyu
+  server: 89.125.151.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 - name: 🇦🇪 阿联酋 (UAE) 03 - xiaoyu
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
   server: 144.31.130.140
   port: 443
   udp: true
@@ -31,7 +38,7 @@ proxies:
     short-id: eda3fdbedf69a6a3
   servername: ae1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
   server: 217.60.147.54
   port: 443
   udp: true
@@ -44,13 +51,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
-  server: 89.125.151.127
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 2RXtncRmxOCPnNJvr9E2Ko
 - name: 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
   server: 95.174.68.188
   port: 14430
@@ -60,34 +60,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
-  server: blob.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: blob.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 08 - xiaoyu
-  server: static.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: static.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇦🇪 阿联酋 (UAE) 09 - xiaoyu
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -98,6 +71,18 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 08 - xiaoyu
+  server: static.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: static.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -111,7 +96,6 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 08 - xiaoyu
-  - 🇦🇪 阿联酋 (UAE) 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,6 +109,5 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
   - 🇦🇪 阿联酋 (UAE) 08 - xiaoyu
-  - 🇦🇪 阿联酋 (UAE) 09 - xiaoyu
 rules:
 - MATCH,PROXIES

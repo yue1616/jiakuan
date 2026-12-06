@@ -25,8 +25,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
       "server": "edge.bookmai.com",
       "server_port": 443,
       "uuid": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
@@ -36,7 +44,7 @@
         "server_name": "mother-earth.fyi",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -46,8 +54,20 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
       "server": "13.141.36.10",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
@@ -66,14 +86,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -81,7 +93,8 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu"
       ]
     },
     {
@@ -91,7 +104,8 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
