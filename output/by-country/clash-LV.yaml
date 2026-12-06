@@ -13,19 +13,12 @@ proxies:
   password: UTJA57ypk2XKQpnm
 - name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaoyu
   server: 185.135.86.175
-  port: 9094
+  port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaoyu
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaoyu
   server: 195.123.213.28
   port: 443
   udp: true
@@ -46,7 +39,6 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaoyu
-  - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +47,5 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 01 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 02 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 03 - xiaoyu
-  - 🇱🇻 拉脱维亚 (Latvia) 04 - xiaoyu
 rules:
 - MATCH,PROXIES

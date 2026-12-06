@@ -14,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -26,7 +26,7 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
-      "server": "in.smrtai.top",
+      "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
@@ -46,39 +46,37 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "server": "img2.plumstatic.com",
+      "server_port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tls": {
+        "enabled": true,
+        "server_name": "img2.plumstatic.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
+        "path": "/ws"
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
-      "server": "cdn2.plumstatic.com",
-      "server_port": 443,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn2.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "cdn2.plumstatic.com"
-        }
+        "path": "/vless"
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
+      "server": "172.105.39.124",
+      "server_port": 7002,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
     },
     {
       "type": "selector",
@@ -88,7 +86,8 @@
         "🇮🇳 印度 (India) 01 - xiaoyu",
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
-        "🇮🇳 印度 (India) 04 - xiaoyu"
+        "🇮🇳 印度 (India) 04 - xiaoyu",
+        "🇮🇳 印度 (India) 05 - xiaoyu"
       ]
     },
     {
@@ -98,7 +97,8 @@
         "🇮🇳 印度 (India) 01 - xiaoyu",
         "🇮🇳 印度 (India) 02 - xiaoyu",
         "🇮🇳 印度 (India) 03 - xiaoyu",
-        "🇮🇳 印度 (India) 04 - xiaoyu"
+        "🇮🇳 印度 (India) 04 - xiaoyu",
+        "🇮🇳 印度 (India) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
