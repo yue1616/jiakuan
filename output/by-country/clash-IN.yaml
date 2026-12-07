@@ -17,20 +17,20 @@ proxies:
   servername: www.apple.com
   client-fingerprint: random
 - name: 🇮🇳 印度 (India) 02 - xiaoyu
-  server: wallweb-f078.shipzo.tech
+  server: 40.80.94.58
   port: 443
   udp: true
   type: vless
-  uuid: 781d1198-acd2-4aa9-a823-6452b469a330
+  uuid: 6b08d5f8-26dc-4188-9367-08383530a4a2
   tls: true
-  servername: wallweb-f078.shipzo.tech
+  servername: wallweb-fae2.shipzo.tech
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /vless
     headers:
-      Host: wallweb-f078.shipzo.tech
+      Host: wallweb-fae2.shipzo.tech
 - name: 🇮🇳 印度 (India) 03 - xiaoyu
   server: 178.212.35.198
   port: 443
@@ -44,19 +44,6 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 04 - xiaoyu
-  server: img2.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: img2.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇮🇳 印度 (India) 05 - xiaoyu
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -67,7 +54,7 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 06 - xiaoyu
+- name: 🇮🇳 印度 (India) 05 - xiaoyu
   server: 152.67.8.205
   port: 80
   udp: true
@@ -90,7 +77,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaoyu
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
-  - 🇮🇳 印度 (India) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,6 +87,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 03 - xiaoyu
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
-  - 🇮🇳 印度 (India) 06 - xiaoyu
 rules:
 - MATCH,PROXIES
