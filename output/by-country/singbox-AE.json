@@ -14,18 +14,32 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 02 - xiaoyu",
-      "server": "89.125.151.127",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaoyu",
       "server": "151.241.19.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaoyu",
+      "server": "217.60.147.54",
+      "server_port": 443,
+      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
+      "tls": {
+        "enabled": true,
+        "server_name": "217.60.147.54",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
     },
     {
       "type": "vless",
@@ -51,36 +65,20 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaoyu",
-      "server": "217.60.147.54",
-      "server_port": 443,
-      "uuid": "c92f130b-7679-49eb-9473-8b6fea5dd0cf",
-      "tls": {
-        "enabled": true,
-        "server_name": "217.60.147.54",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaoyu",
       "server": "95.174.68.188",
       "server_port": 14430,
       "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
       "transport": {
         "type": "ws",
-        "path": "/vless"
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - xiaoyu",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaoyu",
       "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
@@ -93,20 +91,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 08 - xiaoyu",
-      "server": "static.plumstatic.com",
+      "type": "shadowsocks",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - xiaoyu",
+      "server": "89.125.151.127",
       "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
     },
     {
       "type": "selector",
@@ -119,8 +109,7 @@
         "🇦🇪 阿联酋 (UAE) 04 - xiaoyu",
         "🇦🇪 阿联酋 (UAE) 05 - xiaoyu",
         "🇦🇪 阿联酋 (UAE) 06 - xiaoyu",
-        "🇦🇪 阿联酋 (UAE) 07 - xiaoyu",
-        "🇦🇪 阿联酋 (UAE) 08 - xiaoyu"
+        "🇦🇪 阿联酋 (UAE) 07 - xiaoyu"
       ]
     },
     {
@@ -133,8 +122,7 @@
         "🇦🇪 阿联酋 (UAE) 04 - xiaoyu",
         "🇦🇪 阿联酋 (UAE) 05 - xiaoyu",
         "🇦🇪 阿联酋 (UAE) 06 - xiaoyu",
-        "🇦🇪 阿联酋 (UAE) 07 - xiaoyu",
-        "🇦🇪 阿联酋 (UAE) 08 - xiaoyu"
+        "🇦🇪 阿联酋 (UAE) 07 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -11,6 +11,13 @@ proxies:
   type: vless
   uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  server: netherlandemg.zeromusix.top
+  port: 6464
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   server: 194.87.41.228
   port: 443
   udp: true
@@ -24,6 +31,7 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -31,5 +39,6 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

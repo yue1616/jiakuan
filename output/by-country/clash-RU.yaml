@@ -5,25 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
-  server: 37.235.217.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -35,7 +16,7 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -43,8 +24,8 @@ proxies:
   password: 41edb44c8e
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
-  server: 13.141.36.10
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  server: 196.196.148.85
   port: 443
   udp: true
   type: vless
@@ -63,8 +44,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,7 +52,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
 rules:
 - MATCH,PROXIES

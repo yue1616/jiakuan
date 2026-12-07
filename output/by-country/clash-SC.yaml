@@ -18,18 +18,16 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
-  server: 201.4.100.9
+  server: 31.77.138.33
   port: 443
   udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
+  type: trojan
+  password: dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w
+  sni: fl.global-cdn.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ajv
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
   server: 196.199.122.3
   port: 25661

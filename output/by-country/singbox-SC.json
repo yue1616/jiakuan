@@ -26,24 +26,26 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu",
-      "server": "201.4.100.9",
+      "server": "31.77.138.33",
       "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-      "flow": "xtls-rprx-vision",
+      "password": "dUM1T9ENeVo2XnH04YE7UrjuN-7MTM-w",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "fl.global-cdn.org",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
+          "fingerprint": "chrome"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ajv"
       }
     },
     {

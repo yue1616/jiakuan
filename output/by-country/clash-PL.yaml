@@ -6,33 +6,26 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaoyu
   server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 02 - xiaoyu
-  server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 03 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 02 - xiaoyu
   server: 217.30.10.44
   port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 03 - xiaoyu
   server: 51.83.225.123
   port: 1080
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: tQEAA77-kx0ciqh-3lu_pIlD
-- name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
   server: 144.31.171.20
   port: 443
   udp: true
@@ -45,67 +38,34 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
-  server: 45.194.66.177
+- name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
+  server: dc56f0g.pl6.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 31tawwo0.virtual-network.lol
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
-  server: 144.31.4.91
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   tls: true
   reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: pl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
-  server: 150.251.113.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
-    short-id: 150a627d15154cf2
-  servername: www.cloudflare.com
-  client-fingerprint: ''
-- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
-  server: 153.56.231.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
+    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
+    short-id: 943707aa6d8f9300
+  servername: dc56f0g.pl6.hopnode.icu
   client-fingerprint: chrome
   network: grpc
   grpc-opts:
-    grpc-service-name: 9de69a52a650
-- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
-  server: 91.211.27.231
-  port: 42848
+    grpc-service-name: f285e2f0f29d
+- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
+  server: 95e489t.pl17.hopnode.icu
+  port: 443
   udp: true
-  type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 91.211.27.231
-  skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 11 - xiaoyu
+  type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  tls: true
+  reality-opts:
+    public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
+    short-id: 1463e3da6fb051f8
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
   server: d6ae3ft.pl4.nodegate.club
   port: 443
   udp: true
@@ -118,6 +78,34 @@ proxies:
     short-id: 187fa174c9540a27
   servername: d6ae3ft.pl4.nodegate.club
   client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
+  server: 4f008dg.pl9.nodegate.club
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  tls: true
+  reality-opts:
+    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
+    short-id: 5a315c38f545398e
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: c93d46252fef
+- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
+  server: 150.251.113.34
+  port: 443
+  udp: true
+  type: vless
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: 150a627d15154cf2
+  servername: www.cloudflare.com
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,8 +120,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - xiaoyu
   - 🇵🇱 波兰 (Poland) 08 - xiaoyu
   - 🇵🇱 波兰 (Poland) 09 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 10 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -148,7 +134,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 07 - xiaoyu
   - 🇵🇱 波兰 (Poland) 08 - xiaoyu
   - 🇵🇱 波兰 (Poland) 09 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 10 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 11 - xiaoyu
 rules:
 - MATCH,PROXIES

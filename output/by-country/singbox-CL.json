@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇱 智利 (Chile) 01 - xiaoyu",
-      "server": "64.176.2.21",
-      "server_port": 8388,
-      "method": "aes-256-gcm",
-      "password": "xBStBEVqvGwHPocc"
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇱 智利 (Chile) 02 - xiaoyu",
+      "tag": "🇨🇱 智利 (Chile) 01 - xiaoyu",
       "server": "155.181.43.62",
       "server_port": 60702,
       "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
@@ -37,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 - xiaoyu",
-        "🇨🇱 智利 (Chile) 02 - xiaoyu"
+        "🇨🇱 智利 (Chile) 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 - xiaoyu",
-        "🇨🇱 智利 (Chile) 02 - xiaoyu"
+        "🇨🇱 智利 (Chile) 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
