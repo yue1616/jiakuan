@@ -30,6 +30,19 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
+  server: 179.255.176.26
+  port: 20129
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
+    short-id: 0c68c075fb4afb06
+  servername: betmenvpn.store
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +50,7 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +58,6 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaoyu
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaoyu
+  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaoyu
 rules:
 - MATCH,PROXIES
