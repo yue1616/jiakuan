@@ -4,28 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇳 CN 01 - xiaoyu
-  server: 120.48.133.162
-  port: 10086
+- name: 🇷🇴 罗马尼亚 (Romania) 01 - xiaoyu
+  server: 185.156.44.99
+  port: 443
   udp: true
-  type: vmess
-  uuid: a063d297-c577-433d-964f-74dec8287326
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
+  type: hysteria2
+  password: gf1:gfhysteria2024
+  sni: www.amazon.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇳 CN 01 - xiaoyu
+  - 🇷🇴 罗马尼亚 (Romania) 01 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇳 CN 01 - xiaoyu
+  - 🇷🇴 罗马尼亚 (Romania) 01 - xiaoyu
 rules:
 - MATCH,PROXIES

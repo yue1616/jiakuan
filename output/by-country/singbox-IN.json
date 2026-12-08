@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 01 - xiaoyu",
+      "server": "172.105.39.124",
+      "server_port": 7002,
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
       "server": "194.61.31.126",
       "server_port": 2053,
       "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
@@ -14,35 +22,12 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
           "short_id": "83877c9bc8b1934e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
-      "server": "40.80.94.58",
-      "server_port": 443,
-      "uuid": "6b08d5f8-26dc-4188-9367-08383530a4a2",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-fae2.shipzo.tech",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "wallweb-fae2.shipzo.tech"
         }
       }
     },
@@ -67,44 +52,13 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "152.67.8.205"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇮🇳 印度 (India) 01 - xiaoyu",
         "🇮🇳 印度 (India) 02 - xiaoyu",
-        "🇮🇳 印度 (India) 03 - xiaoyu",
-        "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu"
+        "🇮🇳 印度 (India) 03 - xiaoyu"
       ]
     },
     {
@@ -113,9 +67,7 @@
       "outbounds": [
         "🇮🇳 印度 (India) 01 - xiaoyu",
         "🇮🇳 印度 (India) 02 - xiaoyu",
-        "🇮🇳 印度 (India) 03 - xiaoyu",
-        "🇮🇳 印度 (India) 04 - xiaoyu",
-        "🇮🇳 印度 (India) 05 - xiaoyu"
+        "🇮🇳 印度 (India) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

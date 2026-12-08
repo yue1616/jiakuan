@@ -12,13 +12,6 @@ proxies:
   cipher: aes-256-cfb
   password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu
-  server: 213.183.63.60
-  port: 9061
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
-- name: 🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu
   server: 195.123.226.21
   port: 443
   udp: true
@@ -31,7 +24,7 @@ proxies:
     short-id: 77bb0d07bddbc832
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- name: 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
+- name: 🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu
   server: 170.168.43.28
   port: 443
   udp: true
@@ -52,7 +45,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu
-  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +53,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu
-  - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -14,10 +14,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - xiaoyu",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
     },
     {
       "type": "shadowsocks",
@@ -28,8 +28,16 @@
       "password": "WSyL4XTwNsdv"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -38,12 +46,33 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU",
           "short_id": "385366c80310403d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇪🇸 西班牙 (Spain) 06 - xiaoyu",
+      "server": "46.28.71.247",
+      "server_port": 443,
+      "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE",
+          "short_id": "0dfc23fe80778c00"
         }
       }
     },
@@ -55,7 +84,9 @@
         "🇪🇸 西班牙 (Spain) 01 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 02 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 03 - xiaoyu",
-        "🇪🇸 西班牙 (Spain) 04 - xiaoyu"
+        "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 06 - xiaoyu"
       ]
     },
     {
@@ -65,7 +96,9 @@
         "🇪🇸 西班牙 (Spain) 01 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 02 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 03 - xiaoyu",
-        "🇪🇸 西班牙 (Spain) 04 - xiaoyu"
+        "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
