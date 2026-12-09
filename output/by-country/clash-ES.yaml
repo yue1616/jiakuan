@@ -6,54 +6,61 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaoyu
   server: 5.188.181.201
-  port: 9001
+  port: 9019
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
+  password: GA9KzeEgvfxNrgmM
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaoyu
-  server: 5.188.181.201
-  port: 9031
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-- name: 🇪🇸 西班牙 (Spain) 03 - xiaoyu
   server: 5.188.181.201
   port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
+- name: 🇪🇸 西班牙 (Spain) 03 - xiaoyu
+  server: 5.188.181.201
+  port: 9020
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BNmAXXxAHYpTRdzu
 - name: 🇪🇸 西班牙 (Spain) 04 - xiaoyu
+  server: 5.188.181.201
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇪🇸 西班牙 (Spain) 05 - xiaoyu
   server: 5.188.181.201
   port: 9027
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: EXN3S3eQpjE7EJu8
-- name: 🇪🇸 西班牙 (Spain) 05 - xiaoyu
-  server: 108.181.121.170
-  port: 443
+- name: 🇪🇸 西班牙 (Spain) 06 - xiaoyu
+  server: 5.188.181.201
+  port: 9000
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 06 - xiaoyu
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 07 - xiaoyu
   server: 108.181.121.178
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 07 - xiaoyu
-  server: 5.188.181.201
-  port: 9042
+- name: 🇪🇸 西班牙 (Spain) 08 - xiaoyu
+  server: 108.181.121.170
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸 西班牙 (Spain) 08 - xiaoyu
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+- name: 🇪🇸 西班牙 (Spain) 09 - xiaoyu
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -64,7 +71,32 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 10 - xiaoyu
+  server: 194.62.97.201
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61efbc97-887b-468b-bca3-b25005b81e51
+  tls: true
+  reality-opts:
+    public-key: GPqiWBYszlO27yHpw09at0QVptpRG_a1bqSZqob833I
+    short-id: e1fc0015ba318ec1
+  servername: es.filezix.com
+  client-fingerprint: firefox
+- name: 🇪🇸 西班牙 (Spain) 11 - xiaoyu
+  server: 46.28.71.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: 12c53e32-e589-47d6-b857-e4132294f767
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
+    short-id: 0dfc23fe80778c00
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,6 +110,9 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 07 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 08 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 09 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 10 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +126,8 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 07 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 08 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 09 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 10 - xiaoyu
+  - 🇪🇸 西班牙 (Spain) 11 - xiaoyu
 rules:
 - MATCH,PROXIES
