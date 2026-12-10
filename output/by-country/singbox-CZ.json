@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇿 捷克 (Czech) 01 - xiaoyu",
-      "server": "95.182.81.188",
-      "server_port": 302,
-      "method": "chacha20-ietf-poly1305",
-      "password": "bhgNveLrmaJqsLGNHQhFHw"
-    },
-    {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 02 - xiaoyu",
+      "tag": "🇨🇿 捷克 (Czech) 01 - xiaoyu",
       "server": "195.133.93.227",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
@@ -37,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaoyu",
-        "🇨🇿 捷克 (Czech) 02 - xiaoyu"
+        "🇨🇿 捷克 (Czech) 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaoyu",
-        "🇨🇿 捷克 (Czech) 02 - xiaoyu"
+        "🇨🇿 捷克 (Czech) 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

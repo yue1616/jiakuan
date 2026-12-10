@@ -6,47 +6,33 @@ log-level: info
 proxies:
 - name: 🇱🇻 拉脱维亚 (Latvia) 01 - xiaoyu
   server: 185.135.86.175
+  port: 9094
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: rpgbNnU9rDDU4aWZ
+- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaoyu
+  server: 185.135.86.175
   port: 9033
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UTJA57ypk2XKQpnm
-- name: 🇱🇻 拉脱维亚 (Latvia) 02 - xiaoyu
-  server: 185.135.86.175
-  port: 9007
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: kSPmvwdFzGMMW5pY
 - name: 🇱🇻 拉脱维亚 (Latvia) 03 - xiaoyu
   server: 185.135.86.175
-  port: 9034
+  port: 9068
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Yg4MbdXFQ9HFFVY6
+  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaoyu
-  server: 185.135.86.175
-  port: 9082
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 45xgMgm386pjWjTx
-- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaoyu
-  server: 185.135.86.175
-  port: 9036
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: hbtvgUz5uNYyB3Rf
-- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaoyu
   server: 185.135.86.175
   port: 9017
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: HAVAdE3nXhqA5nHp
-- name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaoyu
+- name: 🇱🇻 拉脱维亚 (Latvia) 05 - xiaoyu
   server: 91.108.189.10
   port: 443
   udp: true
@@ -57,26 +43,46 @@ proxies:
     public-key: Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M
     short-id: cf24c8ef2fb0a005
   servername: 91-108-189-10.sslip.io
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu
+- name: 🇱🇻 拉脱维亚 (Latvia) 06 - xiaoyu
   server: 185.135.86.175
-  port: 9094
+  port: 9036
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: rpgbNnU9rDDU4aWZ
-- name: 🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu
-  server: 104.165.205.42
-  port: 8443
+  password: hbtvgUz5uNYyB3Rf
+- name: 🇱🇻 拉脱维亚 (Latvia) 07 - xiaoyu
+  server: 185.135.86.175
+  port: 9034
   udp: true
-  type: hysteria2
-  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
-  sni: speedtestmark.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-cfb
+  password: Yg4MbdXFQ9HFFVY6
+- name: 🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu
+  server: 185.135.86.175
+  port: 9007
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: kSPmvwdFzGMMW5pY
+- name: 🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu
+  server: 185.135.86.175
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
 - name: 🇱🇻 拉脱维亚 (Latvia) 10 - xiaoyu
+  server: 185.135.86.175
+  port: 9082
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 45xgMgm386pjWjTx
+- name: 🇱🇻 拉脱维亚 (Latvia) 11 - xiaoyu
   server: 195.123.213.28
   port: 443
   udp: true
@@ -89,6 +95,14 @@ proxies:
     short-id: 5c256336e3b673fa
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇱🇻 拉脱维亚 (Latvia) 12 - xiaoyu
+  server: 104.165.205.42
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: 54d2f622-fd71-4f5f-8813-832b68f4ca3b
+  sni: speedtestmark.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -104,6 +118,8 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 10 - xiaoyu
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - xiaoyu
+  - 🇱🇻 拉脱维亚 (Latvia) 12 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -119,5 +135,7 @@ proxy-groups:
   - 🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu
   - 🇱🇻 拉脱维亚 (Latvia) 10 - xiaoyu
+  - 🇱🇻 拉脱维亚 (Latvia) 11 - xiaoyu
+  - 🇱🇻 拉脱维亚 (Latvia) 12 - xiaoyu
 rules:
 - MATCH,PROXIES

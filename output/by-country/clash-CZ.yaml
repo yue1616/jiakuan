@@ -5,13 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaoyu
-  server: 95.182.81.188
-  port: 302
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: bhgNveLrmaJqsLGNHQhFHw
-- name: 🇨🇿 捷克 (Czech) 02 - xiaoyu
   server: 195.133.93.227
   port: 9543
   udp: true
@@ -30,13 +23,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaoyu
-  - 🇨🇿 捷克 (Czech) 02 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaoyu
-  - 🇨🇿 捷克 (Czech) 02 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -6,11 +6,11 @@ log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu
   server: 213.183.63.60
-  port: 9049
+  port: 9030
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: PRBf4BS2HvJqtWxY
+  password: GeregetR8cvQHzYr
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu
   server: 213.183.63.60
   port: 9064
@@ -26,27 +26,6 @@ proxies:
   cipher: aes-256-cfb
   password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
-  server: 213.183.63.60
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu
-  server: 213.183.63.60
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu
-  server: 213.183.63.60
-  port: 9066
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 2KUaE2a8NWTvuCZ3
-- name: 🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu
   server: 170.168.43.28
   port: 443
   udp: true
@@ -59,6 +38,26 @@ proxies:
     short-id: c8ac2d3510a3907b
   servername: betmenvpn.store
   client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu
+  server: 195.123.226.21
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo
+    short-id: 77bb0d07bddbc832
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu
+  server: 213.183.63.60
+  port: 9054
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
 proxy-groups:
 - name: PROXIES
   type: select
@@ -70,7 +69,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu
-  - 🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,6 +80,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu
-  - 🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -25,20 +25,8 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaoyu",
-      "server": "tr-bur-01.theunknows.com",
-      "server_port": 444,
-      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
-      "tls": {
-        "enabled": true,
-        "server_name": "tr-bur-01.theunknows.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaoyu",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - xiaoyu",
       "server": "107.161.174.215",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
@@ -46,7 +34,56 @@
     },
     {
       "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - xiaoyu",
+      "server": "45.141.148.251",
+      "server_port": 2083,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "insta-52d8d9b3"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - xiaoyu",
+      "server": "45.141.148.251",
+      "server_port": 2087,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/yt-28aa510a",
+        "headers": {
+          "Host": "45.141.148.251"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaoyu",
       "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
@@ -56,11 +93,7 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        ]
       },
       "transport": {
         "type": "ws",
@@ -78,7 +111,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
         "🇹🇷 土耳其 (Turkey) 02 - xiaoyu",
         "🇹🇷 土耳其 (Turkey) 03 - xiaoyu",
-        "🇹🇷 土耳其 (Turkey) 04 - xiaoyu"
+        "🇹🇷 土耳其 (Turkey) 04 - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 05 - xiaoyu"
       ]
     },
     {
@@ -88,7 +122,8 @@
         "🇹🇷 土耳其 (Turkey) 01 - xiaoyu",
         "🇹🇷 土耳其 (Turkey) 02 - xiaoyu",
         "🇹🇷 土耳其 (Turkey) 03 - xiaoyu",
-        "🇹🇷 土耳其 (Turkey) 04 - xiaoyu"
+        "🇹🇷 土耳其 (Turkey) 04 - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
