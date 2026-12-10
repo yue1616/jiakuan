@@ -17,74 +17,17 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: tr1.nfnpx.online
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  server: 107.161.174.215
-  port: 2089
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  server: 45.141.148.251
-  port: 2083
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: insta-52d8d9b3
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  server: 45.141.148.251
-  port: 2087
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /yt-28aa510a
-    headers:
-      Host: 45.141.148.251
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
-  server: 78.135.73.190
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18
-  tls: true
-  servername: direct-turkey.gamecenter-apple.info
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /2PDrNF7CCXQrRUSXflJ1Mw3l
-    headers:
-      Host: direct-turkey.gamecenter-apple.info
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
 rules:
 - MATCH,PROXIES

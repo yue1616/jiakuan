@@ -9,12 +9,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
   network: ws
   ws-opts:
-    path: /put
+    path: /atm
     headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
+      Host: d3saayob5cvi7l.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaoyu
   server: aisplay.ais.co.th
   port: 80
@@ -31,12 +31,12 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: fdc365c0-74bf-4b7e-960c-21f5975127be
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   network: ws
   ws-opts:
-    path: /atm
+    path: /put
     headers:
-      Host: d3saayob5cvi7l.cloudfront.net
+      Host: ds6fb3q8fg3nh.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaoyu
   server: aisplay.ais.co.th
   port: 80
