@@ -6,44 +6,18 @@ log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu
   server: 195.238.126.20
-  port: 9008
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
-  server: 195.238.126.20
-  port: 9002
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  server: 195.238.126.20
   port: 9012
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
   server: 195.238.126.20
-  port: 9045
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
-  server: 45.15.179.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  tls: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
+  password: y9VURyNzJWNRYEGQ
 proxy-groups:
 - name: PROXIES
   type: select
@@ -51,9 +25,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,8 +32,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
 rules:
 - MATCH,PROXIES

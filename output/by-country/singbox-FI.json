@@ -6,49 +6,63 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - xiaoyu",
-      "server": "153.56.228.250",
-      "server_port": 25353,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "storage-finland.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
-          "short_id": "664b92f5168dd1b4"
-        }
-      }
+      "server": "65.109.182.74",
+      "server_port": 8585,
+      "uuid": "c57dfe75-f85d-45db-a59a-56ec1563ea84"
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02 - xiaoyu",
-      "server": "151.245.139.15",
-      "server_port": 2053,
-      "uuid": "b5bf9485-f066-448d-afb6-ad4a003573cd",
+      "server": "85.192.48.101",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-139b-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "d-fi3.mixerobxod.site",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/e836aaccf195",
-        "headers": {
-          "Host": "d-fi3.mixerobxod.site"
+        "server_name": "fin1.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
+          "short_id": "c47eebaddf019503"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
+      "server": "45.15.165.61",
+      "server_port": 443,
+      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi.nepulsed.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
+          "short_id": "2d68a3ea032368b8"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaoyu",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -74,7 +88,9 @@
         "auto",
         "🇫🇮 芬兰 (Finland) 01 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 02 - xiaoyu",
-        "🇫🇮 芬兰 (Finland) 03 - xiaoyu"
+        "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 05 - xiaoyu"
       ]
     },
     {
@@ -83,7 +99,9 @@
       "outbounds": [
         "🇫🇮 芬兰 (Finland) 01 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 02 - xiaoyu",
-        "🇫🇮 芬兰 (Finland) 03 - xiaoyu"
+        "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

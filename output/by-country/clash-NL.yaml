@@ -5,133 +5,133 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇳🇱 荷兰 (Netherlands) 01 - xiaoyu
-  server: 109.201.152.181
-  port: 443
+  server: 82.38.31.206
+  port: 8080
   udp: true
   type: ss
-  cipher: aes-128-cfb
-  password: shadowsocks
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 02 - xiaoyu
-  server: 108.181.122.170
-  port: 443
+  server: 82.38.31.186
+  port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: CJmTCCx7Ltud
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 03 - xiaoyu
-  server: 82.38.31.162
-  port: 443
+  server: 82.38.31.190
+  port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 04 - xiaoyu
-  server: 82.38.31.191
+  server: 82.38.31.184
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 05 - xiaoyu
-  server: 82.38.31.213
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 06 - xiaoyu
   server: 82.38.31.165
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 07 - xiaoyu
-  server: 82.38.31.183
-  port: 8080
+- name: 🇳🇱 荷兰 (Netherlands) 06 - xiaoyu
+  server: 108.181.122.170
+  port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 08 - xiaoyu
-  server: 82.38.31.156
+  password: CJmTCCx7Ltud
+- name: 🇳🇱 荷兰 (Netherlands) 07 - xiaoyu
+  server: 82.38.31.61
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 08 - xiaoyu
+  server: 82.38.31.179
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 09 - xiaoyu
-  server: 82.38.31.49
+  server: 178.83.185.156
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 10 - xiaoyu
-  server: 193.29.139.223
+  server: 82.38.31.66
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 11 - xiaoyu
-  server: 82.38.31.210
+  server: 82.38.31.217
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 12 - xiaoyu
-  server: 82.38.31.194
+  server: 82.38.31.39
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 13 - xiaoyu
-  server: 82.38.31.216
+  server: 82.38.31.47
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 14 - xiaoyu
+  server: 82.38.31.198
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 14 - xiaoyu
-  server: 108.181.124.226
+- name: 🇳🇱 荷兰 (Netherlands) 15 - xiaoyu
+  server: 82.38.31.162
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: 6daLqV3AjUb3
-- name: 🇳🇱 荷兰 (Netherlands) 15 - xiaoyu
-  server: 193.29.139.212
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QCXDxuDlTTMD7jtgHUjIoj
+  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 16 - xiaoyu
-  server: 82.38.31.187
+  server: 82.38.31.200
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 17 - xiaoyu
-  server: 82.38.31.207
+  server: 193.29.139.212
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+- name: 🇳🇱 荷兰 (Netherlands) 18 - xiaoyu
+  server: 82.38.31.195
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 18 - xiaoyu
-  server: 82.38.31.62
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
 - name: 🇳🇱 荷兰 (Netherlands) 19 - xiaoyu
-  server: 193.29.139.147
+  server: 82.38.31.214
   port: 8080
   udp: true
   type: ss
@@ -145,60 +145,41 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 21 - xiaoyu
-  server: 82.38.31.39
+  server: leviko-nl9195.shopingggg.ir
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 22 - xiaoyu
-  server: 82.38.31.199
+  server: 82.38.31.218
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: k1dBOmOB4oqi7Ump37a1bQ
 - name: 🇳🇱 荷兰 (Netherlands) 23 - xiaoyu
-  server: 82.38.31.201
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 24 - xiaoyu
   server: 82.38.31.46
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 25 - xiaoyu
-  server: 82.38.31.66
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 26 - xiaoyu
+- name: 🇳🇱 荷兰 (Netherlands) 24 - xiaoyu
   server: 82.38.31.35
   port: 8080
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 27 - xiaoyu
-  server: 51.158.206.34
-  port: 23576
+- name: 🇳🇱 荷兰 (Netherlands) 25 - xiaoyu
+  server: 82.38.31.211
+  port: 8080
   udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-  servername: fuck.rkn
-  client-fingerprint: random
-- name: 🇳🇱 荷兰 (Netherlands) 28 - xiaoyu
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+- name: 🇳🇱 荷兰 (Netherlands) 26 - xiaoyu
   server: 188.166.81.135
   port: 1270
   udp: true
@@ -209,7 +190,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 27 - xiaoyu
+  server: 82.38.31.62
+  port: 8080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+- name: 🇳🇱 荷兰 (Netherlands) 28 - xiaoyu
+  server: 9.247.54.38
+  port: 2223
+  udp: true
+  type: vless
+  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
+  tls: true
+  reality-opts:
+    public-key: a2TOFpteTaek1Dmp8YobdJa9bvQa0hABN7uOSwejnSU
+    short-id: 61cd5e57d0089e02
+  servername: oxaeprivett.ru
+  client-fingerprint: randomized
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-telemetry
 - name: 🇳🇱 荷兰 (Netherlands) 29 - xiaoyu
+  server: 108.181.124.226
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 6daLqV3AjUb3
+- name: 🇳🇱 荷兰 (Netherlands) 30 - xiaoyu
   server: 51.158.206.26
   port: 23576
   udp: true
@@ -221,55 +231,21 @@ proxies:
     public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
     short-id: '01'
   servername: fuck.rkn
-  client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 30 - xiaoyu
-  server: 84.75.64.182
-  port: 443
-  udp: true
-  type: vless
-  uuid: a083b3b6-40b2-4e56-9a3d-dec544126d22
-  tls: true
-  reality-opts:
-    public-key: xv6OUZcyzEHXFMTfumuJH-1Rd4NQ0cdmWikek4mm0m4
-    short-id: c71118d9399fb8c2
-  servername: 15d7fft.nl14.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 31 - xiaoyu
-  server: 5.39.223.19
-  port: 443
+  server: 51.158.206.34
+  port: 23576
   udp: true
   type: vless
-  uuid: 390117f1-8962-4d27-a904-a6cbfbb4b81d
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: BeEUQshz_u54FTx8_szLoiIgeC8oOB2faHrE9m4_SG0
-    short-id: 2f
-  servername: dl.google.com
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
   client-fingerprint: chrome
 - name: 🇳🇱 荷兰 (Netherlands) 32 - xiaoyu
-  server: 82.38.31.61
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-- name: 🇳🇱 荷兰 (Netherlands) 33 - xiaoyu
-  server: nl-egl-1.opentun.net
-  port: 8443
-  udp: true
-  type: vless
-  uuid: faf1e445-794c-4c2d-8838-ccd886c99e8b
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: opentun-grpc
-- name: 🇳🇱 荷兰 (Netherlands) 34 - xiaoyu
   server: 209.38.42.238
   port: 1270
   udp: true
@@ -280,7 +256,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 35 - xiaoyu
+- name: 🇳🇱 荷兰 (Netherlands) 33 - xiaoyu
+  server: 51.15.16.68
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 2e7c6265-6933-4a91-bd43-b4fd2e9566c8
+  tls: true
+  reality-opts:
+    public-key: nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o
+    short-id: e9272cf492b43a48
+  servername: www.apple.com
+  client-fingerprint: random
+- name: 🇳🇱 荷兰 (Netherlands) 34 - xiaoyu
   server: 86.54.28.75
   port: 443
   udp: true
@@ -293,70 +281,8 @@ proxies:
     short-id: 1d86d17709852910
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 36 - xiaoyu
-  server: 2.27.12.161
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1b62ebfb-0329-42c5-b26c-358c9efa8a14
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA
-    short-id: be7988e8
-  servername: www.bing.com
-  client-fingerprint: ''
-- name: 🇳🇱 荷兰 (Netherlands) 37 - xiaoyu
-  server: 171.22.183.158
-  port: 42848
-  udp: true
-  type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  sni: 171.22.183.158
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 38 - xiaoyu
-  server: 178.254.168.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: brointelengence.com
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 39 - xiaoyu
-  server: 146.103.102.187
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9acefc01-f649-42f8-a09e-9d62414f140b
-  sni: docs.blog-forme.ru
-  skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 40 - xiaoyu
-  server: 216.57.105.110
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: nl2.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 41 - xiaoyu
-  server: 82.38.31.218
-  port: 8080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: k1dBOmOB4oqi7Ump37a1bQ
-- name: 🇳🇱 荷兰 (Netherlands) 42 - xiaoyu
-  server: nl1.nfnpx.online
+- name: 🇳🇱 荷兰 (Netherlands) 35 - xiaoyu
+  server: 144.124.236.237
   port: 443
   udp: true
   type: vless
@@ -368,34 +294,54 @@ proxies:
     short-id: 76fcb5564b425e62
   servername: nl1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 43 - xiaoyu
-  server: credit.last-man-app.tokenized.name
-  port: 21653
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: QvNn8mvVikSgJgtKr8FlZYmRRwzxvmICMsFOp9vLkGU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
-- name: 🇳🇱 荷兰 (Netherlands) 44 - xiaoyu
-  server: sc-thenetherlands1.09vpn.com
-  port: 80
+- name: 🇳🇱 荷兰 (Netherlands) 36 - xiaoyu
+  server: 165.231.104.218
+  port: 8443
   udp: true
   type: vless
-  uuid: 40cc9b52-25b8-4cd5-8b45-715ae26e6baf
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: sc-thenetherlands1.09vpn.com
-- name: 🇳🇱 荷兰 (Netherlands) 45 - xiaoyu
-  server: nl.angelinavpn.com
-  port: 14443
+  uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
+  flow: xtls-rprx-vision
+  tls: true
+  servername: api.adhara.gripe
+  skip-cert-verify: false
+- name: 🇳🇱 荷兰 (Netherlands) 37 - xiaoyu
+  server: 5.129.235.85
+  port: 443
   udp: true
   type: hysteria2
-  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
-  sni: top8hs.online
+  password: gf1:gfhysteria2024
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇳🇱 荷兰 (Netherlands) 38 - xiaoyu
+  server: 213.176.16.147
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇳🇱 荷兰 (Netherlands) 39 - xiaoyu
+  server: 91.211.27.231
+  port: 42848
+  udp: true
+  type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  sni: 91.211.27.231
   skip-cert-verify: false
-- name: 🇳🇱 荷兰 (Netherlands) 46 - xiaoyu
-  server: 195.206.235.74
+- name: 🇳🇱 荷兰 (Netherlands) 40 - xiaoyu
+  server: 89.124.99.206
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl3.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 41 - xiaoyu
+  server: 193.148.253.75
   port: 443
   udp: true
   type: vless
@@ -405,51 +351,70 @@ proxies:
     public-key: kkCGiCQCKnkozJR1KKCRNtmdBECmThCgI9VSv7iDcWI
     short-id: 8956c57cb4c4f8d2
   servername: f0d7aft.nl13.h1clayd.click
-  client-fingerprint: ''
-- name: 🇳🇱 荷兰 (Netherlands) 47 - xiaoyu
-  server: 84.75.64.195
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  tls: true
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
-  servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-- name: 🇳🇱 荷兰 (Netherlands) 48 - xiaoyu
-  server: 172.67.198.99
-  port: 443
+- name: 🇳🇱 荷兰 (Netherlands) 42 - xiaoyu
+  server: 62.238.72.35
+  port: 5031
   udp: true
   type: vless
-  uuid: 83fa2b85-20ae-4905-ae8d-1f5487918612
-  tls: true
-  servername: crazy.nursatkurylys.kz
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /api/v4/f9853951e81cad0a
-    headers:
-      Host: crazy.nursatkurylys.kz
-- name: 🇳🇱 荷兰 (Netherlands) 49 - xiaoyu
-  server: 194.238.79.86
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: 862fd00e-2a90-427c-be6b-2ba6c47809fc
   tls: true
   reality-opts:
-    public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-    short-id: 50a749f0eccb628c
-  servername: 15b171g.nl7.h1clayd.click
+    public-key: dMOaYcJKvsgNdFhtr_0UU4i2JXPZ0lhXh1_PmcxZEGc
+    short-id: c237f0ebd01fac41
+  servername: www.hetzner.com
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 43 - xiaoyu
+  server: 216.57.105.110
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
+    short-id: 76fcb5564b425e62
+  servername: nl2.nfnpx.online
+  client-fingerprint: firefox
+- name: 🇳🇱 荷兰 (Netherlands) 44 - xiaoyu
+  server: 194.113.106.211
+  port: 20115
+  udp: true
+  type: vless
+  uuid: 9900b5a6-b584-433b-80f9-6fb63cf28a1d
+  tls: true
+  servername: multilocation.voskvpn.ru
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 5b79e8a94241
-- name: 🇳🇱 荷兰 (Netherlands) 50 - xiaoyu
-  server: 8d3887t.nl25.h1clayd.shop
+    grpc-service-name: vosk-grpc
+- name: 🇳🇱 荷兰 (Netherlands) 45 - xiaoyu
+  server: ee-tcp.h1.vpnprime.ru
+  port: 443
+  udp: true
+  type: vless
+  uuid: 63752397-93b6-4508-960e-d02af372e220
+  tls: true
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 46 - xiaoyu
+  server: 2.59.183.167
+  port: 443
+  udp: true
+  type: vless
+  uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
+  tls: true
+  reality-opts:
+    public-key: OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4
+  servername: www.samsung.com
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 47 - xiaoyu
+  server: 196.242.10.27
   port: 443
   udp: true
   type: vless
@@ -460,14 +425,7 @@ proxies:
     short-id: 3c32e1d148f1b29c
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇳🇱 荷兰 (Netherlands) 51 - xiaoyu
-  server: 213.176.16.147
-  port: 1080
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
-- name: 🇳🇱 荷兰 (Netherlands) 52 - xiaoyu
+- name: 🇳🇱 荷兰 (Netherlands) 48 - xiaoyu
   server: 130.12.242.106
   port: 443
   udp: true
@@ -479,7 +437,32 @@ proxies:
     public-key: vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8
     short-id: 15affa0af66dfc79
   servername: deepl.com
-  client-fingerprint: random
+  client-fingerprint: chrome
+- name: 🇳🇱 荷兰 (Netherlands) 49 - xiaoyu
+  server: 31.77.131.6
+  port: 443
+  udp: true
+  type: vless
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  tls: true
+  servername: nl6.mmgse.dynv6.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /e7b3f2a1
+    headers:
+      Host: nl6.mmgse.dynv6.net
+- name: 🇳🇱 荷兰 (Netherlands) 50 - xiaoyu
+  server: 51.15.19.206
+  port: 8443
+  udp: true
+  type: hysteria2
+  password: HowdyHysteria2023w0W
+  sni: hysteria.udpgw.co
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: HysteriaHowdy
 proxy-groups:
 - name: PROXIES
   type: select
@@ -535,8 +518,6 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 48 - xiaoyu
   - 🇳🇱 荷兰 (Netherlands) 49 - xiaoyu
   - 🇳🇱 荷兰 (Netherlands) 50 - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 51 - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 52 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -592,7 +573,5 @@ proxy-groups:
   - 🇳🇱 荷兰 (Netherlands) 48 - xiaoyu
   - 🇳🇱 荷兰 (Netherlands) 49 - xiaoyu
   - 🇳🇱 荷兰 (Netherlands) 50 - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 51 - xiaoyu
-  - 🇳🇱 荷兰 (Netherlands) 52 - xiaoyu
 rules:
 - MATCH,PROXIES
