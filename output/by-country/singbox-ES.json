@@ -7,21 +7,69 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 01 - xiaoyu",
       "server": "5.188.181.201",
-      "server_port": 9001,
+      "server_port": 9029,
       "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
+      "password": "dU3DSNS8wYPXzEKw"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - xiaoyu",
       "server": "5.188.181.201",
-      "server_port": 9054,
+      "server_port": 9040,
       "method": "aes-256-cfb",
-      "password": "VcFuyXvND2yQWSFY"
+      "password": "p9z5BVADH2YFs3MN"
     },
     {
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 03 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9027,
+      "method": "aes-256-cfb",
+      "password": "EXN3S3eQpjE7EJu8"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9014,
+      "method": "aes-256-cfb",
+      "password": "KnJGad3FqTvjqbaX"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9031,
+      "method": "aes-256-cfb",
+      "password": "BwcAUZk8hUFAkDGN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 06 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9011,
+      "method": "aes-256-cfb",
+      "password": "M3t2ZEQcMGRWBjRa"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 07 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9005,
+      "method": "aes-256-cfb",
+      "password": "ZET59LF6DvCC8KVt"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 08 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9030,
+      "method": "aes-256-cfb",
+      "password": "GeregetR8cvQHzYr"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 09 - xiaoyu",
       "server": "108.181.121.178",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -29,15 +77,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
+      "tag": "🇪🇸 西班牙 (Spain) 10 - xiaoyu",
       "server": "108.181.121.170",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
       "password": "qItG8SueYQcP"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 11 - xiaoyu",
+      "server": "5.188.181.201",
+      "server_port": 9020,
+      "method": "aes-256-cfb",
+      "password": "BNmAXXxAHYpTRdzu"
+    },
+    {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
+      "tag": "🇪🇸 西班牙 (Spain) 12 - xiaoyu",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -46,7 +102,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
@@ -57,7 +113,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 06 - xiaoyu",
+      "tag": "🇪🇸 西班牙 (Spain) 13 - xiaoyu",
       "server": "46.28.71.247",
       "server_port": 443,
       "uuid": "12c53e32-e589-47d6-b857-e4132294f767",
@@ -67,7 +123,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -78,22 +134,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - xiaoyu",
-      "server": "83.147.18.3",
+      "tag": "🇪🇸 西班牙 (Spain) 14 - xiaoyu",
+      "server": "185.230.53.103",
       "server_port": 443,
-      "uuid": "9f61cdf4-810d-4052-bbc7-2da0c8e20104",
+      "uuid": "837ed6e3-e711-0003-b141-26d629470ead",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "ru1.venturavpn.club",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA",
-          "short_id": "fd8cf7e1173f0edb"
         }
       }
     },
@@ -108,7 +164,14 @@
         "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 06 - xiaoyu",
-        "🇪🇸 西班牙 (Spain) 07 - xiaoyu"
+        "🇪🇸 西班牙 (Spain) 07 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 08 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 09 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 10 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 11 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 12 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 13 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 14 - xiaoyu"
       ]
     },
     {
@@ -121,7 +184,14 @@
         "🇪🇸 西班牙 (Spain) 04 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 05 - xiaoyu",
         "🇪🇸 西班牙 (Spain) 06 - xiaoyu",
-        "🇪🇸 西班牙 (Spain) 07 - xiaoyu"
+        "🇪🇸 西班牙 (Spain) 07 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 08 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 09 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 10 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 11 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 12 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 13 - xiaoyu",
+        "🇪🇸 西班牙 (Spain) 14 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

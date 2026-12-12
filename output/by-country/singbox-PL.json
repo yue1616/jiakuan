@@ -4,21 +4,71 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - xiaoyu",
-      "server": "144.31.171.1",
+      "server": "217.30.10.44",
+      "server_port": 9095,
+      "method": "aes-256-cfb",
+      "password": "N7j3pdTYkKmsy8CR"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 02 - xiaoyu",
+      "server": "217.30.10.44",
+      "server_port": 9041,
+      "method": "aes-256-cfb",
+      "password": "U6qnYRhfyDmn8sgn"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 03 - xiaoyu",
+      "server": "217.30.10.44",
+      "server_port": 9076,
+      "method": "aes-256-cfb",
+      "password": "S2zDyyPcmZN2h8EC"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 04 - xiaoyu",
+      "server": "217.30.10.44",
+      "server_port": 9063,
+      "method": "aes-256-cfb",
+      "password": "aQqJbtwFGcCCaeL3"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 05 - xiaoyu",
+      "server": "217.30.10.44",
+      "server_port": 9052,
+      "method": "aes-256-cfb",
+      "password": "jt2ekBNc9HuVtm2a"
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 06 - xiaoyu",
+      "server": "45.194.66.177",
       "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "31tawwo0.virtual-network.lol",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 07 - xiaoyu",
+      "server": "144.31.171.20",
+      "server_port": 443,
+      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
         "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -27,64 +77,93 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 02 - xiaoyu",
-      "server": "217.11.164.195",
+      "tag": "🇵🇱 波兰 (Poland) 08 - xiaoyu",
+      "server": "pl4.starmy.store",
       "server_port": 443,
-      "uuid": "743aa979-b073-4884-a4fb-a67ad7683d25",
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "8cb1f8g.pl5.hopnode.icu",
+        "server_name": "pl4.starmy.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "R1v_XvIRetYKeMeUwzQssYZMpCUfuJEZn5-XpZohGkI",
+          "short_id": "bf47abd5b860d382"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 09 - xiaoyu",
+      "server": "pl5.starmy.store",
+      "server_port": 443,
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl5.starmy.store",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8",
+          "short_id": "0f8671ebcdfb3d6b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 10 - xiaoyu",
+      "server": "95.174.92.103",
+      "server_port": 443,
+      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "by2.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "rUieohAZhBAPoON4i4OIOZiJexdEZfQEIaq5uDc7nH0",
-          "short_id": "fc88b09e96dd89ad"
+          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
+          "short_id": "105c8ced5e3ffd65"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 11 - xiaoyu",
+      "server": "fenjournal.novacelestia.live",
+      "server_port": 443,
+      "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "fenjournal.novacelestia.live",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "b5211231c2f7"
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇵🇱 波兰 (Poland) 03 - xiaoyu",
-      "server": "151.115.101.137",
-      "server_port": 443,
-      "password": "bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.24ip.me",
-        "insecure": true
+        "service_name": "glush.pl.wifi.v1"
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04 - xiaoyu",
-      "server": "144.31.4.91",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.nfnpx.online",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-          "short_id": "c47eebaddf019503"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 05 - xiaoyu",
+      "tag": "🇵🇱 波兰 (Poland) 12 - xiaoyu",
       "server": "82.118.22.161",
       "server_port": 443,
       "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
@@ -94,7 +173,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
@@ -112,7 +191,14 @@
         "🇵🇱 波兰 (Poland) 02 - xiaoyu",
         "🇵🇱 波兰 (Poland) 03 - xiaoyu",
         "🇵🇱 波兰 (Poland) 04 - xiaoyu",
-        "🇵🇱 波兰 (Poland) 05 - xiaoyu"
+        "🇵🇱 波兰 (Poland) 05 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 06 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 07 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 08 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 09 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 10 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 11 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 12 - xiaoyu"
       ]
     },
     {
@@ -123,7 +209,14 @@
         "🇵🇱 波兰 (Poland) 02 - xiaoyu",
         "🇵🇱 波兰 (Poland) 03 - xiaoyu",
         "🇵🇱 波兰 (Poland) 04 - xiaoyu",
-        "🇵🇱 波兰 (Poland) 05 - xiaoyu"
+        "🇵🇱 波兰 (Poland) 05 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 06 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 07 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 08 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 09 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 10 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 11 - xiaoyu",
+        "🇵🇱 波兰 (Poland) 12 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
