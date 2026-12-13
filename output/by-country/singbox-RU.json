@@ -6,78 +6,31 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
-      "server": "222.167.237.177",
+      "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
-      "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "myrtle-sound.cdn.cachefleet.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "86851c9f1da3ba07"
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
-      "tls": {
-        "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-      "server": "130.49.10.5",
-      "server_port": 8443,
-      "uuid": "00754787-07b0-f4b2-912e-a73ac0adcfb0",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.epson.com",
+        "server_name": "9a7c6ct.msk5.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "-GbQJg3bnEGEVFjVaRRu01cgF1f0K_maI4d5MWtMb28",
-          "short_id": ""
+          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+          "short_id": "2c88f347d4db6b6c"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "TunService"
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-      "server": "3ac64dg.msk5.hopnode.icu",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "tls": {
-        "enabled": true,
-        "server_name": "3ac64dg.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "short_id": "36042356472229fd"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "df15f9ab7ee1"
-      }
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
     },
     {
       "type": "selector",
@@ -85,9 +38,7 @@
       "outbounds": [
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu"
       ]
     },
     {
@@ -95,9 +46,7 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

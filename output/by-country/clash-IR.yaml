@@ -1,0 +1,27 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇮🇷 IR 01 - xiaoyu
+  server: 272727-uwbsbshsusu-2880000000.kafsh-topakin.ir
+  port: 48768
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: RY/9NwSEWWyFtWkRFMSS7vyy/K/6kFcrp6/3fK1dtLI=
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇮🇷 IR 01 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇮🇷 IR 01 - xiaoyu
+rules:
+- MATCH,PROXIES
