@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇴 罗马尼亚 (Romania) 01 - xiaoyu
-  server: 82.152.132.211
-  port: 8044
+  server: s-gertea.daily-basket.net
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  type: vless
+  uuid: 06af36e3-0d6e-48f0-b450-d1b08171f93f
+  flow: xtls-rprx-vision
+  tls: true
+  servername: s-gertea.daily-basket.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
