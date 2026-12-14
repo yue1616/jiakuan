@@ -12,22 +12,9 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 02 - xiaoyu",
-      "server": "62.93.166.184",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 03 - xiaoyu",
-      "server": "62.93.166.168",
+      "tag": "🇸🇪 瑞典 (Sweden) 02 - xiaoyu",
+      "server": "138.199.55.246",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -36,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
@@ -46,21 +33,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇪 瑞典 (Sweden) 04 - xiaoyu",
-      "server": "138.199.55.230",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 05 - xiaoyu",
+      "tag": "🇸🇪 瑞典 (Sweden) 03 - xiaoyu",
       "server": "62.93.166.155",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -81,8 +55,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 瑞典 (Sweden) 06 - xiaoyu",
-      "server": "138.199.55.246",
+      "tag": "🇸🇪 瑞典 (Sweden) 04 - xiaoyu",
+      "server": "62.93.166.168",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -101,6 +75,32 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 05 - xiaoyu",
+      "server": "138.199.55.230",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 瑞典 (Sweden) 06 - xiaoyu",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 07 - xiaoyu",
       "server": "138.124.86.230",
@@ -110,10 +110,10 @@
         "enabled": true,
         "server_name": "138-124-86-230.sslip.io",
         "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ]
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc",
@@ -123,21 +123,45 @@
     {
       "type": "vless",
       "tag": "🇸🇪 瑞典 (Sweden) 08 - xiaoyu",
-      "server": "136.148.214.36",
-      "server_port": 443,
-      "uuid": "2d0e52a0-2600-46a2-9b98-14ac868ce341",
+      "server": "48.102.143.203",
+      "server_port": 8443,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6d0d3ct.se5.h1clayd.shop",
+        "server_name": "www.oxaeprivett.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k",
-          "short_id": "5d790b096b251cd7"
+          "public_key": "1dA7Af_xJu6uwN93twu_q7HJTfzc83y2Q5hD3VCdnwk",
+          "short_id": "a1b2c3d4e5f601"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 瑞典 (Sweden) 09 - xiaoyu",
+      "server": "48.102.143.203",
+      "server_port": 2223,
+      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oxaeprivett.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "nHfdUamQNwmHejyJvMyQvvqI2sBfkX_g4YfJfIOxGCU",
+          "short_id": "a1b2c3d4e5f603"
+        }
+      },
+      "transport": {
+        "type": "grpc"
       }
     },
     {
@@ -152,7 +176,8 @@
         "🇸🇪 瑞典 (Sweden) 05 - xiaoyu",
         "🇸🇪 瑞典 (Sweden) 06 - xiaoyu",
         "🇸🇪 瑞典 (Sweden) 07 - xiaoyu",
-        "🇸🇪 瑞典 (Sweden) 08 - xiaoyu"
+        "🇸🇪 瑞典 (Sweden) 08 - xiaoyu",
+        "🇸🇪 瑞典 (Sweden) 09 - xiaoyu"
       ]
     },
     {
@@ -166,7 +191,8 @@
         "🇸🇪 瑞典 (Sweden) 05 - xiaoyu",
         "🇸🇪 瑞典 (Sweden) 06 - xiaoyu",
         "🇸🇪 瑞典 (Sweden) 07 - xiaoyu",
-        "🇸🇪 瑞典 (Sweden) 08 - xiaoyu"
+        "🇸🇪 瑞典 (Sweden) 08 - xiaoyu",
+        "🇸🇪 瑞典 (Sweden) 09 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

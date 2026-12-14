@@ -4,7 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  server: 42.200.173.250
+  port: 35932
+  udp: true
+  type: hysteria2
+  password: 8f1b2918-5442-47d8-81c1-43dc47a502c7
+  sni: www.78778m.cn
+  skip-cert-verify: true
+- name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu
   server: 188.132.174.106
   port: 443
   udp: true
@@ -22,12 +30,14 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

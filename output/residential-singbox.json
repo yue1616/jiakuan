@@ -4,8 +4,20 @@
   },
   "outbounds": [
     {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+      "server": "42.200.173.250",
+      "server_port": 35932,
+      "password": "8f1b2918-5442-47d8-81c1-43dc47a502c7",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.78778m.cn",
+        "insecure": true
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu",
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -29,14 +41,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 (Turkey) 01 (移动家宽) - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 01 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 02 (移动家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

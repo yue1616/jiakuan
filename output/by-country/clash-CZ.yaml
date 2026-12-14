@@ -5,11 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇿 捷克 (Czech) 01 - xiaoyu
-  server: 103.200.28.8
-  port: 25812
+  server: 95.182.80.144
+  port: 8443
   udp: true
   type: vless
-  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  tls: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+    short-id: 52c46bf7fdd3b5be
+  servername: www.speedtest.net
+  client-fingerprint: chrome
+- name: 🇨🇿 捷克 (Czech) 02 - xiaoyu
+  server: 187.52.45.179
+  port: 34812
+  udp: true
+  type: vless
+  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -19,12 +31,12 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7acacc2cc9d3
-- name: 🇨🇿 捷克 (Czech) 02 - xiaoyu
-  server: 187.52.45.179
-  port: 34812
+- name: 🇨🇿 捷克 (Czech) 03 - xiaoyu
+  server: 103.200.28.8
+  port: 25812
   udp: true
   type: vless
-  uuid: abf51bb0-d189-457f-b081-efc15a10a45d
+  uuid: 893fdb90-b1a1-4235-8f0d-56aac1cfde9e
   tls: true
   reality-opts:
     public-key: 3g6uVc70EKi_XPzCTcZj_p77XJPpVUZvFNUPew4s0iU
@@ -41,6 +53,7 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaoyu
   - 🇨🇿 捷克 (Czech) 02 - xiaoyu
+  - 🇨🇿 捷克 (Czech) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -48,5 +61,6 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaoyu
   - 🇨🇿 捷克 (Czech) 02 - xiaoyu
+  - 🇨🇿 捷克 (Czech) 03 - xiaoyu
 rules:
 - MATCH,PROXIES
