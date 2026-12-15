@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 01 - xiaoyu",
-      "server": "23.162.200.198",
+      "server": "134.195.196.211",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto"
@@ -22,10 +22,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 03 - xiaoyu",
-      "server": "51.79.64.198",
-      "server_port": 8119,
-      "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
+      "server": "134.195.198.163",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PmCqK98WqhSC"
     },
     {
       "type": "shadowsocks",
@@ -36,12 +36,17 @@
       "password": "kDWvXYZoTBcGkC4"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 05 - xiaoyu",
-      "server": "134.195.198.163",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PmCqK98WqhSC"
+      "server": "178.93.212.231",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
@@ -54,7 +59,7 @@
         "server_name": "www.google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -66,14 +71,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 07 - xiaoyu",
-      "server": "138.197.141.58",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 08 - xiaoyu",
       "server": "137.184.174.93",
       "server_port": 8080,
       "method": "rc4-md5",
@@ -81,15 +78,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaoyu",
-      "server": "51.222.141.125",
-      "server_port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
+      "tag": "🇨🇦 加拿大 (Canada) 08 - xiaoyu",
+      "server": "138.197.141.58",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaoyu",
+      "tag": "🇨🇦 加拿大 (Canada) 09 - xiaoyu",
       "server": "51.222.155.32",
       "server_port": 5003,
       "method": "aes-256-gcm",
@@ -97,9 +94,29 @@
     },
     {
       "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 10 - xiaoyu",
+      "server": "103.106.229.177",
+      "server_port": 21003,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+          "short_id": "f3602a3a1cf928b7"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 11 - xiaoyu",
       "server": "103.106.229.177",
-      "server_port": 21001,
+      "server_port": 21004,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
@@ -111,7 +128,7 @@
         "reality": {
           "enabled": true,
           "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "a51c3ccb2320024a"
+          "short_id": "4e0418d648f86141"
         }
       }
     },
@@ -119,19 +136,19 @@
       "type": "vless",
       "tag": "🇨🇦 加拿大 (Canada) 12 - xiaoyu",
       "server": "103.106.229.177",
-      "server_port": 21004,
+      "server_port": 21001,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
           "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "4e0418d648f86141"
+          "short_id": "a51c3ccb2320024a"
         }
       }
     },
@@ -156,48 +173,20 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 14 - xiaoyu",
-      "server": "103.106.229.177",
-      "server_port": 21003,
-      "uuid": "67952583-8572-42e1-943d-0602794f885b",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
-          "short_id": "f3602a3a1cf928b7"
-        }
-      }
+      "server": "23.162.200.198",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
     },
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 15 - xiaoyu",
-      "server": "51.222.12.127",
-      "server_port": 445,
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 16 - xiaoyu",
       "server": "51.79.85.185",
       "server_port": 8118,
       "method": "aes-256-gcm",
       "password": "cdBIDV42DCwnfIN"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 17 - xiaoyu",
-      "server": "134.195.196.211",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
     },
     {
       "type": "selector",
@@ -218,9 +207,7 @@
         "🇨🇦 加拿大 (Canada) 12 - xiaoyu",
         "🇨🇦 加拿大 (Canada) 13 - xiaoyu",
         "🇨🇦 加拿大 (Canada) 14 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 15 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 16 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 17 - xiaoyu"
+        "🇨🇦 加拿大 (Canada) 15 - xiaoyu"
       ]
     },
     {
@@ -241,9 +228,7 @@
         "🇨🇦 加拿大 (Canada) 12 - xiaoyu",
         "🇨🇦 加拿大 (Canada) 13 - xiaoyu",
         "🇨🇦 加拿大 (Canada) 14 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 15 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 16 - xiaoyu",
-        "🇨🇦 加拿大 (Canada) 17 - xiaoyu"
+        "🇨🇦 加拿大 (Canada) 15 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

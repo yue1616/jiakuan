@@ -5,27 +5,75 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
-  server: 188.130.139.13
-  port: 8506
+  server: 222.167.237.177
+  port: 443
   udp: true
   type: vless
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
-  flow: xtls-rprx-vision
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: figuno.karzino-connected.com
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
   client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 86851c9f1da3ba07
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  server: tarakan.belka.tv
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebc5fb17-d57c-40b0-8512-026328de3b94
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _qSbW4JL4Ffqvj25vX-6a2ul9Qlj6PBdlF0ghsf_0RQ
+    short-id: a9dc98a7dc87a7dc
+  servername: tarakan.belka.tv
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  server: 80.66.79.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  tls: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+    short-id: ec25ece1e3a2ca63
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
+  server: api.14887277.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: aaae4a69-4dfa-0001-87e7-c65107bdca05
+  tls: true
+  servername: bioton-trade.ru
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /session-ws
+    headers:
+      Host: fade.api.14887277.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+  - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
 rules:
 - MATCH,PROXIES
