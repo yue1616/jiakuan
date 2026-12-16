@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 02 - xiaoyu
-  server: 185.164.175.81
+  server: 202.50.253.63
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 03 - xiaoyu
-  server: 202.50.253.54
+  server: 202.50.253.18
   port: 19999
   udp: true
   type: ss
@@ -33,7 +33,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 05 - xiaoyu
-  server: 202.50.253.27
+  server: 202.50.253.99
   port: 19999
   udp: true
   type: ss
@@ -47,55 +47,62 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 07 - xiaoyu
-  server: 202.50.253.72
+  server: 202.50.253.54
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 08 - xiaoyu
-  server: 57.131.27.21
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇮🇹 意大利 (Italy) 09 - xiaoyu
-  server: 202.50.253.63
+  server: 202.50.253.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇮🇹 意大利 (Italy) 09 - xiaoyu
+  server: 202.50.253.45
+  port: 2999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 10 - xiaoyu
-  server: 202.50.253.36
+  server: 202.50.253.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 11 - xiaoyu
-  server: 202.50.253.18
-  port: 19999
+  server: 202.50.253.27
+  port: 2999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 12 - xiaoyu
-  server: 202.50.253.99
+  server: 202.50.253.36
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇹 意大利 (Italy) 13 - xiaoyu
-  server: 149.22.91.238
+  server: 57.131.27.21
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇮🇹 意大利 (Italy) 14 - xiaoyu
+  server: 202.50.253.119
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇹 意大利 (Italy) 14 - xiaoyu
+- name: 🇮🇹 意大利 (Italy) 15 - xiaoyu
   server: 104.105.95.195
   port: 65365
   udp: true
@@ -108,21 +115,21 @@ proxies:
     short-id: 1f2519bb96e5589c
   servername: www.cloudflare.com
   client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 15 - xiaoyu
-  server: 91.201.65.122
-  port: 9074
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: p5wSkb2uM3pKSS3j
 - name: 🇮🇹 意大利 (Italy) 16 - xiaoyu
   server: 91.201.65.122
-  port: 9059
+  port: 9092
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 9XwYyZsK8SNzQDtY
+  password: TyNkGmp9hs6eGpDK
 - name: 🇮🇹 意大利 (Italy) 17 - xiaoyu
+  server: 91.201.65.122
+  port: 9070
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+- name: 🇮🇹 意大利 (Italy) 18 - xiaoyu
   server: 82.118.16.187
   port: 443
   udp: true
@@ -135,27 +142,7 @@ proxies:
     short-id: cd6065902eea7a02
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇮🇹 意大利 (Italy) 18 - xiaoyu
-  server: 82.118.16.189
-  port: 443
-  udp: true
-  type: vless
-  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
-    short-id: 1e9a49dd374c1191
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - name: 🇮🇹 意大利 (Italy) 19 - xiaoyu
-  server: 91.201.65.122
-  port: 9070
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: bf7v334KKDV3YDhH
-- name: 🇮🇹 意大利 (Italy) 20 - xiaoyu
   server: 57.131.38.163
   port: 2053
   udp: true
@@ -166,20 +153,35 @@ proxies:
     public-key: r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI
     short-id: 26add55edd7d1e11
   servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇹 意大利 (Italy) 21 - xiaoyu
-  server: 87191.sdwan.digitaldashcloud.com
-  port: 50175
+  client-fingerprint: chrome
+- name: 🇮🇹 意大利 (Italy) 20 - xiaoyu
+  server: 91.201.65.122
+  port: 9002
   udp: true
-  type: vless
-  uuid: 32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v1uQwWk-IO_5A4jLeLv1wTEFjxtq8UVZc2uRj58To3U
-    short-id: 39f91686f6377b
-  servername: api.adidas.com
-  client-fingerprint: ''
+  type: ss
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: 🇮🇹 意大利 (Italy) 21 - xiaoyu
+  server: 91.201.65.122
+  port: 9059
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 9XwYyZsK8SNzQDtY
+- name: 🇮🇹 意大利 (Italy) 22 - xiaoyu
+  server: 91.201.65.122
+  port: 9053
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: SBM7R883jBmnqe6C
+- name: 🇮🇹 意大利 (Italy) 23 - xiaoyu
+  server: 185.164.175.81
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -206,6 +208,8 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 19 - xiaoyu
   - 🇮🇹 意大利 (Italy) 20 - xiaoyu
   - 🇮🇹 意大利 (Italy) 21 - xiaoyu
+  - 🇮🇹 意大利 (Italy) 22 - xiaoyu
+  - 🇮🇹 意大利 (Italy) 23 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -232,5 +236,7 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 19 - xiaoyu
   - 🇮🇹 意大利 (Italy) 20 - xiaoyu
   - 🇮🇹 意大利 (Italy) 21 - xiaoyu
+  - 🇮🇹 意大利 (Italy) 22 - xiaoyu
+  - 🇮🇹 意大利 (Italy) 23 - xiaoyu
 rules:
 - MATCH,PROXIES

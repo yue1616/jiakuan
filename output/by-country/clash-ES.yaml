@@ -5,33 +5,33 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - xiaoyu
-  server: 5.188.181.201
-  port: 9029
+  server: 93.177.115.9
+  port: 19999
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 02 - xiaoyu
-  server: 5.188.181.201
-  port: 9003
+  server: 108.181.121.178
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
 - name: 🇪🇸 西班牙 (Spain) 03 - xiaoyu
-  server: 5.188.181.201
-  port: 9025
+  server: 108.181.121.170
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: XPtzA9sCug3SPR4c
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   server: 5.188.181.201
-  port: 9027
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  password: VcFuyXvND2yQWSFY
 - name: 🇪🇸 西班牙 (Spain) 05 - xiaoyu
   server: 5.188.181.201
   port: 9000
@@ -40,20 +40,6 @@ proxies:
   cipher: aes-256-cfb
   password: a3GFYt36Sm82Vys9
 - name: 🇪🇸 西班牙 (Spain) 06 - xiaoyu
-  server: 5.188.181.201
-  port: 9020
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BNmAXXxAHYpTRdzu
-- name: 🇪🇸 西班牙 (Spain) 07 - xiaoyu
-  server: 108.181.121.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 08 - xiaoyu
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -65,13 +51,6 @@ proxies:
     short-id: 385366c80310403d
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 09 - xiaoyu
-  server: 108.181.121.170
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
 proxy-groups:
 - name: PROXIES
   type: select
@@ -83,9 +62,6 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 05 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 07 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 08 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -97,8 +73,5 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 04 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 05 - xiaoyu
   - 🇪🇸 西班牙 (Spain) 06 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 07 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 08 - xiaoyu
-  - 🇪🇸 西班牙 (Spain) 09 - xiaoyu
 rules:
 - MATCH,PROXIES

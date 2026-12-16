@@ -4,8 +4,21 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu",
+      "server": "87.86.208.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu",
       "server": "87.86.208.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -25,73 +38,24 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9078,
-      "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9011,
-      "method": "aes-256-cfb",
-      "password": "M3t2ZEQcMGRWBjRa"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu",
-      "server": "87.86.208.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "82.24.145.123",
+      "server_port": 443,
+      "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "ac41bet.lt1.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI",
+          "short_id": "392a64e80208ccbf"
+        }
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9012,
-      "method": "aes-256-cfb",
-      "password": "xaupMUvhptwxdDUg"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu",
-      "server": "195.238.126.20",
-      "server_port": 9086,
-      "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
     },
     {
       "type": "selector",
@@ -100,13 +64,7 @@
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu",
         "🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu"
+        "🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu"
       ]
     },
     {
@@ -115,13 +73,7 @@
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaoyu",
         "🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu",
-        "🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu"
+        "🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
