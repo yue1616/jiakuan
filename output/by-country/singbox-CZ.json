@@ -4,34 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaoyu",
-      "server": "89.105.208.118",
-      "server_port": 2083,
-      "uuid": "34cc7dc4-021d-4dc1-852a-a432c4c01750",
-      "tls": {
-        "enabled": true,
-        "server_name": "onecloudstream.com",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vless-ws"
-      }
+      "server": "152.233.16.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 02 - xiaoyu",
+      "server": "95.182.80.144",
+      "server_port": 8443,
+      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.speedtest.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
+          "short_id": "52c46bf7fdd3b5be"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 - xiaoyu",
       "server": "187.52.45.179",
       "server_port": 34812,
-      "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
+      "uuid": "abf51bb0-d189-457f-b081-efc15a10a45d",
       "tls": {
         "enabled": true,
         "server_name": "cz2.jetstoreapp.ru",
@@ -48,26 +53,6 @@
       "transport": {
         "type": "grpc",
         "service_name": "7acacc2cc9d3"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 03 - xiaoyu",
-      "server": "95.182.80.144",
-      "server_port": 8443,
-      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.speedtest.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
-          "short_id": "52c46bf7fdd3b5be"
-        }
       }
     },
     {

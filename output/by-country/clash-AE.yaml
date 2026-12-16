@@ -32,21 +32,6 @@ proxies:
   servername: eng.milas.top
   client-fingerprint: firefox
 - name: 🇦🇪 阿联酋 (UAE) 04 - xiaoyu
-  server: 31.59.169.173
-  port: 443
-  udp: true
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  tls: true
-  reality-opts:
-    public-key: QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8
-    short-id: f3893dce87b95694
-  servername: 31-59-169-173.sslip.io
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
   server: 31.58.212.162
   port: 443
   udp: true
@@ -59,7 +44,7 @@ proxies:
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
   client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
+- name: 🇦🇪 阿联酋 (UAE) 05 - xiaoyu
   server: 217.60.132.11
   port: 443
   udp: true
@@ -72,6 +57,18 @@ proxies:
     short-id: c787e06189a11366
   servername: fra.milas.top
   client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 06 - xiaoyu
+  server: 94.183.167.25
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5bd05714-568b-49de-a279-e5738c08e7e1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
+  servername: pl.onlysima.com
+  client-fingerprint: edge
 - name: 🇦🇪 阿联酋 (UAE) 07 - xiaoyu
   server: 95.174.68.188
   port: 14430

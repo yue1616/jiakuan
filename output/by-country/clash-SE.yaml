@@ -5,14 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - xiaoyu
-  server: 138.199.55.243
+  server: 45.159.13.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - xiaoyu
-  server: 62.93.166.184
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
+  server: 138.199.55.230
   port: 1270
   udp: true
   type: vmess
@@ -22,32 +29,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
-  server: 109.66.98.59
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
-    short-id: 174f04d72624a174
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
-  server: 62.93.166.168
-  port: 52014
+  server: 151.247.88.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
   server: 62.93.166.155
   port: 52014
@@ -62,16 +54,18 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
-  server: 138.199.55.230
-  port: 1270
+  server: 62.93.166.168
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
   server: 138.199.55.246
   port: 52014
@@ -84,9 +78,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: edge
 - name: 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
-  server: 151.247.88.8
+  server: 62.93.166.184
   port: 1270
   udp: true
   type: vmess
@@ -97,6 +91,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 09 - xiaoyu
+  server: 5.178.109.69
+  port: 443
+  udp: true
+  type: vless
+  uuid: 08c66d85-3958-48f7-9292-b09585e21774
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6AIyGxXjBSWg9T4VTfneMZWgZjQrPVY6u9SdAHyouUw
+    short-id: af6daddea82034a1
+  servername: www.tetrapak.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 10 - xiaoyu
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -105,10 +112,23 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 11 - xiaoyu
+  server: 109.66.98.59
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
+  servername: e9cc2et.se-p1.hopnode.icu
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,6 +143,8 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 09 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 10 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -137,5 +159,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 09 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 10 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaoyu
 rules:
 - MATCH,PROXIES

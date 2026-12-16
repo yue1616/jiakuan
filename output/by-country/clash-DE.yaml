@@ -12,102 +12,96 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇩🇪 德国 (Germany) 02 - xiaoyu
-  server: 139.162.132.4
-  port: 52731
+  server: ci.cloudof1.ir
+  port: 2053
   udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: yhutugmb7QVs2Q21vak+DNblWKqxqLVo8T6414ZiiSE=:CnO6uvEL/Z7oMo1rnBE26TAPHx8sNgWq6rROeHYoQsA=
+  type: vless
+  uuid: 870b0f3f-fb1b-400c-98e9-49a5ea0e9188
 - name: 🇩🇪 德国 (Germany) 03 - xiaoyu
+  server: 178.105.180.142
+  port: 4443
+  udp: true
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+- name: 🇩🇪 德国 (Germany) 04 - xiaoyu
   server: 159.195.207.238
   port: 49313
   udp: true
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 (Germany) 04 - xiaoyu
-  server: 89.163.239.238
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 02974d2b-518f-4f95-91cc-b145b6e4805e
-  tls: true
-  reality-opts:
-    public-key: vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo
-    short-id: 2fa414c6dd1189db
-  servername: www.apple.com
-  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 05 - xiaoyu
-  server: 31.58.182.10
+  server: 52.30.25.48
   port: 443
   udp: true
-  type: vless
-  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
-  tls: true
-  reality-opts:
-    public-key: m0IFq-dqKgxqezj9LVq_lgr3rhL_2BIZHM4C7Jybmwc
-    short-id: 011cbb7196964a86
-  servername: 31-58-182-10.sslip.io
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 06 - xiaoyu
+  server: 54.246.13.192
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 07 - xiaoyu
+  server: 3.10.223.250
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 08 - xiaoyu
+  server: 52.56.88.106
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 09 - xiaoyu
   server: 57.129.113.16
   port: 8388
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 07 - xiaoyu
-  server: 193.108.117.61
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 08 - xiaoyu
-  server: 217.217.222.230
-  port: 20003
-  udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 09 - xiaoyu
-  server: 193.108.119.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇩🇪 德国 (Germany) 10 - xiaoyu
-  server: 83.243.86.189
+  server: 18.184.73.95
   port: 443
   udp: true
-  type: vless
-  uuid: cd78f948-69a7-43e6-b1b3-fa09eba50d5d
-  tls: true
-  reality-opts:
-    public-key: jfPQXsfvAIZNCDFvW_W3n3Akt6HJv1GD6XaWSApmPGk
-    short-id: 3d6eb45b18abfd6a
-  servername: www.tradingview.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 (Germany) 11 - xiaoyu
-  server: 139.162.132.4
-  port: 8443
+  server: 34.253.233.209
+  port: 443
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: CnO6uvEL/Z7oMo1rnBE26TAPHx8sNgWq6rROeHYoQsA=
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
 - name: 🇩🇪 德国 (Germany) 12 - xiaoyu
+  server: 3.252.189.28
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 13 - xiaoyu
+  server: 54.247.223.133
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 14 - xiaoyu
+  server: 18.159.62.26
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 (Germany) 15 - xiaoyu
   server: 163.245.42.56
   port: 443
   udp: true
@@ -119,30 +113,44 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 13 - xiaoyu
-  server: 91.107.169.224
-  port: 80
-  udp: true
-  type: vmess
-  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-- name: 🇩🇪 德国 (Germany) 14 - xiaoyu
-  server: 91.98.98.152
+- name: 🇩🇪 德国 (Germany) 16 - xiaoyu
+  server: 31.76.249.241
   port: 443
   udp: true
   type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
-    short-id: 158e0d07275f5969
-  servername: www.asus.com
+    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
+    short-id: 4fa44664f6a566d3
+  servername: grr.milas.click
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 17 - xiaoyu
+  server: 89.163.239.238
+  port: 2053
+  udp: true
+  type: vless
+  uuid: 02974d2b-518f-4f95-91cc-b145b6e4805e
+  tls: true
+  reality-opts:
+    public-key: vZmTxEoOhD-VAACucx2KmzWaKlYyXdkkUUv0RzlDsgo
+    short-id: 2fa414c6dd1189db
+  servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 15 - xiaoyu
-  server: 82.153.62.8
+- name: 🇩🇪 德国 (Germany) 18 - xiaoyu
+  server: 82.153.62.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 19 - xiaoyu
+  server: 82.153.62.26
   port: 1270
   udp: true
   type: vmess
@@ -152,39 +160,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 16 - xiaoyu
-  server: 151.241.173.174
-  port: 443
-  udp: true
-  type: vless
-  uuid: 188d6799-e350-489d-929a-9a598fdf187f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
-    short-id: e868a1491c7bbafe
-  servername: www.apple.com
-  client-fingerprint: ''
-- name: 🇩🇪 德国 (Germany) 17 - xiaoyu
-  server: 9.247.23.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 18 - xiaoyu
-  server: 54.170.182.41
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 19 - xiaoyu
+- name: 🇩🇪 德国 (Germany) 20 - xiaoyu
   server: 217.60.30.229
   port: 443
   udp: true
@@ -196,116 +172,7 @@ proxies:
     public-key: dyFdd14ulopER6RRVVV-xZG1iC05eYiZXRim2jWv8Hw
   servername: gm2.omgcloud.ru
   client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 20 - xiaoyu
-  server: 177.3.216.57
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
-  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 21 - xiaoyu
-  server: 82.153.62.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 22 - xiaoyu
-  server: 31.58.118.183
-  port: 443
-  udp: true
-  type: hysteria2
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 23 - xiaoyu
-  server: 82.153.62.71
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 24 - xiaoyu
-  server: 178.208.178.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 25 - xiaoyu
-  server: 57.129.41.216
-  port: 80
-  udp: true
-  type: vless
-  uuid: 18535741-e8b3-4b43-9348-785b55936751
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇩🇪 德国 (Germany) 26 - xiaoyu
-  server: 13.38.46.30
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 27 - xiaoyu
-  server: 217.60.30.231
-  port: 443
-  udp: true
-  type: vless
-  uuid: e6542397-e076-430d-b24b-f585d404f4c8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: K_pbb3rxDMGBpWdqzl85nO5yHEPL7FvK1ghIEMhXO2k
-  servername: gm5.omgcloud.ru
-  client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 28 - xiaoyu
-  server: 13.39.158.181
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-- name: 🇩🇪 德国 (Germany) 29 - xiaoyu
-  server: 3.250.11.235
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 30 - xiaoyu
-  server: 82.118.19.153
-  port: 443
-  udp: true
-  type: vless
-  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
-    short-id: 670ed9f350bd8ee0
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 31 - xiaoyu
   server: 217.216.246.8
   port: 1270
   udp: true
@@ -316,15 +183,201 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 32 - xiaoyu
-  server: 34.243.251.175
+- name: 🇩🇪 德国 (Germany) 22 - xiaoyu
+  server: 82.153.62.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 23 - xiaoyu
+  server: 151.241.173.79
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
+    short-id: c0129ed0f372d951
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 24 - xiaoyu
+  server: 217.60.94.247
+  port: 443
+  udp: true
+  type: hysteria2
+  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
+  sni: dc1.evilnet.lat
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 25 - xiaoyu
+  server: 185.126.67.24
+  port: 443
+  udp: true
+  type: vless
+  uuid: 5bd05714-568b-49de-a279-e5738c08e7e1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 6P1dHRSoTDXBsWIRc-mBcdMokDBtjGPdMpV6IQCB6n0
+  servername: de6.omgcloud.ru
+  client-fingerprint: edge
+- name: 🇩🇪 德国 (Germany) 26 - xiaoyu
+  server: 178.208.178.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 27 - xiaoyu
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 28 - xiaoyu
+  server: 217.217.222.230
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: 217.217.222.230
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 29 - xiaoyu
+  server: 176.34.148.10
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇩🇪 德国 (Germany) 30 - xiaoyu
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 (Germany) 31 - xiaoyu
+  server: 82.153.62.71
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 32 - xiaoyu
+  server: 78.47.57.251
+  port: 443
+  udp: true
+  type: vless
+  uuid: df51af29-7422-4aa7-84ce-6b3a02f06572
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE
+    short-id: a7eaa85e1caf87f3
+  servername: www.asus.com
+  client-fingerprint: firefox
 - name: 🇩🇪 德国 (Germany) 33 - xiaoyu
-  server: 191.217.215.228
+  server: 57.129.41.216
+  port: 80
+  udp: true
+  type: vless
+  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: OV-Germany1.09vpn.com
+- name: 🇩🇪 德国 (Germany) 34 - xiaoyu
+  server: 93.152.211.149
+  port: 443
+  udp: true
+  type: vless
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: kgngbzTtv6RbWXRn8xlSZNkx6HUw-u1wbSXl8VF0ZyA
+    short-id: 665d61a5
+  servername: www.uni-goettingen.de
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 35 - xiaoyu
+  server: 217.60.190.137
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
+  servername: gm.omgcloud.ru
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 36 - xiaoyu
+  server: 45.144.53.235
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: myZ1bQgoznajR6Mb_CDb6X4S3vCAfNPLSt9VRr2Q6SE
+  servername: gmb.khinikadze.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 37 - xiaoyu
+  server: 217.60.190.121
+  port: 443
+  udp: true
+  type: vless
+  uuid: dea35e3c-ab1d-4ee5-af95-65777d393149
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: T-qDypPpfavzWteKpx1KjpW1USCjkBvNc6mzpRglw00
+    short-id: e496f788cd4b7402
+  servername: de.srv.hiddenmedia.pw
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 38 - xiaoyu
+  server: 145.79.177.201
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 (Germany) 39 - xiaoyu
+  server: hhhhh.apruxdomain.lol
+  port: 443
+  udp: true
+  type: hysteria2
+  password: t2lvBYjIC4MotWkAiOwURbQKd25rtE3O
+  sni: hhhhh.apruxdomain.lol
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: qtcRpbf5MPDoZwa2cjpDv5c3
+- name: 🇩🇪 德国 (Germany) 40 - xiaoyu
+  server: 185.125.50.21
   port: 2096
   udp: true
   type: vless
@@ -336,9 +389,7 @@ proxies:
   network: ws
   ws-opts:
     path: /cdn/v3/live
-    headers:
-      Host: st3b6e5.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 34 - xiaoyu
+- name: 🇩🇪 德国 (Germany) 41 - xiaoyu
   server: 82.39.171.12
   port: 443
   udp: true
@@ -350,42 +401,21 @@ proxies:
     public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
     short-id: c39cc7310a
   servername: yahoo.com
-  client-fingerprint: ios
-- name: 🇩🇪 德国 (Germany) 35 - xiaoyu
-  server: 84.75.64.151
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 42 - xiaoyu
+  server: 161.104.106.131
   port: 443
   udp: true
   type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
   tls: true
-  reality-opts:
-    public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-    short-id: 755b0495328ac861
-  servername: c3c488t.de27.hopnode.icu
-  client-fingerprint: random
-- name: 🇩🇪 德国 (Germany) 36 - xiaoyu
-  server: 3.252.189.28
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-- name: 🇩🇪 德国 (Germany) 37 - xiaoyu
-  server: 45.88.177.7
-  port: 443
-  udp: true
-  type: vless
-  uuid: a57053d6-951d-42b2-8e2c-4dfac899615a
-  tls: true
-  reality-opts:
-    public-key: mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY
-    short-id: c8df58dd5062193b
-  servername: assets.sosun4ik.top
+  servername: brookhaven.moltex.click
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc-matryoshka-entry-9x4q
-- name: 🇩🇪 德国 (Germany) 38 - xiaoyu
+    grpc-service-name: glush.wifi.v1
+- name: 🇩🇪 德国 (Germany) 43 - xiaoyu
   server: 46.62.152.237
   port: 8009
   udp: true
@@ -395,7 +425,46 @@ proxies:
   servername: hy.cksurge.ir
   skip-cert-verify: false
   client-fingerprint: edge
-- name: 🇩🇪 德国 (Germany) 39 - xiaoyu
+- name: 🇩🇪 德国 (Germany) 44 - xiaoyu
+  server: 151.241.173.122
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇩🇪 德国 (Germany) 45 - xiaoyu
+  server: 151.241.173.174
+  port: 443
+  udp: true
+  type: vless
+  uuid: 188d6799-e350-489d-929a-9a598fdf187f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU
+    short-id: e868a1491c7bbafe
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 46 - xiaoyu
+  server: leviko-de6323.shopingggg.ir
+  port: 443
+  udp: true
+  type: vless
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GWAB1Wid-gJl3-jfLmi_2Ab4qv_2pPEJZlnK2hNQczk
+    short-id: 158e0d07275f5969
+  servername: www.asus.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 (Germany) 47 - xiaoyu
   server: passgertuntls04.passershopir9803.top
   port: 443
   udp: true
@@ -410,106 +479,60 @@ proxies:
     path: /vr1027
     headers:
       Host: passgerdir02.passershopir9803.top
-- name: 🇩🇪 德国 (Germany) 40 - xiaoyu
-  server: gm.omgcloud.ru
+- name: 🇩🇪 德国 (Germany) 48 - xiaoyu
+  server: vellum.filnex.baby
   port: 443
   udp: true
   type: vless
-  uuid: b8cd379e-a275-4893-b6ee-4d45f8d36b9d
-  flow: xtls-rprx-vision
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
   tls: true
-  reality-opts:
-    public-key: itsS6za7iFNd95yoam90fiLq9zrm80YEP4oKyxyAMHI
-  servername: gm.omgcloud.ru
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 41 - xiaoyu
-  server: 45.88.177.7
-  port: 443
-  udp: true
-  type: vless
-  uuid: c3f4c473-7949-45e8-b2b7-34ef8f26e0f7
-  tls: true
-  reality-opts:
-    public-key: mLdPAy9YYHWYCd0p8tNjc84qZn6QVfIQ1klcZMjHxFY
-    short-id: c8df58dd5062193b
-  servername: assets.sosun4ik.top
+  servername: rookery.moltex.click
+  skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: grpc-matryoshka-entry-9x4q
-- name: 🇩🇪 德国 (Germany) 42 - xiaoyu
-  server: 188.225.83.219
-  port: 443
+    grpc-service-name: glush.de3.v1
+- name: 🇩🇪 德国 (Germany) 49 - xiaoyu
+  server: 104.17.145.145
+  port: 2083
   udp: true
-  type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 43 - xiaoyu
-  server: 188.225.39.176
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 44 - xiaoyu
-  server: 45.152.167.40
-  port: 42
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: fn4qmSkSUL64wA26yeKRaA
-- name: 🇩🇪 德国 (Germany) 45 - xiaoyu
-  server: 188.225.38.181
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  sni: www.godotengine.org
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 46 - xiaoyu
-  server: 31.76.249.241
+  type: vless
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  tls: true
+  servername: site.check-looks.space
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: site.check-looks.space
+- name: 🇩🇪 德国 (Germany) 50 - xiaoyu
+  server: spindle.filnex.baby
   port: 443
   udp: true
   type: vless
-  uuid: 99da6992-4484-415b-b46f-6fd93b802bb6
-  flow: xtls-rprx-vision
+  uuid: 6b93f3e0-39f5-41b6-8acd-f42ebc83ca1d
   tls: true
-  reality-opts:
-    public-key: pJpaRasoceUeRDJTXEZNnKT3yW5IocPXudB_B7_rBR0
-    short-id: 4fa44664f6a566d3
-  servername: grr.milas.click
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 47 - xiaoyu
-  server: 194.87.227.156
-  port: 2096
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  servername: st274df.rumedia-cdn.com
+  servername: elderglade.elvano.website
   skip-cert-verify: false
   client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /cdn/v3/live
+    path: /api/de5/stream
     headers:
-      Host: st274df.rumedia-cdn.com
-- name: 🇩🇪 德国 (Germany) 48 - xiaoyu
-  server: 151.241.173.79
-  port: 443
+      Host: spindle.filnex.baby
+- name: 🇩🇪 德国 (Germany) 51 - xiaoyu
+  server: 194.87.227.156
+  port: 2053
   udp: true
   type: vless
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 49 - xiaoyu
+  servername: 194.87.227.156
+  skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 52 - xiaoyu
   server: 31.77.10.49
   port: 443
   udp: true
@@ -522,30 +545,44 @@ proxies:
     short-id: b7f1063a40
   servername: www.nvidia.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 50 - xiaoyu
-  server: 151.241.173.112
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1e938e70-de83-4ab3-94dd-7413e5341366
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: v5nETViDgQBMLUaX3SDx785goXpunHLMVTVQ-p-fTEk
-    short-id: 8a8fb1485bee7c6b
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 (Germany) 51 - xiaoyu
+- name: 🇩🇪 德国 (Germany) 53 - xiaoyu
   server: 194.87.227.156
-  port: 2053
+  port: 2096
   udp: true
   type: vless
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  flow: xtls-rprx-vision
   tls: true
-  servername: 194.87.227.156
+  servername: st274df.rumedia-cdn.com
   skip-cert-verify: false
   client-fingerprint: safari
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+    headers:
+      Host: st274df.rumedia-cdn.com
+- name: 🇩🇪 德国 (Germany) 54 - xiaoyu
+  server: 80.253.251.2
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: lPqY7vP1FQ6EN47cUqw2a5tZXA_GAqF_
+- name: 🇩🇪 德国 (Germany) 55 - xiaoyu
+  server: 188.225.83.219
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- name: 🇩🇪 德国 (Germany) 56 - xiaoyu
+  server: 188.225.39.176
+  port: 443
+  udp: true
+  type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -602,6 +639,11 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 49 - xiaoyu
   - 🇩🇪 德国 (Germany) 50 - xiaoyu
   - 🇩🇪 德国 (Germany) 51 - xiaoyu
+  - 🇩🇪 德国 (Germany) 52 - xiaoyu
+  - 🇩🇪 德国 (Germany) 53 - xiaoyu
+  - 🇩🇪 德国 (Germany) 54 - xiaoyu
+  - 🇩🇪 德国 (Germany) 55 - xiaoyu
+  - 🇩🇪 德国 (Germany) 56 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -658,5 +700,10 @@ proxy-groups:
   - 🇩🇪 德国 (Germany) 49 - xiaoyu
   - 🇩🇪 德国 (Germany) 50 - xiaoyu
   - 🇩🇪 德国 (Germany) 51 - xiaoyu
+  - 🇩🇪 德国 (Germany) 52 - xiaoyu
+  - 🇩🇪 德国 (Germany) 53 - xiaoyu
+  - 🇩🇪 德国 (Germany) 54 - xiaoyu
+  - 🇩🇪 德国 (Germany) 55 - xiaoyu
+  - 🇩🇪 德国 (Germany) 56 - xiaoyu
 rules:
 - MATCH,PROXIES
