@@ -5,13 +5,59 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - xiaoyu
+  server: 85.121.245.200
+  port: 2096
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: afbb4e0c-47a7-4fa4-bf9d-ee1793a29d97
+- name: 🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu
+  server: 43.154.98.199
+  port: 18888
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 4b6bc6ca5a8dc860
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu
   server: 151.247.44.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu
+  server: 87.83.171.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu
+  server: 152.32.254.68
+  port: 5010
+  udp: true
+  type: hysteria2
+  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
+  sni: 152.32.254.68
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu
   server: 151.247.44.7
   port: 52014
   udp: true
@@ -24,7 +70,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu
   server: 151.247.44.6
   port: 11371
   udp: true
@@ -35,7 +81,28 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu
+  server: 94.74.122.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7bfb0c9a-7439-41c8-ad1c-cd922b60c958
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: qzoG-cG8dG_C1T2tsWnWgooE9eekntARY0fVGIyg4Fg
+    short-id: c11a9913
+  servername: dl.google.com
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c2%25a8%25c3%25b0%25c2%259f%25c2%2587%25c2%25b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
   server: 151.247.44.17
   port: 1270
   udp: true
@@ -46,18 +113,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu
-  server: 87.83.171.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
   server: 185.14.47.138
   port: 443
   udp: true
@@ -65,34 +121,28 @@ proxies:
   password: UX82473651
   sni: peaceful-lamprey.otter826.click
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu
-  server: 151.247.44.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
   server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  sni: https%25253a%25252f%25252ft.me%25252fclashv8%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
   skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu
-  server: 202.146.222.29
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
+  server: 119.8.57.234
   port: 443
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%253a%252f%252ft.me%252fwangcai2%255cx9f%255cx87%255cx9f%255cx87
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu
+  type: vless
+  uuid: 7bfb0c9a-7439-41c8-ad1c-cd922b60c958
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: _Nlkwj_llvUBhkQp4-D0IPj1TgzkNZgv2b0Jh-h1Q2A
+    short-id: 67e6636dead966b6
+  servername: dl-cdn.alpinelinux.org
+  client-fingerprint: firefox
+- name: 🇭🇰 中国香港 (Hong Kong) 15 - xiaoyu
   server: 210.0.244.253
   port: 443
   udp: true
@@ -103,24 +153,7 @@ proxies:
     public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
     short-id: ca82ffe0b09674f2
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- name: 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
-  server: 43.154.98.199
-  port: 18888
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: 4b6bc6ca5a8dc860
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -138,6 +171,9 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 15 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -155,5 +191,8 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 15 - xiaoyu
 rules:
 - MATCH,PROXIES

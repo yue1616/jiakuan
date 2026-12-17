@@ -5,21 +5,109 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇪 比利时 (Belgium) 01 - xiaoyu
-  server: 188.191.111.29
+  server: 82.152.192.87
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 02 - xiaoyu
-  server: 82.152.192.250
+  server: 188.191.111.39
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 (Belgium) 03 - xiaoyu
-  server: 82.152.192.183
+  server: 82.152.192.95
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 04 - xiaoyu
+  server: 188.191.111.49
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 05 - xiaoyu
+  server: 82.152.192.242
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 06 - xiaoyu
+  server: 82.152.192.111
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 07 - xiaoyu
+  server: 188.191.111.29
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 08 - xiaoyu
+  server: 82.152.192.162
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 09 - xiaoyu
+  server: 82.152.192.250
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 10 - xiaoyu
+  server: 82.152.192.226
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 11 - xiaoyu
+  server: 82.152.192.154
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 12 - xiaoyu
+  server: 82.152.192.218
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 13 - xiaoyu
+  server: 82.152.192.194
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇪 比利时 (Belgium) 14 - xiaoyu
+  server: 82.152.192.110
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 15 - xiaoyu
+  server: 82.152.192.21
   port: 11371
   udp: true
   type: vmess
@@ -29,7 +117,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 04 - xiaoyu
+- name: 🇧🇪 比利时 (Belgium) 16 - xiaoyu
+  server: 82.152.192.64
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 17 - xiaoyu
+  server: 82.152.192.118
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 18 - xiaoyu
   server: 82.152.192.7
   port: 52014
   udp: true
@@ -42,40 +152,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇧🇪 比利时 (Belgium) 05 - xiaoyu
-  server: 82.152.192.118
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 06 - xiaoyu
-  server: 82.152.192.64
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 07 - xiaoyu
-  server: 82.152.192.38
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 08 - xiaoyu
+- name: 🇧🇪 比利时 (Belgium) 19 - xiaoyu
   server: 82.152.192.161
   port: 1270
   udp: true
@@ -86,9 +163,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 09 - xiaoyu
-  server: 82.152.192.110
-  port: 1270
+- name: 🇧🇪 比利时 (Belgium) 20 - xiaoyu
+  server: 82.152.192.183
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -97,7 +174,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 10 - xiaoyu
+- name: 🇧🇪 比利时 (Belgium) 21 - xiaoyu
   server: 188.191.111.8
   port: 1270
   udp: true
@@ -108,7 +185,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 11 - xiaoyu
+- name: 🇧🇪 比利时 (Belgium) 22 - xiaoyu
   server: 82.152.192.233
   port: 1270
   udp: true
@@ -119,7 +196,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 12 - xiaoyu
+- name: 🇧🇪 比利时 (Belgium) 23 - xiaoyu
+  server: 82.152.192.38
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 (Belgium) 24 - xiaoyu
   server: 195.86.42.144
   port: 1270
   udp: true
@@ -130,17 +218,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 (Belgium) 13 - xiaoyu
-  server: 82.152.192.21
-  port: 11371
+- name: 🇧🇪 比利时 (Belgium) 25 - xiaoyu
+  server: 82.152.192.30
+  port: 52014
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -159,6 +249,18 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 11 - xiaoyu
   - 🇧🇪 比利时 (Belgium) 12 - xiaoyu
   - 🇧🇪 比利时 (Belgium) 13 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 14 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 15 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 16 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 17 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 18 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 19 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 20 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 21 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 22 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 23 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 24 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 25 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -177,5 +279,17 @@ proxy-groups:
   - 🇧🇪 比利时 (Belgium) 11 - xiaoyu
   - 🇧🇪 比利时 (Belgium) 12 - xiaoyu
   - 🇧🇪 比利时 (Belgium) 13 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 14 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 15 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 16 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 17 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 18 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 19 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 20 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 21 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 22 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 23 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 24 - xiaoyu
+  - 🇧🇪 比利时 (Belgium) 25 - xiaoyu
 rules:
 - MATCH,PROXIES
