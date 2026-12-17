@@ -38,12 +38,26 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 03 - xiaoyu",
+      "server": "186.241.190.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇯 TJ 01 - xiaoyu",
-        "🇹🇯 TJ 02 - xiaoyu"
+        "🇹🇯 TJ 02 - xiaoyu",
+        "🇹🇯 TJ 03 - xiaoyu"
       ]
     },
     {
@@ -51,7 +65,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇯 TJ 01 - xiaoyu",
-        "🇹🇯 TJ 02 - xiaoyu"
+        "🇹🇯 TJ 02 - xiaoyu",
+        "🇹🇯 TJ 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

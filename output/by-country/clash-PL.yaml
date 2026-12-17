@@ -6,61 +6,52 @@ log-level: info
 proxies:
 - name: 🇵🇱 波兰 (Poland) 01 - xiaoyu
   server: 217.30.10.44
-  port: 9006
+  port: 9076
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: FAdUvMJUq5vDgKEq
+  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 02 - xiaoyu
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 (Poland) 03 - xiaoyu
   server: 217.30.10.44
   port: 9095
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: N7j3pdTYkKmsy8CR
-- name: 🇵🇱 波兰 (Poland) 03 - xiaoyu
-  server: 217.30.10.44
-  port: 9076
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S2zDyyPcmZN2h8EC
 - name: 🇵🇱 波兰 (Poland) 04 - xiaoyu
-  server: 217.30.10.44
-  port: 9071
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mENfxTFQpRKKh4As
-- name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
-  server: 217.30.10.44
-  port: 9062
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: tkhHVxxfM2QErBWe
-- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
-  server: 217.30.10.44
-  port: 9099
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
-- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
-  server: 217.30.10.44
-  port: 9052
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: jt2ekBNc9HuVtm2a
-- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
   server: 217.30.10.44
   port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
-- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 05 - xiaoyu
+  server: 217.30.10.44
+  port: 9006
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+- name: 🇵🇱 波兰 (Poland) 06 - xiaoyu
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 (Poland) 07 - xiaoyu
   server: 178.95.224.6
   port: 11371
   udp: true
@@ -71,7 +62,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 08 - xiaoyu
   server: 178.95.224.8
   port: 1270
   udp: true
@@ -82,7 +73,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇵🇱 波兰 (Poland) 11 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 09 - xiaoyu
   server: 178.95.224.7
   port: 52014
   udp: true
@@ -94,73 +85,34 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 12 - xiaoyu
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 10 - xiaoyu
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  type: vmess
+  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+- name: 🇵🇱 波兰 (Poland) 11 - xiaoyu
   server: 31.59.159.28
   port: 443
   udp: true
   type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
+  uuid: a341fa62-790d-47d5-919d-33d7c183b9a1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 13 - xiaoyu
-  server: 31.59.159.23
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 14 - xiaoyu
-  server: 31.59.159.27
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 15 - xiaoyu
-  server: 31.59.159.30
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 16 - xiaoyu
-  server: 31.59.159.32
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 17 - xiaoyu
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 (Poland) 12 - xiaoyu
   server: 31.59.159.25
   port: 443
   udp: true
@@ -172,67 +124,20 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 18 - xiaoyu
-  server: 31.59.159.21
+  client-fingerprint: ''
+- name: 🇵🇱 波兰 (Poland) 13 - xiaoyu
+  server: 0dbe20t.pl9.pellwick.top
   port: 443
   udp: true
   type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
+  uuid: cd4d6821-8096-4f63-b853-9e587d72dadc
   tls: true
   reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
+    public-key: NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM
+    short-id: a0b179dd8354b7b2
+  servername: 0dbe20t.pl9.pellwick.top
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 (Poland) 19 - xiaoyu
-  server: plk.milas.click
-  port: 443
-  udp: true
-  type: vless
-  uuid: bd433ebf-41a3-44e1-98d7-4d5006b93def
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
-    short-id: 4fa44664f6a566d3
-  servername: plk.milas.click
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 20 - xiaoyu
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 (Poland) 21 - xiaoyu
-  server: 82.40.62.137
-  port: 8443
-  udp: true
-  type: vless
-  uuid: d7111544-b755-5ee9-9e1e-97faf99bc6a0
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A
-    short-id: 52c92aac1925af3b
-  servername: pl.illusion-vpn.ru
-  client-fingerprint: chrome
-- name: 🇵🇱 波兰 (Poland) 22 - xiaoyu
-  server: 31.77.75.78.sslip.io
-  port: 8388
-  udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8=
-- name: 🇵🇱 波兰 (Poland) 23 - xiaoyu
+- name: 🇵🇱 波兰 (Poland) 14 - xiaoyu
   server: 150.251.113.34
   port: 443
   udp: true
@@ -264,15 +169,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 12 - xiaoyu
   - 🇵🇱 波兰 (Poland) 13 - xiaoyu
   - 🇵🇱 波兰 (Poland) 14 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 15 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 16 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 17 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 18 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 19 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 20 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 21 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 22 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 23 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -292,14 +188,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 12 - xiaoyu
   - 🇵🇱 波兰 (Poland) 13 - xiaoyu
   - 🇵🇱 波兰 (Poland) 14 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 15 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 16 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 17 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 18 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 19 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 20 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 21 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 22 - xiaoyu
-  - 🇵🇱 波兰 (Poland) 23 - xiaoyu
 rules:
 - MATCH,PROXIES

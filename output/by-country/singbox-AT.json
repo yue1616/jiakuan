@@ -12,17 +12,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 02 - xiaoyu",
-      "server": "95.177.87.56",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
     },
     {
       "type": "vmess",
@@ -40,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 04 - xiaoyu",
-      "server": "154.47.19.226",
+      "server": "95.177.87.56",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -64,12 +59,43 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 06 - xiaoyu",
-      "server": "152.53.1.57",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+      "server": "154.47.19.45",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 07 - xiaoyu",
+      "server": "31.77.117.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇦🇹 奥地利 (Austria) 08 - xiaoyu",
+      "server": "154.47.19.226",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
@@ -81,7 +107,9 @@
         "🇦🇹 奥地利 (Austria) 03 - xiaoyu",
         "🇦🇹 奥地利 (Austria) 04 - xiaoyu",
         "🇦🇹 奥地利 (Austria) 05 - xiaoyu",
-        "🇦🇹 奥地利 (Austria) 06 - xiaoyu"
+        "🇦🇹 奥地利 (Austria) 06 - xiaoyu",
+        "🇦🇹 奥地利 (Austria) 07 - xiaoyu",
+        "🇦🇹 奥地利 (Austria) 08 - xiaoyu"
       ]
     },
     {
@@ -93,7 +121,9 @@
         "🇦🇹 奥地利 (Austria) 03 - xiaoyu",
         "🇦🇹 奥地利 (Austria) 04 - xiaoyu",
         "🇦🇹 奥地利 (Austria) 05 - xiaoyu",
-        "🇦🇹 奥地利 (Austria) 06 - xiaoyu"
+        "🇦🇹 奥地利 (Austria) 06 - xiaoyu",
+        "🇦🇹 奥地利 (Austria) 07 - xiaoyu",
+        "🇦🇹 奥地利 (Austria) 08 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
