@@ -16,22 +16,8 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaoyu
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  server: 195.238.126.20
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -42,15 +28,55 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
   server: 195.238.126.20
-  port: 9068
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
+  server: 195.238.126.84
+  port: 9039
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qYEN5HX4JKeVCdEC
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
+  server: 195.238.126.20
+  port: 9011
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
 - name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu
-  server: 109.66.98.76
+  server: 195.238.126.20
+  port: 9002
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: b8KkNDjEd5QqFyRm
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
+  server: 195.238.126.20
+  port: 9086
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 37Z4TFCYhfxcpc9Q
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu
+  server: 45.15.179.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  tls: true
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu
+  server: 82.24.145.123
   port: 443
   udp: true
   type: vless
@@ -60,22 +86,7 @@ proxies:
     public-key: 6vRaxW5wgYF3lA90j71X9OWWIkLyCb7FgVz7NaitQmI
     short-id: 392a64e80208ccbf
   servername: ac41bet.lt1.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
-  server: 4a5b77g.lt2.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed
-  tls: true
-  reality-opts:
-    public-key: 9xYwAcECgoarIUROUQfchU4uPC6a0_kyIJIbFWkFv38
-    short-id: f3ce76012350ee61
-  servername: 4a5b77g.lt2.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5d370734886d
+  client-fingerprint: ''
 proxy-groups:
 - name: PROXIES
   type: select
@@ -88,6 +99,8 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -100,5 +113,7 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
+  - 🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu
+  - 🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu
 rules:
 - MATCH,PROXIES
