@@ -30,8 +30,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -41,8 +41,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -57,7 +57,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+  sni: off,tw
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
   server: vpn-tw-002.fastervpn.world
@@ -65,21 +65,8 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
+  sni: 'off'
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
-  server: 61.228.115.2
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 003be168-dcbe-4039-84c3-4af09cf9935e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: XCL389t6_Jiabw6hTUDYumXpL_pXlQyuFAb9STMBOnc
-    short-id: ea132acc
-  servername: v1-dy.ixigua.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -92,7 +79,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -105,6 +91,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
 rules:
 - MATCH,PROXIES

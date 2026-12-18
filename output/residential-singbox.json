@@ -5,9 +5,9 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu",
-      "server": "46.202.82.139",
-      "server_port": 8443,
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
+      "server": "66.132.239.9",
+      "server_port": 1443,
       "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
       "flow": "xtls-rprx-vision",
       "tls": {
@@ -15,12 +15,12 @@
         "server_name": "v1-dy.ixigua.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM",
-          "short_id": "c9aeca4f"
+          "public_key": "VTGBNIjbdTxr6_hOG9HN6QnefvBwLx_YRc4EzaYKqQ4",
+          "short_id": "c0056ef5"
         }
       }
     },
@@ -45,22 +45,45 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 英国 (United Kingdom) 04 (移动家宽) - xiaoyu",
+      "server": "46.202.82.139",
+      "server_port": 8443,
+      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "v1-dy.ixigua.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM",
+          "short_id": "c9aeca4f"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu",
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu",
+        "🇬🇧 英国 (United Kingdom) 04 (移动家宽) - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu",
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
         "🇻🇳 越南 (Vietnam) 02 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu",
+        "🇬🇧 英国 (United Kingdom) 04 (移动家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
