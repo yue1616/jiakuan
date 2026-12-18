@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - xiaoyu
+  server: 168.222.66.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -16,18 +27,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
-- name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  client-fingerprint: chrome
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   server: 168.222.66.15
   port: 11371
@@ -40,7 +40,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  server: 79.182.72.146
+  server: 188.132.174.106
   port: 443
   udp: true
   type: vless
@@ -51,7 +51,21 @@ proxies:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
   servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
+  client-fingerprint: chrome
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  server: tunel.new.admni.ir
+  port: 1122
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  server: 185.93.68.214
+  port: 2053
+  udp: true
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww==
 proxy-groups:
 - name: PROXIES
   type: select
@@ -61,6 +75,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -70,5 +86,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
 rules:
 - MATCH,PROXIES
