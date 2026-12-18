@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇬🇷 希腊 (Greece) 01 - xiaoyu",
-      "server": "82.47.179.25",
+      "server": "82.47.179.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -40,28 +40,7 @@
     {
       "type": "vless",
       "tag": "🇬🇷 希腊 (Greece) 03 - xiaoyu",
-      "server": "85.90.197.220",
-      "server_port": 443,
-      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
-          "short_id": "94acb54627612d43"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇷 希腊 (Greece) 04 - xiaoyu",
-      "server": "82.47.179.16",
+      "server": "82.47.179.25",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -70,7 +49,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -86,8 +65,7 @@
         "auto",
         "🇬🇷 希腊 (Greece) 01 - xiaoyu",
         "🇬🇷 希腊 (Greece) 02 - xiaoyu",
-        "🇬🇷 希腊 (Greece) 03 - xiaoyu",
-        "🇬🇷 希腊 (Greece) 04 - xiaoyu"
+        "🇬🇷 希腊 (Greece) 03 - xiaoyu"
       ]
     },
     {
@@ -96,8 +74,7 @@
       "outbounds": [
         "🇬🇷 希腊 (Greece) 01 - xiaoyu",
         "🇬🇷 希腊 (Greece) 02 - xiaoyu",
-        "🇬🇷 希腊 (Greece) 03 - xiaoyu",
-        "🇬🇷 希腊 (Greece) 04 - xiaoyu"
+        "🇬🇷 希腊 (Greece) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

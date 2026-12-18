@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu",
-      "server": "46.202.82.139",
-      "server_port": 8443,
-      "uuid": "003be168-dcbe-4039-84c3-4af09cf9935e",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaoyu",
+      "server": "87.82.61.106",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "v1-dy.ixigua.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "CuZT-xRS29IIEmZieEulZroAP8-_c_0fEyZqk253QTM",
-          "short_id": "c9aeca4f"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - xiaoyu"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

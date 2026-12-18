@@ -6,25 +6,25 @@ log-level: info
 proxies:
 - name: 🇧🇬 保加利亚 (Bulgaria) 01 - xiaoyu
   server: 213.183.63.60
-  port: 9085
+  port: 9061
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 9ej82EKe2gq7gLAM
+  password: 4R3hUfZ2FHhDmNcP
 - name: 🇧🇬 保加利亚 (Bulgaria) 02 - xiaoyu
-  server: 82.22.99.18
-  port: 19999
+  server: 213.183.63.60
+  port: 9049
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-cfb
+  password: PRBf4BS2HvJqtWxY
 - name: 🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu
   server: 213.183.63.60
-  port: 9054
+  port: 9028
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
+  password: 9eeJ2fwnZA5Fxgz8
 - name: 🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu
   server: 213.183.63.60
   port: 9066
@@ -34,20 +34,20 @@ proxies:
   password: 2KUaE2a8NWTvuCZ3
 - name: 🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu
   server: 213.183.63.60
-  port: 9064
+  port: 9085
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
+  password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu
-  server: 213.183.63.60
-  port: 9028
+  server: 82.22.99.9
+  port: 19999
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: 9eeJ2fwnZA5Fxgz8
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu
-  server: 82.22.99.9
+  server: 82.22.99.18
   port: 19999
   udp: true
   type: ss
@@ -55,18 +55,18 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu
   server: 213.183.63.60
-  port: 9061
+  port: 9030
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
+  password: GeregetR8cvQHzYr
 - name: 🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu
   server: 213.183.63.60
-  port: 9098
+  port: 9054
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
+  password: VcFuyXvND2yQWSFY
 - name: 🇧🇬 保加利亚 (Bulgaria) 10 - xiaoyu
   server: 82.22.99.6
   port: 11371
@@ -78,6 +78,24 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 11 - xiaoyu
+  server: 82.22.99.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇬 保加利亚 (Bulgaria) 12 - xiaoyu
+  server: 213.183.63.60
+  port: 9064
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: cp8pRSUAyLhTfVWH
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,6 +111,8 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 10 - xiaoyu
+  - 🇧🇬 保加利亚 (Bulgaria) 11 - xiaoyu
+  - 🇧🇬 保加利亚 (Bulgaria) 12 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +128,7 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu
   - 🇧🇬 保加利亚 (Bulgaria) 10 - xiaoyu
+  - 🇧🇬 保加利亚 (Bulgaria) 11 - xiaoyu
+  - 🇧🇬 保加利亚 (Bulgaria) 12 - xiaoyu
 rules:
 - MATCH,PROXIES
