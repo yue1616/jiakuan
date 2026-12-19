@@ -12,14 +12,14 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaoyu
-  server: 178.94.237.9
+  server: 143.244.46.241
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaoyu
-  server: 143.244.46.241
+  server: 178.94.237.9
   port: 19999
   udp: true
   type: ss
@@ -45,6 +45,12 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaoyu
+  server: 87.76.154.28
+  port: 57231
+  udp: true
+  type: vless
+  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
 proxy-groups:
 - name: PROXIES
   type: select
@@ -55,6 +61,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaoyu
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -65,5 +72,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 03 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaoyu
+  - 🇺🇦 乌克兰 (Ukraine) 06 - xiaoyu
 rules:
 - MATCH,PROXIES

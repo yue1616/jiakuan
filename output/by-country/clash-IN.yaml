@@ -23,8 +23,21 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 03 - xiaoyu
+  server: 155.117.141.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 04 - xiaoyu
   server: 155.117.141.8
   port: 1270
   udp: true
@@ -35,7 +48,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 04 - xiaoyu
+- name: 🇮🇳 印度 (India) 05 - xiaoyu
   server: 155.117.141.15
   port: 11371
   udp: true
@@ -46,7 +59,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇮🇳 印度 (India) 05 - xiaoyu
+- name: 🇮🇳 印度 (India) 06 - xiaoyu
   server: 178.212.35.198
   port: 443
   udp: true
@@ -57,8 +70,8 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 06 - xiaoyu
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 07 - xiaoyu
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -69,6 +82,19 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- name: 🇮🇳 印度 (India) 08 - xiaoyu
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: in-152.67.8.205-0184
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,6 +106,8 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
   - 🇮🇳 印度 (India) 06 - xiaoyu
+  - 🇮🇳 印度 (India) 07 - xiaoyu
+  - 🇮🇳 印度 (India) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -91,5 +119,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - xiaoyu
   - 🇮🇳 印度 (India) 05 - xiaoyu
   - 🇮🇳 印度 (India) 06 - xiaoyu
+  - 🇮🇳 印度 (India) 07 - xiaoyu
+  - 🇮🇳 印度 (India) 08 - xiaoyu
 rules:
 - MATCH,PROXIES
