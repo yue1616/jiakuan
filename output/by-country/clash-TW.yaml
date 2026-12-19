@@ -30,6 +30,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
+  server: 136.176.200.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
   server: 136.176.200.6
   port: 11371
   udp: true
@@ -40,7 +51,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
+  server: 103.115.109.49
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%2525253a
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
   server: 160.187.100.109
   port: 443
   udp: true
@@ -48,14 +67,17 @@ proxies:
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   sni: 160.187.100.109
   skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
-  server: 103.115.109.49
+- name: 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
+  server: 1.165.9.27
   port: 443
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2🇨🇳
-  skip-cert-verify: true
+  type: trojan
+  password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
+  sni: zephyr-tw2.bpca2026.top
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /images
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,6 +89,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,5 +102,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 07 - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 08 - xiaoyu
 rules:
 - MATCH,PROXIES
