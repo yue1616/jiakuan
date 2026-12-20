@@ -24,12 +24,21 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu"
       ]
     },
     {
@@ -37,7 +46,8 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
