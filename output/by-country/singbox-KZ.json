@@ -6,7 +6,7 @@
     {
       "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
-      "server": "3h-kazakhstan1.09vpn.com",
+      "server": "38.107.234.57",
       "server_port": 80,
       "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
       "security": "auto",
@@ -19,8 +19,35 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
+      "server": "38.107.234.57",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/",
+        "headers": {
+          "Host": "viber.com"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
       "server": "38.107.234.57",
       "server_port": 8443,
       "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
@@ -35,12 +62,27 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu",
+      "server": "3h-kazakhstan1.09vpn.com",
+      "server_port": 80,
+      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/vmess/"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu"
       ]
     },
     {
@@ -48,7 +90,10 @@
       "tag": "auto",
       "outbounds": [
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
