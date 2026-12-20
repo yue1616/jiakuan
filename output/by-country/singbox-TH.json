@@ -39,15 +39,17 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 04 - xiaoyu",
-      "server": "8.213.195.38",
-      "server_port": 31674,
-      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
-      "security": "auto",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
       "transport": {
         "type": "ws",
-        "path": "/111"
+        "path": "/hag",
+        "headers": {
+          "Host": "dqui7e5fwurxg.cloudfront.net"
+        }
       }
     },
     {
@@ -65,31 +67,15 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 06 - xiaoyu",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/hag",
-        "headers": {
-          "Host": "dqui7e5fwurxg.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaoyu",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
+        "path": "/111"
       }
     },
     {
@@ -102,8 +88,7 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaoyu",
         "🇹🇭 泰国 (Thailand) 04 - xiaoyu",
         "🇹🇭 泰国 (Thailand) 05 - xiaoyu",
-        "🇹🇭 泰国 (Thailand) 06 - xiaoyu",
-        "🇹🇭 泰国 (Thailand) 07 - xiaoyu"
+        "🇹🇭 泰国 (Thailand) 06 - xiaoyu"
       ]
     },
     {
@@ -115,8 +100,7 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaoyu",
         "🇹🇭 泰国 (Thailand) 04 - xiaoyu",
         "🇹🇭 泰国 (Thailand) 05 - xiaoyu",
-        "🇹🇭 泰国 (Thailand) 06 - xiaoyu",
-        "🇹🇭 泰国 (Thailand) 07 - xiaoyu"
+        "🇹🇭 泰国 (Thailand) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
