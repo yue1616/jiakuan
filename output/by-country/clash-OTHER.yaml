@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
-  server: 188.114.97.3
-  port: 2083
+- name: 🌐 其他地区 (Other) 01 - xiaoyu
+  server: 104.26.14.111
+  port: 8443
   udp: true
   type: vless
-  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  uuid: 75689fde-9424-4005-aece-5718bb202b8a
   tls: true
-  servername: newwk1.f1w.de5.net
+  servername: lfk45ky1.zibayeman.com
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: newwk1.f1w.de5.net
+      Host: lfk45ky1.zibayeman.com
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
+  - 🌐 其他地区 (Other) 01 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - xiaoyu
+  - 🌐 其他地区 (Other) 01 - xiaoyu
 rules:
 - MATCH,PROXIES
