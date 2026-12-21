@@ -4,12 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "type": "vless",
+      "tag": "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
+      "server": "188.114.97.3",
+      "server_port": 2083,
+      "uuid": "d342d11e-d424-4583-b36e-524ab1f0afa4",
+      "tls": {
+        "enabled": true,
+        "server_name": "newwk1.f1w.de5.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "newwk1.f1w.de5.net"
+        }
+      }
     },
     {
       "type": "trojan",
@@ -24,20 +39,71 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu",
+      "server": "trtn.fusetea.ir",
+      "server_port": 4050,
+      "method": "chacha20-ietf-poly1305",
+      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
+      "server": "f01.fzvip1.com",
+      "server_port": 27120,
+      "password": "5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4",
+      "tls": {
+        "enabled": true,
+        "server_name": "f01.fzvip1.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaoyu",
+      "server": "vi.amiranvip.sbs",
+      "server_port": 8880,
+      "uuid": "8110f4c1-9f71-464c-bb3e-8f573fdd82f0",
+      "tls": {
+        "enabled": true,
+        "server_name": "vi.amiranvip.sbs",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/app/v1/configuration",
+        "host": "vi.amiranvip.sbs"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
+        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu"
+        "🇺🇸 美国 (United States) 01 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu",
+        "🇹🇷 土耳其 (Turkey) 03 (移动家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
+        "🇩🇪 德国 (Germany) 05 (移动家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
