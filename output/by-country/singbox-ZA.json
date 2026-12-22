@@ -6,22 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaoyu",
-      "server": "102.37.156.224",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02 - xiaoyu",
-      "server": "102.133.165.160",
-      "server_port": 16233,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 03 - xiaoyu",
       "server": "217.217.207.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,11 +13,27 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 04 - xiaoyu",
+      "tag": "🇿🇦 南非 (South Africa) 02 - xiaoyu",
       "server": "217.217.207.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 - xiaoyu",
+      "server": "102.133.165.160",
+      "server_port": 16233,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 04 - xiaoyu",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
       "type": "shadowsocks",
@@ -83,6 +83,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 09 - xiaoyu",
+      "server": "217.217.207.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -94,7 +107,8 @@
         "🇿🇦 南非 (South Africa) 05 - xiaoyu",
         "🇿🇦 南非 (South Africa) 06 - xiaoyu",
         "🇿🇦 南非 (South Africa) 07 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 08 - xiaoyu"
+        "🇿🇦 南非 (South Africa) 08 - xiaoyu",
+        "🇿🇦 南非 (South Africa) 09 - xiaoyu"
       ]
     },
     {
@@ -108,7 +122,8 @@
         "🇿🇦 南非 (South Africa) 05 - xiaoyu",
         "🇿🇦 南非 (South Africa) 06 - xiaoyu",
         "🇿🇦 南非 (South Africa) 07 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 08 - xiaoyu"
+        "🇿🇦 南非 (South Africa) 08 - xiaoyu",
+        "🇿🇦 南非 (South Africa) 09 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,8 +12,37 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 (Finland) 02 - xiaoyu",
+      "server": "213.176.92.148",
+      "server_port": 40647,
+      "method": "aes-256-gcm",
+      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
       "server": "107.149.35.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +63,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - xiaoyu",
+      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaoyu",
       "server": "95.216.27.15",
       "server_port": 8444,
       "password": "capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO",
@@ -50,7 +79,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
+      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaoyu",
       "server": "107.149.35.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -63,7 +92,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇮 芬兰 (Finland) 05 - xiaoyu",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - xiaoyu",
       "server": "107.149.35.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -75,32 +104,52 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 06 - xiaoyu",
-      "server": "213.176.92.148",
-      "server_port": 40647,
-      "method": "aes-256-gcm",
-      "password": "DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY="
+      "type": "vmess",
+      "tag": "🇫🇮 芬兰 (Finland) 08 - xiaoyu",
+      "server": "107.149.35.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 07 - xiaoyu",
-      "server": "77.83.247.149",
+      "tag": "🇫🇮 芬兰 (Finland) 09 - xiaoyu",
+      "server": "46.62.159.153",
       "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "uuid": "b6f2f614-c456-489d-9560-c58f0e2c07cb",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "static.152.3.18.78.clients.your-server.de",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
+          "fingerprint": "firefox"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 10 - xiaoyu",
+      "server": "dl.shayanshopsoftnew.ir",
+      "server_port": 27822,
+      "password": "55sr4jfcmwvaddh4",
+      "tls": {
+        "enabled": true,
+        "server_name": "dl.shayanshopsoftnew.ir",
+        "insecure": false,
+        "alpn": [
+          "h3"
+        ]
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "eqzkfwjlso4xl4dn"
       }
     },
     {
@@ -114,7 +163,10 @@
         "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 05 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 06 - xiaoyu",
-        "🇫🇮 芬兰 (Finland) 07 - xiaoyu"
+        "🇫🇮 芬兰 (Finland) 07 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 08 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 09 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 10 - xiaoyu"
       ]
     },
     {
@@ -127,7 +179,10 @@
         "🇫🇮 芬兰 (Finland) 04 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 05 - xiaoyu",
         "🇫🇮 芬兰 (Finland) 06 - xiaoyu",
-        "🇫🇮 芬兰 (Finland) 07 - xiaoyu"
+        "🇫🇮 芬兰 (Finland) 07 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 08 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 09 - xiaoyu",
+        "🇫🇮 芬兰 (Finland) 10 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

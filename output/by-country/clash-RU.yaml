@@ -10,9 +10,9 @@ proxies:
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
+  password: HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
-  server: 185.86.145.118
+  server: 104.17.145.145
   port: 2053
   udp: true
   type: vless
@@ -20,7 +20,7 @@ proxies:
   tls: true
   servername: smallyak.com
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /api/v2/events
