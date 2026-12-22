@@ -30,6 +30,40 @@
     {
       "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu",
+      "server": "172.111.130.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
+      "server": "172.111.130.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
       "server": "79.108.166.145",
       "server_port": 443,
       "uuid": "a11fcb74-7ad3-5f29-acb0-d8d86e927572",
@@ -50,20 +84,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
-      "server": "172.111.130.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu",
       "server": "172.111.130.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -84,7 +105,8 @@
         "🇷🇴 罗马尼亚 (Romania) 03 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu"
+        "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
+        "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu"
       ]
     },
     {
@@ -96,7 +118,8 @@
         "🇷🇴 罗马尼亚 (Romania) 03 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu"
+        "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
+        "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

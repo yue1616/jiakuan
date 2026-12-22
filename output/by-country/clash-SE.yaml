@@ -5,56 +5,56 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 瑞典 (Sweden) 01 - xiaoyu
-  server: 62.93.166.185
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 02 - xiaoyu
-  server: 151.247.88.72
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
-  server: 45.159.13.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
   server: 151.247.88.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 02 - xiaoyu
   server: 151.247.88.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
-  server: 151.247.88.45
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaoyu
+  server: 151.247.88.72
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 04 - xiaoyu
+  server: 151.247.88.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 05 - xiaoyu
   server: 138.199.55.243
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 06 - xiaoyu
+  server: 46.246.98.155
+  port: 44013
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: C18xZzLLidINcA02DYVMgH
+- name: 🇸🇪 瑞典 (Sweden) 07 - xiaoyu
+  server: 151.247.88.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 08 - xiaoyu
-  server: 62.93.166.176
+  server: 45.159.13.9
   port: 19999
   udp: true
   type: ss
@@ -68,7 +68,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 10 - xiaoyu
-  server: leviko-se9962.shopingggg.ir
+  server: 45.159.13.18
   port: 19999
   udp: true
   type: ss
@@ -82,27 +82,37 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 12 - xiaoyu
-  server: 151.247.88.9
+  server: 151.247.88.45
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 13 - xiaoyu
-  server: 151.247.88.70
-  port: 52014
+  server: 151.247.88.69
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 14 - xiaoyu
+  server: 138.124.86.230
+  port: 48115
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 14 - xiaoyu
-  server: 138.199.55.230
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 (Sweden) 15 - xiaoyu
+  server: 151.247.88.26
   port: 1270
   udp: true
   type: vmess
@@ -112,21 +122,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 15 - xiaoyu
-  server: 62.93.166.164
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 16 - xiaoyu
-  server: 151.247.88.79
+  server: 62.93.166.168
   port: 52014
   udp: true
   type: vless
@@ -139,7 +136,20 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 17 - xiaoyu
-  server: 151.247.88.53
+  server: 151.247.88.79
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 18 - xiaoyu
+  server: 62.93.166.169
   port: 1270
   udp: true
   type: vmess
@@ -149,7 +159,40 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 18 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 19 - xiaoyu
+  server: 151.247.88.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 20 - xiaoyu
+  server: 151.247.88.62
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 21 - xiaoyu
+  server: 62.93.166.148
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 22 - xiaoyu
   server: 48.103.230.79
   port: 443
   udp: true
@@ -161,7 +204,7 @@ proxies:
     short-id: 5d790b096b251cd7
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 19 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 23 - xiaoyu
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -172,8 +215,15 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 20 - xiaoyu
-  server: 151.247.88.44
+- name: 🇸🇪 瑞典 (Sweden) 24 - xiaoyu
+  server: 62.93.166.185
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 25 - xiaoyu
+  server: 151.247.88.53
   port: 1270
   udp: true
   type: vmess
@@ -183,8 +233,32 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 21 - xiaoyu
-  server: 62.93.166.169
+- name: 🇸🇪 瑞典 (Sweden) 26 - xiaoyu
+  server: 45.159.13.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 27 - xiaoyu
+  server: 62.93.166.164
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 28 - xiaoyu
+  server: 138.199.55.230
   port: 1270
   udp: true
   type: vmess
@@ -194,7 +268,66 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 22 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 29 - xiaoyu
+  server: 151.247.88.61
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 30 - xiaoyu
+  server: 151.247.88.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 31 - xiaoyu
+  server: 151.247.88.89
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 32 - xiaoyu
+  server: 151.247.88.35
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 33 - xiaoyu
+  server: 151.247.88.87
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 34 - xiaoyu
   server: 62.93.166.155
   port: 52014
   udp: true
@@ -207,18 +340,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 23 - xiaoyu
-  server: 151.247.88.42
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 24 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 35 - xiaoyu
   server: 151.247.88.24
   port: 11371
   udp: true
@@ -229,130 +351,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 25 - xiaoyu
-  server: 151.247.88.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 26 - xiaoyu
-  server: 151.247.88.89
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 27 - xiaoyu
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 28 - xiaoyu
-  server: 151.247.88.26
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 29 - xiaoyu
-  server: 45.159.13.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 30 - xiaoyu
-  server: 151.247.88.87
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 31 - xiaoyu
-  server: 151.247.88.62
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 32 - xiaoyu
-  server: 45.159.13.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 33 - xiaoyu
-  server: 151.247.88.33
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 34 - xiaoyu
-  server: 151.247.88.51
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 35 - xiaoyu
-  server: 151.247.88.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 36 - xiaoyu
-  server: 151.247.88.69
+  server: 151.247.88.60
   port: 11371
   udp: true
   type: vmess
@@ -363,31 +363,27 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 37 - xiaoyu
-  server: 144.31.179.135
-  port: 2053
+  server: 151.247.88.44
+  port: 1270
   udp: true
-  type: vless
-  uuid: 3be8be9d-5afc-481b-966f-ab683914ce59
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: f3Ooz7Yxw4QqQNxddxYG0zOewK8zullgKVTBZxR1a0Y
-    short-id: cc981b746a300649
-  servername: www.samsung.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 38 - xiaoyu
-  server: aws6.ir-learn.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: cce7ed72-0d9a-47db-82ea-f25ee5ebbf58
-  tls: true
-  servername: aws6.ir-learn.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /Cpanel/api/logs/key999s6ef6sef545ef3sef32se3fse2ffef63646565656565
+- name: 🇸🇪 瑞典 (Sweden) 38 - xiaoyu
+  server: 151.247.88.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 39 - xiaoyu
   server: 62.93.166.180
   port: 11371
@@ -400,7 +396,14 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 40 - xiaoyu
-  server: 62.93.166.148
+  server: muivpn1.iyooz.ir
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: wESMQQdpdFbSD7eysPd6rpnAV_k-1eFU
+- name: 🇸🇪 瑞典 (Sweden) 41 - xiaoyu
+  server: 45.159.13.8
   port: 1270
   udp: true
   type: vmess
@@ -410,7 +413,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 41 - xiaoyu
+- name: 🇸🇪 瑞典 (Sweden) 42 - xiaoyu
+  server: 48.102.166.185
+  port: 443
+  udp: true
+  type: hysteria2
+  password: aa1277571258a76e3274aa6bb30e38aa
+  sni: 48.102.166.185
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: da46afcd70aee39439c6bfdafa387235
+- name: 🇸🇪 瑞典 (Sweden) 43 - xiaoyu
   server: 151.247.88.78
   port: 11371
   udp: true
@@ -421,9 +434,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 42 - xiaoyu
-  server: 151.247.88.35
-  port: 1270
+- name: 🇸🇪 瑞典 (Sweden) 44 - xiaoyu
+  server: 62.93.166.176
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇪 瑞典 (Sweden) 45 - xiaoyu
+  server: aws6.ir-learn.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: cce7ed72-0d9a-47db-82ea-f25ee5ebbf58
+  tls: true
+  servername: aws6.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/api/logs/key999s6ef6sef545ef3sef32se3fse2ffef63646565656565
+- name: 🇸🇪 瑞典 (Sweden) 46 - xiaoyu
+  server: 151.247.88.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -432,13 +465,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 43 - xiaoyu
-  server: 151.247.88.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -487,6 +513,9 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 41 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 42 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 43 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 44 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 45 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 46 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -535,5 +564,8 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 41 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 42 - xiaoyu
   - 🇸🇪 瑞典 (Sweden) 43 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 44 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 45 - xiaoyu
+  - 🇸🇪 瑞典 (Sweden) 46 - xiaoyu
 rules:
 - MATCH,PROXIES

@@ -26,18 +26,18 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu
-  server: 79.108.166.145
-  port: 443
+  server: 172.111.130.16
+  port: 52014
   udp: true
   type: vless
-  uuid: a11fcb74-7ad3-5f29-acb0-d8d86e927572
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y
-    short-id: 09eec59cd6cf3fd1
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
 - name: 🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu
   server: 172.111.130.8
   port: 1270
@@ -50,6 +50,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu
+  server: 79.108.166.145
+  port: 443
+  udp: true
+  type: vless
+  uuid: a11fcb74-7ad3-5f29-acb0-d8d86e927572
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4UVIdEjl3Ci7XpCcdaBn3MErnTD3-8Jp5_d-dGlLZ2Y
+    short-id: 09eec59cd6cf3fd1
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
+- name: 🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu
   server: 172.111.130.6
   port: 11371
   udp: true
@@ -71,6 +84,7 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu
   - 🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu
   - 🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu
+  - 🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,5 +96,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu
   - 🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu
   - 🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu
+  - 🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu
 rules:
 - MATCH,PROXIES
