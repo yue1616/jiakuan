@@ -12,6 +12,13 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇴 挪威 (Norway) 02 - xiaoyu
+  server: 217.79.117.20
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇴 挪威 (Norway) 03 - xiaoyu
   server: 84.75.165.6
   port: 11371
   udp: true
@@ -22,15 +29,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 03 - xiaoyu
-  server: 217.79.117.20
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇴 挪威 (Norway) 04 - xiaoyu
-  server: 82.40.51.16
+  server: 82.40.51.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 05 - xiaoyu
+  server: 82.40.51.7
   port: 52014
   udp: true
   type: vless
@@ -42,20 +53,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇴 挪威 (Norway) 05 - xiaoyu
-  server: leviko-no0570.shopingggg.ir
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 06 - xiaoyu
-  server: 82.40.51.6
-  port: 11371
+  server: 84.75.165.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -76,17 +76,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 08 - xiaoyu
-  server: 82.40.51.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇴 挪威 (Norway) 09 - xiaoyu
   server: 84.75.165.25
   port: 52014
   udp: true
@@ -99,8 +88,30 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇳🇴 挪威 (Norway) 09 - xiaoyu
+  server: leviko-no0570.shopingggg.ir
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 10 - xiaoyu
-  server: 82.40.51.7
+  server: 82.40.51.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇳🇴 挪威 (Norway) 11 - xiaoyu
+  server: 82.40.51.16
   port: 52014
   udp: true
   type: vless
@@ -112,17 +123,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇳🇴 挪威 (Norway) 11 - xiaoyu
-  server: 84.75.165.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇳🇴 挪威 (Norway) 12 - xiaoyu
   server: 152.175.12.244
   port: 55619

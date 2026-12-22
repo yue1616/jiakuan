@@ -19,26 +19,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaoyu
-  server: 87.86.208.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
-  server: 195.238.126.20
-  port: 9001
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: UkXRsXvR6buDMG2Y
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
   server: 87.86.208.16
   port: 52014
   udp: true
@@ -51,21 +31,20 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu
-  server: 195.238.126.20
-  port: 9012
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaoyu
+  server: 87.86.208.7
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
-  server: 195.238.126.20
-  port: 9045
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
-- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaoyu
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -76,28 +55,35 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - xiaoyu
   server: 195.238.126.20
-  port: 9002
+  port: 9078
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: b8KkNDjEd5QqFyRm
-- name: 🇱🇹 立陶宛 (Lithuania) 10 - xiaoyu
+  password: JCJpbRbQZNw9XFZG
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - xiaoyu
   server: 195.238.126.20
   port: 9011
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 11 - xiaoyu
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - xiaoyu
   server: 195.238.126.20
-  port: 9068
+  port: 9008
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
-- name: 🇱🇹 立陶宛 (Lithuania) 12 - xiaoyu
+  password: y9VURyNzJWNRYEGQ
+- name: 🇱🇹 立陶宛 (Lithuania) 09 - xiaoyu
+  server: 195.238.126.20
+  port: 9012
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: xaupMUvhptwxdDUg
+- name: 🇱🇹 立陶宛 (Lithuania) 10 - xiaoyu
   server: 87.86.208.8
   port: 1270
   udp: true
@@ -108,27 +94,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 11 - xiaoyu
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇹 立陶宛 (Lithuania) 12 - xiaoyu
+  server: 195.238.126.20
+  port: 9001
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: UkXRsXvR6buDMG2Y
 - name: 🇱🇹 立陶宛 (Lithuania) 13 - xiaoyu
   server: 195.238.126.20
-  port: 9078
+  port: 9002
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: b8KkNDjEd5QqFyRm
 - name: 🇱🇹 立陶宛 (Lithuania) 14 - xiaoyu
   server: 195.238.126.20
-  port: 9008
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: y9VURyNzJWNRYEGQ
-- name: 🇱🇹 立陶宛 (Lithuania) 15 - xiaoyu
-  server: 195.238.126.84
-  port: 9039
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qYEN5HX4JKeVCdEC
+  password: Lp27rqyJq72bZsqX
 proxy-groups:
 - name: PROXIES
   type: select
@@ -148,7 +141,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 12 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 13 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 14 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 15 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -168,6 +160,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 12 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 13 - xiaoyu
   - 🇱🇹 立陶宛 (Lithuania) 14 - xiaoyu
-  - 🇱🇹 立陶宛 (Lithuania) 15 - xiaoyu
 rules:
 - MATCH,PROXIES
