@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇻🇳 越南 (Vietnam) 01 - xiaoyu",
-      "server": "171.244.3.5",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
       "server": "171.244.3.2",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,7 +13,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇻🇳 越南 (Vietnam) 03 - xiaoyu",
+      "tag": "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
       "server": "150.95.109.109",
       "server_port": 2086,
       "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
@@ -32,8 +24,7 @@
       "outbounds": [
         "auto",
         "🇻🇳 越南 (Vietnam) 01 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 03 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 02 - xiaoyu"
       ]
     },
     {
@@ -41,8 +32,7 @@
       "tag": "auto",
       "outbounds": [
         "🇻🇳 越南 (Vietnam) 01 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 03 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 02 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

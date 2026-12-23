@@ -5,28 +5,28 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaoyu
-  server: 178.93.231.18
+  server: 178.93.231.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 02 - xiaoyu
-  server: 178.94.237.9
+  server: 178.93.231.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 03 - xiaoyu
-  server: 178.94.237.18
+  server: 143.244.46.241
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaoyu
-  server: 143.244.46.241
+  server: 178.94.237.9
   port: 19999
   udp: true
   type: ss
@@ -40,17 +40,6 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
 - name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaoyu
-  server: 178.94.237.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaoyu
   server: 178.94.237.7
   port: 52014
   udp: true
@@ -63,7 +52,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaoyu
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaoyu
   server: 178.94.237.6
   port: 11371
   udp: true
@@ -74,7 +63,25 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 08 - xiaoyu
+  server: 178.94.237.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇺🇦 乌克兰 (Ukraine) 09 - xiaoyu
+  server: 178.94.237.18
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦 乌克兰 (Ukraine) 10 - xiaoyu
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -96,6 +103,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 07 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 08 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 09 - xiaoyu
+  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,5 +118,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 07 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 08 - xiaoyu
   - 🇺🇦 乌克兰 (Ukraine) 09 - xiaoyu
+  - 🇺🇦 乌克兰 (Ukraine) 10 - xiaoyu
 rules:
 - MATCH,PROXIES

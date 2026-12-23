@@ -5,25 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇿🇦 南非 (South Africa) 01 - xiaoyu
-  server: 187.55.160.118
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03d92e9d-fded-4cde-85a8-619bec6cfe1c
-  tls: true
-  servername: quartz-nook.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: c8x3crmft37rre36
-- name: 🇿🇦 南非 (South Africa) 02 - xiaoyu
   server: 102.37.156.224
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
+- name: 🇿🇦 南非 (South Africa) 02 - xiaoyu
+  server: 217.217.207.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇿🇦 南非 (South Africa) 03 - xiaoyu
   server: 217.217.207.18
   port: 19999
@@ -32,19 +26,23 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇿🇦 南非 (South Africa) 04 - xiaoyu
-  server: 217.217.207.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇿🇦 南非 (South Africa) 05 - xiaoyu
   server: 102.209.116.7
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇿🇦 南非 (South Africa) 05 - xiaoyu
+  server: 217.217.207.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 06 - xiaoyu
   server: 217.217.207.17
   port: 1270
@@ -68,17 +66,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 08 - xiaoyu
-  server: 217.217.207.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 09 - xiaoyu
   server: 217.217.207.8
   port: 1270
   udp: true
@@ -89,14 +76,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇿🇦 南非 (South Africa) 10 - xiaoyu
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  type: trojan
-  password: 02bc16fa-86f3-4f12-8d83-132264bfd20d
-  sni: www.biliimg.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -110,8 +89,6 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 06 - xiaoyu
   - 🇿🇦 南非 (South Africa) 07 - xiaoyu
   - 🇿🇦 南非 (South Africa) 08 - xiaoyu
-  - 🇿🇦 南非 (South Africa) 09 - xiaoyu
-  - 🇿🇦 南非 (South Africa) 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,7 +102,5 @@ proxy-groups:
   - 🇿🇦 南非 (South Africa) 06 - xiaoyu
   - 🇿🇦 南非 (South Africa) 07 - xiaoyu
   - 🇿🇦 南非 (South Africa) 08 - xiaoyu
-  - 🇿🇦 南非 (South Africa) 09 - xiaoyu
-  - 🇿🇦 南非 (South Africa) 10 - xiaoyu
 rules:
 - MATCH,PROXIES
