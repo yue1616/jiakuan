@@ -5,17 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇰 丹麦 (Denmark) 01 - xiaoyu
-  server: 31.77.118.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇰 丹麦 (Denmark) 02 - xiaoyu
   server: 149.88.109.2
   port: 1270
   udp: true
@@ -26,7 +15,29 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇩🇰 丹麦 (Denmark) 02 - xiaoyu
+  server: 31.77.118.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇩🇰 丹麦 (Denmark) 03 - xiaoyu
+  server: 31.77.118.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇰 丹麦 (Denmark) 04 - xiaoyu
   server: 31.77.118.16
   port: 52014
   udp: true
@@ -47,6 +58,7 @@ proxy-groups:
   - 🇩🇰 丹麦 (Denmark) 01 - xiaoyu
   - 🇩🇰 丹麦 (Denmark) 02 - xiaoyu
   - 🇩🇰 丹麦 (Denmark) 03 - xiaoyu
+  - 🇩🇰 丹麦 (Denmark) 04 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +67,6 @@ proxy-groups:
   - 🇩🇰 丹麦 (Denmark) 01 - xiaoyu
   - 🇩🇰 丹麦 (Denmark) 02 - xiaoyu
   - 🇩🇰 丹麦 (Denmark) 03 - xiaoyu
+  - 🇩🇰 丹麦 (Denmark) 04 - xiaoyu
 rules:
 - MATCH,PROXIES

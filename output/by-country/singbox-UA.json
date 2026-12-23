@@ -36,23 +36,18 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaoyu",
-      "server": "178.94.237.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "194.38.23.137",
+      "server_port": 51348,
+      "method": "chacha20-ietf-poly1305",
+      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "vmess",
       "tag": "🇺🇦 乌克兰 (Ukraine) 06 - xiaoyu",
-      "server": "178.94.237.6",
-      "server_port": 11371,
+      "server": "178.94.237.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -73,7 +68,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -83,8 +78,21 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vmess",
       "tag": "🇺🇦 乌克兰 (Ukraine) 08 - xiaoyu",
+      "server": "178.94.237.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 09 - xiaoyu",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "e9f9014a-5c7e-4110-92bf-3823df3d1398",
@@ -93,14 +101,6 @@
         "server_name": "www.biliimg.com",
         "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇺🇦 乌克兰 (Ukraine) 09 - xiaoyu",
-      "server": "194.38.23.137",
-      "server_port": 51348,
-      "method": "chacha20-ietf-poly1305",
-      "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e"
     },
     {
       "type": "selector",
