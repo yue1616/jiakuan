@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇷 希腊 (Greece) 01 - xiaoyu
+  server: 82.47.179.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇷 希腊 (Greece) 02 - xiaoyu
   server: 85.90.197.220
   port: 443
   udp: true
@@ -17,7 +28,7 @@ proxies:
     short-id: 94acb54627612d43
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇬🇷 希腊 (Greece) 02 - xiaoyu
+- name: 🇬🇷 希腊 (Greece) 03 - xiaoyu
   server: 82.47.179.17
   port: 1270
   udp: true
@@ -28,19 +39,8 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇷 希腊 (Greece) 03 - xiaoyu
-  server: 82.47.179.24
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇬🇷 希腊 (Greece) 04 - xiaoyu
-  server: 82.47.179.16
+  server: leviko-gr9798.shopingggg.ir
   port: 52014
   udp: true
   type: vless
@@ -53,7 +53,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇬🇷 希腊 (Greece) 05 - xiaoyu
-  server: leviko-gr9798.shopingggg.ir
+  server: 82.47.179.16
   port: 52014
   udp: true
   type: vless
