@@ -22,7 +22,7 @@
     {
       "type": "vless",
       "tag": "🇵🇭 菲律宾 (Philippines) 03 - xiaoyu",
-      "server": "217.119.143.9",
+      "server": "217.119.143.18",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -54,22 +54,9 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇵🇭 菲律宾 (Philippines) 05 - xiaoyu",
-      "server": "217.119.143.8",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇭 菲律宾 (Philippines) 06 - xiaoyu",
-      "server": "217.119.143.18",
+      "tag": "🇵🇭 菲律宾 (Philippines) 05 - xiaoyu",
+      "server": "217.119.143.9",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -85,6 +72,19 @@
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇵🇭 菲律宾 (Philippines) 06 - xiaoyu",
+      "server": "217.119.143.8",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
