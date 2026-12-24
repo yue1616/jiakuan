@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 01 - xiaoyu",
-      "server": "155.117.141.18",
+      "server": "155.117.141.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇳 印度 (India) 02 - xiaoyu",
-      "server": "155.117.141.9",
+      "server": "155.117.141.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,6 +22,27 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 03 - xiaoyu",
+      "server": "155.117.141.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
       "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,7 +63,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 04 - xiaoyu",
+      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
       "server": "155.117.141.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -55,21 +76,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇳 印度 (India) 05 - xiaoyu",
-      "server": "155.117.141.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇮🇳 印度 (India) 06 - xiaoyu",
-      "server": "155.117.141.15",
+      "server": "155.117.141.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -82,7 +90,7 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 (India) 07 - xiaoyu",
-      "server": "155.117.141.6",
+      "server": "155.117.141.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -95,27 +103,6 @@
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 08 - xiaoyu",
-      "server": "155.117.141.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 (India) 09 - xiaoyu",
       "server": "178.212.35.198",
       "server_port": 443,
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
@@ -134,6 +121,31 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 09 - xiaoyu",
+      "server": "155.117.141.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 (India) 10 - xiaoyu",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -146,7 +158,8 @@
         "🇮🇳 印度 (India) 06 - xiaoyu",
         "🇮🇳 印度 (India) 07 - xiaoyu",
         "🇮🇳 印度 (India) 08 - xiaoyu",
-        "🇮🇳 印度 (India) 09 - xiaoyu"
+        "🇮🇳 印度 (India) 09 - xiaoyu",
+        "🇮🇳 印度 (India) 10 - xiaoyu"
       ]
     },
     {
@@ -161,7 +174,8 @@
         "🇮🇳 印度 (India) 06 - xiaoyu",
         "🇮🇳 印度 (India) 07 - xiaoyu",
         "🇮🇳 印度 (India) 08 - xiaoyu",
-        "🇮🇳 印度 (India) 09 - xiaoyu"
+        "🇮🇳 印度 (India) 09 - xiaoyu",
+        "🇮🇳 印度 (India) 10 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

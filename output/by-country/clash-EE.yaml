@@ -37,6 +37,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 05 - xiaoyu
+  server: 158.173.197.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaoyu
   server: 158.173.197.15
   port: 11371
   udp: true
@@ -47,20 +58,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaoyu
+- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu
   server: 158.173.197.6
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu
-  server: 158.173.197.8
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -85,14 +85,7 @@ proxies:
     headers:
       Host: ''
 - name: 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
-  server: 5.253.176.70
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
-  server: leviko-ee9832.shopingggg.ir
+  server: 158.173.197.16
   port: 52014
   udp: true
   type: vless
@@ -104,6 +97,26 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  server: 84.75.64.193
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: O8AF53e8IMV5TKnIzohgInkW5CD0bRCQnyXhmZUiJyk
+    short-id: 4d74686c4207cc92
+  servername: 652d3et.ee5.h1clayd.shop
+  client-fingerprint: firefox
+- name: 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
+  server: 5.253.176.70
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -119,6 +132,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -134,5 +148,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
 rules:
 - MATCH,PROXIES

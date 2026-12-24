@@ -4,17 +4,61 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
+      "server": "5.180.52.135",
+      "server_port": 443,
+      "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "kz1.yndx-game.com",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+      "server": "89.44.193.52",
+      "server_port": 443,
+      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
       "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhongya.glnyhlgc.com",
+        "insecure": false
+      },
       "transport": {
         "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
+        "path": "/7788/secret"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
+      "server": "94.183.203.83",
+      "server_port": 28444,
+      "uuid": "4c018719-1e11-4611-85e2-be014c49c0e1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BDpZhErZ7BIBKFvDtTkDeSt8WeIlNPWdN2Z5V8xlpEU",
+          "short_id": "373928dc545b3236"
         }
       }
     },
@@ -23,14 +67,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
