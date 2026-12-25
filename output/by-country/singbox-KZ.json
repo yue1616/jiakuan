@@ -6,6 +6,26 @@
     {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu",
+      "server": "2.dzen-kz-1.com",
+      "server_port": 8443,
+      "uuid": "bea91761-37e1-4130-aab9-b61a65cb8957",
+      "tls": {
+        "enabled": true,
+        "server_name": "2.dzen-kz-1.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE",
+          "short_id": "19aa25f681923dc8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
       "server": "5.180.52.135",
       "server_port": 443,
       "uuid": "b7ee2aa5-f439-4de9-8cda-17bf5c01155d",
@@ -22,23 +42,6 @@
           "enabled": true,
           "fingerprint": "firefox"
         }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
-      "server": "89.44.193.52",
-      "server_port": 443,
-      "uuid": "34417210-fdd7-4168-f99f-9b68e8874a7d",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "zhongya.glnyhlgc.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/7788/secret"
       }
     },
     {

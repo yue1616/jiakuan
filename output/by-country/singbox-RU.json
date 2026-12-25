@@ -4,16 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
+      "server": "222.167.237.12",
+      "server_port": 443,
+      "uuid": "e4fbe023-396f-4a12-aee7-7ebe84d7dac8",
+      "tls": {
+        "enabled": true,
+        "server_name": "tansy-crest.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "3fa1cdac1830d911"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+      "password": "55ub+lyYuq8AkpaXNn57tMuwQySxlVjn8Bb3nQVXJq4="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
       "server": "84.75.64.108",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -34,7 +57,44 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+      "server": "81.163.22.114",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
+      "server": "92.243.66.100",
+      "server_port": 443,
+      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "9a7c6ct.msk5.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
+          "short_id": "2c88f347d4db6b6c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
       "server": "xinnusvpn.duckdns.org",
       "server_port": 8443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -57,7 +117,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
       "server": "91.215.42.128",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
@@ -89,7 +149,10 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu"
       ]
     },
     {
@@ -99,7 +162,10 @@
         "🇷🇺 俄罗斯 (Russia) 01 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

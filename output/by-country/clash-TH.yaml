@@ -18,8 +18,8 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaoyu
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -29,8 +29,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 03 - xiaoyu
-  server: 82.110.49.17
-  port: 1270
+  server: 82.110.49.15
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -53,16 +53,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇹🇭 泰国 (Thailand) 05 - xiaoyu
-  server: 8.213.195.38
-  port: 31674
+  server: 119.59.98.52
+  port: 443
   udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /111
+  type: vless
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  tls: true
+  reality-opts:
+    public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+    short-id: a6d88500078b6e0e
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇹🇭 泰国 (Thailand) 06 - xiaoyu
   server: aisplay.ais.co.th
   port: 80
@@ -79,23 +80,45 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-  network: ws
-  ws-opts:
-    path: /ggf
-    headers:
-      Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaoyu
-  server: aisplay.ais.co.th
-  port: 80
-  udp: true
-  type: vless
   uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   network: ws
   ws-opts:
     path: /put
     headers:
       Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaoyu
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  network: ws
+  ws-opts:
+    path: /hag
+    headers:
+      Host: dqui7e5fwurxg.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaoyu
+  server: aisplay.ais.co.th
+  port: 80
+  udp: true
+  type: vless
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+  network: ws
+  ws-opts:
+    path: /ggf
+    headers:
+      Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 10 - xiaoyu
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -109,6 +132,8 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaoyu
   - 🇹🇭 泰国 (Thailand) 07 - xiaoyu
   - 🇹🇭 泰国 (Thailand) 08 - xiaoyu
+  - 🇹🇭 泰国 (Thailand) 09 - xiaoyu
+  - 🇹🇭 泰国 (Thailand) 10 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -122,5 +147,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaoyu
   - 🇹🇭 泰国 (Thailand) 07 - xiaoyu
   - 🇹🇭 泰国 (Thailand) 08 - xiaoyu
+  - 🇹🇭 泰国 (Thailand) 09 - xiaoyu
+  - 🇹🇭 泰国 (Thailand) 10 - xiaoyu
 rules:
 - MATCH,PROXIES

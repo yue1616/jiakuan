@@ -5,12 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - xiaoyu
-  server: 107.149.35.18
-  port: 19999
+  server: 65.109.214.14
+  port: 3036
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
   server: 107.149.35.9
   port: 19999
@@ -26,14 +26,14 @@ proxies:
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
 - name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
-  server: 65.109.214.14
-  port: 3036
+  server: 107.149.35.18
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: vUNL2dTsuF-cox1pFoklHZ7_99DfEFei
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
-  server: 107.149.35.15
+  server: 107.149.35.6
   port: 11371
   udp: true
   type: vmess
@@ -44,19 +44,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 06 - xiaoyu
-  server: 107.149.35.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
   server: 77.83.247.149
   port: 443
   udp: true
@@ -69,7 +56,42 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 08 - xiaoyu
+  server: 107.149.35.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 09 - xiaoyu
+  server: 107.149.35.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 10 - xiaoyu
   server: 79.182.72.118
   port: 443
   udp: true
@@ -81,14 +103,20 @@ proxies:
     short-id: 145200d3c7a89bb8
   servername: 52ca57t.fi25.corvelin.icu
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 09 - xiaoyu
-  server: fnq1.sublinkplas.ir
-  port: 53731
+- name: 🇫🇮 芬兰 (Finland) 11 - xiaoyu
+  server: 107.149.35.16
+  port: 52014
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: zQ5ZEL-Us1cP1x-_2gW3xb_iW0oI2Mg6
-- name: 🇫🇮 芬兰 (Finland) 10 - xiaoyu
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 12 - xiaoyu
   server: 82.41.162.246
   port: 443
   udp: true
@@ -103,17 +131,34 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: f2f5fad2c5c2
-- name: 🇫🇮 芬兰 (Finland) 11 - xiaoyu
-  server: 107.149.35.6
-  port: 11371
+- name: 🇫🇮 芬兰 (Finland) 13 - xiaoyu
+  server: 84.22.150.39
+  port: 7443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
   tls: true
-  servername: xmfhlpy.com
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
   skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 14 - xiaoyu
+  server: fl.toppane.xyz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 308a6b34-b29b-4511-b64f-518a74e31578
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: Gl9PqKGwKDcsvlLSshmP_0Y4bBN5-7ry2JEKKNdKjjg
+    short-id: 77319f6f7cad2383
+  servername: fl.toppane.xyz
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -130,6 +175,9 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 09 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 10 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 11 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 12 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 13 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -146,5 +194,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 09 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 10 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 11 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 12 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 13 - xiaoyu
+  - 🇫🇮 芬兰 (Finland) 14 - xiaoyu
 rules:
 - MATCH,PROXIES
