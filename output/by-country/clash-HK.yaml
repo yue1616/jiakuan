@@ -26,16 +26,12 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu
-  server: 151.247.44.15
-  port: 11371
+  server: e.node001.download
+  port: 49514
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aqfNMqGyxRTHwXOy
 - name: 🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu
   server: 151.247.44.16
   port: 52014
@@ -48,7 +44,7 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu
   server: 151.247.44.8
   port: 1270
@@ -61,7 +57,15 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu
-  server: 151.247.44.6
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu
+  server: 151.247.44.15
   port: 11371
   udp: true
   type: vmess
@@ -71,24 +75,17 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 - name: 🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu
-  server: 202.146.222.89
-  port: 443
+  server: 151.247.44.17
+  port: 1270
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/clashv8🇨🇳
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu
   server: 151.247.44.7
   port: 52014
@@ -114,16 +111,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/wangcai2ð¨ð³
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
-  server: 151.247.44.17
-  port: 1270
+  server: 151.247.44.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -132,6 +121,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
+  server: e.node001.download
+  port: 26899
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aqfNMqGyxRTHwXOy
+- name: 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
+  server: e.node001.download
+  port: 33878
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aqfNMqGyxRTHwXOy
 proxy-groups:
 - name: PROXIES
   type: select
@@ -150,6 +153,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -168,5 +172,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu
 rules:
 - MATCH,PROXIES

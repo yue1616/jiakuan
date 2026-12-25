@@ -28,17 +28,12 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
-      "server": "151.247.44.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "e.node001.download",
+      "server_port": 49514,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aqfNMqGyxRTHwXOy"
     },
     {
       "type": "vless",
@@ -52,7 +47,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -75,9 +70,21 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
-      "server": "151.247.44.6",
+      "server": "202.146.222.89",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
+      "server": "151.247.44.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -88,31 +95,16 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
-      "server": "152.32.254.68",
-      "server_port": 5010,
-      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
-      "tls": {
-        "enabled": true,
-        "server_name": "152.32.254.68",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
-      }
-    },
-    {
-      "type": "hysteria2",
+      "type": "vmess",
       "tag": "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu",
-      "server": "202.146.222.89",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "server": "151.247.44.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/clashv8🇨🇳",
-        "insecure": true
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -150,22 +142,10 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/wangcai2ð¨ð³",
-        "insecure": true
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
-      "server": "151.247.44.17",
-      "server_port": 1270,
+      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
+      "server": "151.247.44.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -173,6 +153,22 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
+      "server": "e.node001.download",
+      "server_port": 26899,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aqfNMqGyxRTHwXOy"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu",
+      "server": "e.node001.download",
+      "server_port": 33878,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aqfNMqGyxRTHwXOy"
     },
     {
       "type": "selector",
@@ -191,7 +187,8 @@
         "🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu"
       ]
     },
     {
@@ -210,7 +207,8 @@
         "🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
