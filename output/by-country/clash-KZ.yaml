@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
-  server: 2.dzen-kz-1.com
-  port: 8443
-  udp: true
-  type: vless
-  uuid: bea91761-37e1-4130-aab9-b61a65cb8957
-  tls: true
-  reality-opts:
-    public-key: gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE
-    short-id: 19aa25f681923dc8
-  servername: 2.dzen-kz-1.com
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
   server: 5.180.52.135
   port: 443
   udp: true
@@ -26,8 +14,8 @@ proxies:
   tls: true
   servername: kz1.yndx-game.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
+  client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
   server: 94.183.203.83
   port: 28444
   udp: true
@@ -47,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - xiaoyu
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu
-  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu
 rules:
 - MATCH,PROXIES

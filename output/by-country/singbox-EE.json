@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu",
-      "server": "158.173.197.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu",
       "server": "158.173.197.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,65 +13,49 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - xiaoyu",
-      "server": "5.253.176.70",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu",
+      "server": "158.173.197.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaoyu",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 03 - xiaoyu",
       "server": "77.247.111.25",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - xiaoyu",
-      "server": "141.0.187.32",
-      "server_port": 443,
-      "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 04 - xiaoyu",
+      "server": "158.173.197.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "status.wetkiss.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
-          "short_id": "d27809ab7c93561d"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 05 - xiaoyu",
+      "server": "158.173.197.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
       "tag": "🇪🇪 爱沙尼亚 (Estonia) 06 - xiaoyu",
-      "server": "158.173.197.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu",
       "server": "158.173.197.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -100,20 +76,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu",
-      "server": "158.173.197.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu",
       "server": "158.173.197.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -125,42 +88,29 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu",
-      "server": "158.173.197.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu",
-      "server": "141.0.187.113",
-      "server_port": 443,
-      "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu",
+      "server": "158.173.197.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "auth.wetkiss.ru",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "tmzm3LLGT2PtgDh-mUrJxVSaUKWOHsFLR66U1I8DDEM",
-          "short_id": "1cc933544e5a3344"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu",
       "server": "158.173.197.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -173,28 +123,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 13 - xiaoyu",
-      "server": "144.31.172.157",
-      "server_port": 443,
-      "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "git.wetkiss.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
-          "short_id": "d27809ab7c93561d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 14 - xiaoyu",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu",
       "server": "2.27.243.120",
       "server_port": 443,
       "uuid": "05b8bddf-ff28-4504-b12a-33df21f52319",
@@ -209,13 +138,13 @@
       },
       "transport": {
         "type": "httpupgrade",
-        "host": "germanyhetz.onlineblog.ir"
+        "path": "/"
       }
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 15 - xiaoyu",
-      "server": "84.75.64.121",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu",
+      "server": "84.75.64.193",
       "server_port": 443,
       "uuid": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
       "flow": "xtls-rprx-vision",
@@ -234,25 +163,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇪🇪 爱沙尼亚 (Estonia) 16 - xiaoyu",
-      "server": "89.105.212.7",
-      "server_port": 443,
-      "uuid": "f05abbe5-07a0-423b-b80f-a68bafda56e0",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "metrics.wetkiss.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "NIcKKR3vzjGF-VfOr7WATFr_PhiV3StVl3gaxy8LExA",
-          "short_id": "d27809ab7c93561d"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu",
+      "server": "5.253.176.70",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -270,11 +186,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu",
         "🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu",
         "🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 13 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 14 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 15 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 16 - xiaoyu"
+        "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu"
       ]
     },
     {
@@ -292,11 +204,7 @@
         "🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu",
         "🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu",
         "🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 13 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 14 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 15 - xiaoyu",
-        "🇪🇪 爱沙尼亚 (Estonia) 16 - xiaoyu"
+        "🇪🇪 爱沙尼亚 (Estonia) 12 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
