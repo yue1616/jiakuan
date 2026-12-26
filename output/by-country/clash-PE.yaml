@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇪 秘鲁 (Peru) 01 - xiaoyu
-  server: 82.47.13.18
+  server: 82.47.13.9
   port: 19999
   udp: true
   type: ss
@@ -19,7 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇵🇪 秘鲁 (Peru) 03 - xiaoyu
-  server: 82.47.13.9
+  server: 82.47.13.18
   port: 19999
   udp: true
   type: ss
@@ -48,7 +48,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇪 秘鲁 (Peru) 06 - xiaoyu
-  server: 82.47.13.7
+  server: 82.47.13.16
   port: 52014
   udp: true
   type: vless
@@ -61,7 +61,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇵🇪 秘鲁 (Peru) 07 - xiaoyu
-  server: 82.47.13.16
+  server: 82.47.13.7
   port: 52014
   udp: true
   type: vless

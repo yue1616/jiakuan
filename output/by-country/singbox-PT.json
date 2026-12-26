@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇹 葡萄牙 (Portugal) 02 - xiaoyu",
-      "server": "185.222.203.9",
+      "server": "185.222.203.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,14 +22,27 @@
     {
       "type": "shadowsocks",
       "tag": "🇵🇹 葡萄牙 (Portugal) 03 - xiaoyu",
-      "server": "185.222.203.18",
+      "server": "185.222.203.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇵🇹 葡萄牙 (Portugal) 04 - xiaoyu",
+      "server": "185.222.203.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇹 葡萄牙 (Portugal) 05 - xiaoyu",
       "server": "185.222.203.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -49,34 +62,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 05 - xiaoyu",
-      "server": "185.222.203.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 06 - xiaoyu",
-      "server": "185.222.203.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu",
+      "tag": "🇵🇹 葡萄牙 (Portugal) 06 - xiaoyu",
       "server": "185.222.203.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -86,7 +73,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -97,9 +84,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇵🇹 葡萄牙 (Portugal) 08 - xiaoyu",
-      "server": "185.222.203.6",
-      "server_port": 11371,
+      "tag": "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu",
+      "server": "185.222.203.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -119,8 +106,7 @@
         "🇵🇹 葡萄牙 (Portugal) 04 - xiaoyu",
         "🇵🇹 葡萄牙 (Portugal) 05 - xiaoyu",
         "🇵🇹 葡萄牙 (Portugal) 06 - xiaoyu",
-        "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu",
-        "🇵🇹 葡萄牙 (Portugal) 08 - xiaoyu"
+        "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu"
       ]
     },
     {
@@ -133,8 +119,7 @@
         "🇵🇹 葡萄牙 (Portugal) 04 - xiaoyu",
         "🇵🇹 葡萄牙 (Portugal) 05 - xiaoyu",
         "🇵🇹 葡萄牙 (Portugal) 06 - xiaoyu",
-        "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu",
-        "🇵🇹 葡萄牙 (Portugal) 08 - xiaoyu"
+        "🇵🇹 葡萄牙 (Portugal) 07 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

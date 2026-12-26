@@ -12,15 +12,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇿 新西兰 (New Zealand) 02 - xiaoyu
-  server: 151.241.36.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇿 新西兰 (New Zealand) 03 - xiaoyu
-  server: 151.241.36.6
-  port: 11371
+  server: 62.93.164.113
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -29,9 +22,16 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇿 新西兰 (New Zealand) 03 - xiaoyu
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇳🇿 新西兰 (New Zealand) 04 - xiaoyu
-  server: 151.241.36.8
-  port: 1270
+  server: 151.241.36.6
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -52,7 +52,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇿 新西兰 (New Zealand) 06 - xiaoyu
-  server: 151.241.36.16
+  server: 151.241.36.7
   port: 52014
   udp: true
   type: vless
@@ -65,7 +65,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇳🇿 新西兰 (New Zealand) 07 - xiaoyu
-  server: 151.241.36.7
+  server: 151.241.36.16
   port: 52014
   udp: true
   type: vless

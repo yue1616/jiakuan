@@ -43,6 +43,28 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaoyu
+  server: 158.173.196.81
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaoyu
+  server: 158.173.196.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaoyu
   server: 158.173.196.80
   port: 52014
   udp: true
@@ -55,20 +77,9 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaoyu
+- name: 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaoyu
   server: 158.173.196.70
   port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaoyu
-  server: 158.173.196.72
-  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -89,6 +100,7 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaoyu
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaoyu
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaoyu
+  - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -101,5 +113,6 @@ proxy-groups:
   - 🇲🇩 摩尔多瓦 (Moldova) 05 - xiaoyu
   - 🇲🇩 摩尔多瓦 (Moldova) 06 - xiaoyu
   - 🇲🇩 摩尔多瓦 (Moldova) 07 - xiaoyu
+  - 🇲🇩 摩尔多瓦 (Moldova) 08 - xiaoyu
 rules:
 - MATCH,PROXIES
