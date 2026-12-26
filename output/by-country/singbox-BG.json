@@ -22,6 +22,27 @@
     {
       "type": "vless",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 03 - xiaoyu",
+      "server": "82.22.99.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
       "server": "82.22.99.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,21 +63,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
-      "server": "82.22.99.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
-      "server": "82.22.99.6",
+      "server": "82.22.99.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -80,24 +88,50 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
-      "server": "195.123.226.21",
-      "server_port": 443,
-      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
+      "server": "82.22.99.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu",
+      "server": "195.123.227.30",
+      "server_port": 4443,
+      "uuid": "729fb096-fbee-11f1-8229-2b51a9fc0fbf",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
+        "server_name": "www.chatgpt.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
-          "short_id": "77bb0d07bddbc832"
+          "public_key": "RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo",
+          "short_id": "c12684306c7cd4ec"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu",
+      "server": "82.22.99.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -111,7 +145,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
         "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
         "🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu"
+        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
+        "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu",
+        "🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu"
       ]
     },
     {
@@ -124,7 +160,9 @@
         "🇧🇬 保加利亚 (Bulgaria) 04 - xiaoyu",
         "🇧🇬 保加利亚 (Bulgaria) 05 - xiaoyu",
         "🇧🇬 保加利亚 (Bulgaria) 06 - xiaoyu",
-        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu"
+        "🇧🇬 保加利亚 (Bulgaria) 07 - xiaoyu",
+        "🇧🇬 保加利亚 (Bulgaria) 08 - xiaoyu",
+        "🇧🇬 保加利亚 (Bulgaria) 09 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
