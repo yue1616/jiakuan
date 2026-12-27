@@ -12,8 +12,30 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Pv0pCYQq31k7Ewh2HYgHrRjSDzBrCMl+hG0pkB2Z+hk="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
+      "server": "194.26.229.207",
+      "server_port": 2200,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "rzd.ru"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -33,119 +55,9 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-      "server": "92.243.66.100",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "9a7c6ct.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4",
-          "short_id": "2c88f347d4db6b6c"
-        }
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
-      "server": "84.75.64.108",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bcd707t.es21.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY",
-          "short_id": "44c5c40fa91e2b97"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-      "server": "92.246.136.77",
-      "server_port": 8449,
-      "uuid": "c3b671ab-3673-4ec9-9a98-e027401c8e08",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ger.crovani.com",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
-      "server": "xinnusvpn.duckdns.org",
-      "server_port": 8443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xinnusvpn.duckdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/wsnl",
-        "headers": {
-          "Host": "xinnusvpn.duckdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
-      "server": "91.215.42.128",
+      "server": "cdn.dobrotogether.fun",
       "server_port": 443,
       "uuid": "00000000-0000-0001-0000-000000000000",
       "tls": {
@@ -169,50 +81,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu",
-      "server": "92.246.136.77",
-      "server_port": 8444,
-      "uuid": "c3b671ab-3673-4ec9-9a98-e027401c8e08",
-      "tls": {
-        "enabled": true,
-        "server_name": "ger.crovani.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "00OTJZ6FoqHVoluWjZHLDrD_BOcV-RVJd_KWfW98lmo",
-          "short_id": ""
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpcsvc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 11 - xiaoyu",
-      "server": "5.181.20.187",
-      "server_port": 433,
-      "uuid": "1c773bde-727d-4ee5-92ce-5b9928748ac9",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hAo3I3cSI8xA1bmufirLBjOxLyST_lpMlELBFxy5bkI",
-          "short_id": "3e1644160a0affa5"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -221,13 +89,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 11 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu"
       ]
     },
     {
@@ -238,13 +100,7 @@
         "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 11 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
