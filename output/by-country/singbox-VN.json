@@ -4,12 +4,11 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇻🇳 越南 (Vietnam) 01 - xiaoyu",
-      "server": "171.244.3.121",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "150.95.109.109",
+      "server_port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
       "type": "shadowsocks",
@@ -22,13 +21,6 @@
     {
       "type": "vless",
       "tag": "🇻🇳 越南 (Vietnam) 03 - xiaoyu",
-      "server": "150.95.109.109",
-      "server_port": 2086,
-      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
-    },
-    {
-      "type": "vless",
-      "tag": "🇻🇳 越南 (Vietnam) 04 - xiaoyu",
       "server": "146.196.67.231",
       "server_port": 443,
       "uuid": "1f0815cc-b9e7-4511-ad27-c01c73fcbf91",
@@ -49,15 +41,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 05 - xiaoyu",
-      "server": "171.244.3.5",
+      "tag": "🇻🇳 越南 (Vietnam) 04 - xiaoyu",
+      "server": "171.244.3.121",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vless",
-      "tag": "🇻🇳 越南 (Vietnam) 06 - xiaoyu",
+      "tag": "🇻🇳 越南 (Vietnam) 05 - xiaoyu",
       "server": "171.244.3.5",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -85,8 +77,7 @@
         "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
         "🇻🇳 越南 (Vietnam) 03 - xiaoyu",
         "🇻🇳 越南 (Vietnam) 04 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 05 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 06 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 05 - xiaoyu"
       ]
     },
     {
@@ -97,8 +88,7 @@
         "🇻🇳 越南 (Vietnam) 02 - xiaoyu",
         "🇻🇳 越南 (Vietnam) 03 - xiaoyu",
         "🇻🇳 越南 (Vietnam) 04 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 05 - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 06 - xiaoyu"
+        "🇻🇳 越南 (Vietnam) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

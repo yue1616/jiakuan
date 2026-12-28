@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 01 - xiaoyu",
-      "server": "102.209.116.7",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 02 - xiaoyu",
       "server": "102.37.156.224",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -21,7 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 03 - xiaoyu",
+      "tag": "🇿🇦 南非 (South Africa) 02 - xiaoyu",
       "server": "217.217.207.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -29,31 +21,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 04 - xiaoyu",
+      "tag": "🇿🇦 南非 (South Africa) 03 - xiaoyu",
       "server": "217.217.207.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 05 - xiaoyu",
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 04 - xiaoyu",
       "server": "102.209.116.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 05 - xiaoyu",
+      "server": "217.217.207.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -80,7 +72,7 @@
     {
       "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 07 - xiaoyu",
-      "server": "217.217.207.15",
+      "server": "217.217.207.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -112,90 +104,29 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 09 - xiaoyu",
-      "server": "217.217.207.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "102.209.116.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇿🇦 南非 (South Africa) 10 - xiaoyu",
-      "server": "platform118.golnamakcert.top",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform118",
-        "headers": {
-          "Host": "platform118.halalkhor.info"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 11 - xiaoyu",
-      "server": "platform115.golnamakcert.top",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform115",
-        "headers": {
-          "Host": "platform115.halalkhor.info"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 12 - xiaoyu",
-      "server": "217.217.207.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 13 - xiaoyu",
-      "server": "platform117.golnamakcert.top",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform117",
-        "headers": {
-          "Host": "platform117.golnamakcert.top"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 14 - xiaoyu",
-      "server": "platform113.golnamakcert.top",
-      "server_port": 80,
-      "uuid": "e13cf851-b4fd-413b-8d49-146e6eb8e5d4",
-      "transport": {
-        "type": "ws",
-        "path": "/platform113",
-        "headers": {
-          "Host": "platform113.halalkhor.info"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 (South Africa) 15 - xiaoyu",
       "server": "217.217.207.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -207,29 +138,21 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 16 - xiaoyu",
-      "server": "84.23.52.100",
-      "server_port": 30443,
-      "uuid": "8639c538-cc6c-4acd-8bbe-0ba1cdbcd258",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇿🇦 南非 (South Africa) 11 - xiaoyu",
+      "server": "217.217.207.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "168.113.140.230",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "8-lVD9TDgAuKvDKI4GxokgSp-Tsv-eftbUSU0uAErwU",
-          "short_id": "f746ec64971192bf"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇿🇦 南非 (South Africa) 17 - xiaoyu",
+      "tag": "🇿🇦 南非 (South Africa) 12 - xiaoyu",
       "server": "129.232.175.90",
       "server_port": 8443,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -264,12 +187,7 @@
         "🇿🇦 南非 (South Africa) 09 - xiaoyu",
         "🇿🇦 南非 (South Africa) 10 - xiaoyu",
         "🇿🇦 南非 (South Africa) 11 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 12 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 13 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 14 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 15 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 16 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 17 - xiaoyu"
+        "🇿🇦 南非 (South Africa) 12 - xiaoyu"
       ]
     },
     {
@@ -287,12 +205,7 @@
         "🇿🇦 南非 (South Africa) 09 - xiaoyu",
         "🇿🇦 南非 (South Africa) 10 - xiaoyu",
         "🇿🇦 南非 (South Africa) 11 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 12 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 13 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 14 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 15 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 16 - xiaoyu",
-        "🇿🇦 南非 (South Africa) 17 - xiaoyu"
+        "🇿🇦 南非 (South Africa) 12 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

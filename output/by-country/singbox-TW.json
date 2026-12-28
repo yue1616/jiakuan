@@ -14,19 +14,6 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu",
-      "server": "136.176.200.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
       "server": "136.176.200.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -38,15 +25,24 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu",
-      "server": "151.242.189.247",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
+      "server": "130.94.36.68",
+      "server_port": 443,
+      "uuid": "1e95ba10-cae4-4ecc-b8c9-f170fb71e401",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "tw2.freeguard.org",
-        "insecure": false
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs",
+          "short_id": "5d8f27f6f68c50ed"
+        }
       }
     },
     {
@@ -56,8 +52,7 @@
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu",
         "🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu"
       ]
     },
     {
@@ -66,8 +61,7 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - xiaoyu",
         "🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu"
+        "🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

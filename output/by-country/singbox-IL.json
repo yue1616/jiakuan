@@ -15,7 +15,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -83,21 +83,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 07 - xiaoyu",
-      "server": "79.176.255.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇮🇱 以色列 (Israel) 08 - xiaoyu",
+      "tag": "🇮🇱 以色列 (Israel) 07 - xiaoyu",
       "server": "79.176.255.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -118,9 +105,22 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇱 以色列 (Israel) 09 - xiaoyu",
+      "tag": "🇮🇱 以色列 (Israel) 08 - xiaoyu",
       "server": "169.150.248.97",
       "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇱 以色列 (Israel) 09 - xiaoyu",
+      "server": "79.176.255.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
