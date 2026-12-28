@@ -41,23 +41,6 @@ proxies:
   password: b652305a-0c63-4527-8cb3-0ea582076124
   sni: tw2.freeguard.org
   skip-cert-verify: false
-- name: 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  server: 156.245.236.104
-  port: 59317
-  udp: true
-  type: vless
-  uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  network: ws
-  ws-opts:
-    path: /adac6223
-- name: 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
-  server: iikk.j7qe.47mb.a.rros.cc
-  port: 9444
-  udp: true
-  type: trojan
-  password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-  sni: iikk.j7qe.47mb.a.rros.cc
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -67,8 +50,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -78,7 +59,5 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 02 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 03 - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 04 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 05 - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 - xiaoyu
 rules:
 - MATCH,PROXIES
