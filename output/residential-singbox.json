@@ -4,50 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu",
-      "server": "87.82.61.106",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu",
-      "server": "de2.lalibobi.online",
-      "server_port": 443,
-      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "rheinmode.rtxownerez.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
-          "short_id": "569eb4ca6edbd45f"
-        }
-      }
+      "server": "87.82.61.108",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu",
+      "tag": "🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu",
       "server": "126.25.69.241",
       "server_port": 2082,
       "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
@@ -58,37 +24,16 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 04 (移动家宽) - xiaoyu",
-      "server": "91.108.249.147",
-      "server_port": 8080,
-      "uuid": "62042f4d-edda-48f7-9988-6e4e99c2ee2b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "igra.njservice.ru",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rK1-GO3M7h-87QfV7vTL8RrlyAH9YJbYQgAx-czi-gs",
-          "short_id": "4cc13b9ea2272f0e"
-        }
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaoyu",
-      "server": "171.244.33.127",
+      "tag": "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaoyu",
+      "server": "123.31.38.177",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
       "server": "103.225.22.54",
       "server_port": 56780,
       "uuid": "17e42a50-debe-461d-91ea-0fca3b99fb9f",
@@ -102,16 +47,8 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu",
-      "server": "123.31.38.177",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "trojan",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaoyu",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu",
       "server": "iikk.j7qe.47mb.a.rros.cc",
       "server_port": 9444,
       "password": "V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk",
@@ -122,18 +59,35 @@
       }
     },
     {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu",
+      "server": "zhilegelian444.bpca2026.top",
+      "server_port": 443,
+      "password": "9efd3f19-c7cb-4fa9-8d66-0598043597dc",
+      "tls": {
+        "enabled": true,
+        "server_name": "zhilegelian444.bpca2026.top",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/images",
+        "headers": {
+          "Host": "zhilegelian444.bpca2026.top"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu",
-        "🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu",
-        "🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu",
-        "🇵🇱 波兰 (Poland) 04 (移动家宽) - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaoyu"
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu"
       ]
     },
     {
@@ -141,13 +95,11 @@
       "tag": "auto",
       "outbounds": [
         "🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu",
-        "🇩🇪 德国 (Germany) 02 (家宽) - xiaoyu",
-        "🇯🇵 日本 (Japan) 03 (家宽) - xiaoyu",
-        "🇵🇱 波兰 (Poland) 04 (移动家宽) - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 05 (家宽) - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu",
-        "🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu",
-        "🇹🇼 中国台湾 (Taiwan) 08 (家宽) - xiaoyu"
+        "🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu",
+        "🇻🇳 越南 (Vietnam) 03 (家宽) - xiaoyu",
+        "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu",
+        "🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
