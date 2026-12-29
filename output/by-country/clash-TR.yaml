@@ -12,13 +12,57 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaoyu
+  server: 185.255.94.206
+  port: 64208
+  udp: true
+  type: vmess
+  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  alterId: 0
+  cipher: auto
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
   server: 168.222.66.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇹🇷 土耳其 (Turkey) 03 - xiaoyu
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
+  server: 144.225.242.98
+  port: 38199
+  udp: true
+  type: vmess
+  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
+  alterId: 0
+  cipher: auto
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
+  server: 168.222.66.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  server: 168.222.66.17
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
   server: 168.222.66.16
   port: 52014
   udp: true
@@ -31,41 +75,13 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
-  server: 168.222.66.17
-  port: 1270
+- name: 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
+  server: 206.1.96.242
+  port: 4050
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
-  server: 168.222.66.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
-  server: 168.222.66.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +93,8 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +106,7 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 04 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 05 - xiaoyu
   - 🇹🇷 土耳其 (Turkey) 06 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 07 - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 08 - xiaoyu
 rules:
 - MATCH,PROXIES

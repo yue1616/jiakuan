@@ -46,22 +46,30 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇪🇬 埃及 (Egypt) 04 - xiaoyu",
-      "server": "87.83.235.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "87.83.235.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
       "type": "vmess",
       "tag": "🇪🇬 埃及 (Egypt) 05 - xiaoyu",
-      "server": "87.83.235.8",
+      "server": "87.83.235.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -85,27 +93,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇪🇬 埃及 (Egypt) 07 - xiaoyu",
-      "server": "87.83.235.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -115,8 +102,7 @@
         "🇪🇬 埃及 (Egypt) 03 - xiaoyu",
         "🇪🇬 埃及 (Egypt) 04 - xiaoyu",
         "🇪🇬 埃及 (Egypt) 05 - xiaoyu",
-        "🇪🇬 埃及 (Egypt) 06 - xiaoyu",
-        "🇪🇬 埃及 (Egypt) 07 - xiaoyu"
+        "🇪🇬 埃及 (Egypt) 06 - xiaoyu"
       ]
     },
     {
@@ -128,8 +114,7 @@
         "🇪🇬 埃及 (Egypt) 03 - xiaoyu",
         "🇪🇬 埃及 (Egypt) 04 - xiaoyu",
         "🇪🇬 埃及 (Egypt) 05 - xiaoyu",
-        "🇪🇬 埃及 (Egypt) 06 - xiaoyu",
-        "🇪🇬 埃及 (Egypt) 07 - xiaoyu"
+        "🇪🇬 埃及 (Egypt) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

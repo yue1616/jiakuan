@@ -40,7 +40,7 @@
     {
       "type": "vmess",
       "tag": "🇭🇺 匈牙利 (Hungary) 03 - xiaoyu",
-      "server": "212.11.29.35",
+      "server": "87.229.35.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -72,6 +72,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇺 匈牙利 (Hungary) 05 - xiaoyu",
+      "server": "212.11.29.35",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -79,7 +92,8 @@
         "🇭🇺 匈牙利 (Hungary) 01 - xiaoyu",
         "🇭🇺 匈牙利 (Hungary) 02 - xiaoyu",
         "🇭🇺 匈牙利 (Hungary) 03 - xiaoyu",
-        "🇭🇺 匈牙利 (Hungary) 04 - xiaoyu"
+        "🇭🇺 匈牙利 (Hungary) 04 - xiaoyu",
+        "🇭🇺 匈牙利 (Hungary) 05 - xiaoyu"
       ]
     },
     {
@@ -89,7 +103,8 @@
         "🇭🇺 匈牙利 (Hungary) 01 - xiaoyu",
         "🇭🇺 匈牙利 (Hungary) 02 - xiaoyu",
         "🇭🇺 匈牙利 (Hungary) 03 - xiaoyu",
-        "🇭🇺 匈牙利 (Hungary) 04 - xiaoyu"
+        "🇭🇺 匈牙利 (Hungary) 04 - xiaoyu",
+        "🇭🇺 匈牙利 (Hungary) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
