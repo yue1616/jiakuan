@@ -18,6 +18,17 @@ proxies:
   servername: de1.seliora.ru
   client-fingerprint: ''
 - name: 🇦🇪 阿联酋 (UAE) 02 - xiaoyu
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- name: 🇦🇪 阿联酋 (UAE) 03 - xiaoyu
   server: 95.174.68.18
   port: 443
   udp: true
@@ -30,17 +41,6 @@ proxies:
     short-id: c074ddac9d44e25d
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- name: 🇦🇪 阿联酋 (UAE) 03 - xiaoyu
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
