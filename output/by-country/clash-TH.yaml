@@ -49,17 +49,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - xiaoyu
-  server: 82.110.49.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 06 - xiaoyu
   server: 82.110.49.15
   port: 11371
   udp: true
@@ -70,20 +59,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇹🇭 泰国 (Thailand) 07 - xiaoyu
-  server: 103.27.202.82
-  port: 443
+- name: 🇹🇭 泰国 (Thailand) 06 - xiaoyu
+  server: 82.110.49.6
+  port: 11371
   udp: true
-  type: vless
-  uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  reality-opts:
-    public-key: TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw
-    short-id: 4cb9141a44121f49
-  servername: www.ubuntu.com
-  client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 08 - xiaoyu
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 07 - xiaoyu
   server: 119.59.98.52
   port: 443
   udp: true
@@ -95,18 +82,18 @@ proxies:
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇹🇭 泰国 (Thailand) 09 - xiaoyu
-  server: 8.213.195.38
-  port: 31674
+- name: 🇹🇭 泰国 (Thailand) 08 - xiaoyu
+  server: aisplay.ais.co.th
+  port: 80
   udp: true
-  type: vmess
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
   network: ws
   ws-opts:
-    path: /111
-- name: 🇹🇭 泰国 (Thailand) 10 - xiaoyu
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaoyu
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -117,6 +104,17 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 10 - xiaoyu
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select

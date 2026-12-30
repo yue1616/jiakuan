@@ -12,8 +12,16 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "PCyKkjmzYMFpBAi+2jh7tV1KXpYvHEr2eKkPQwJLWmU="
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
       "server": "136.176.124.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -34,7 +42,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
       "server": "136.176.124.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -44,14 +52,6 @@
         "server_name": "xmfhlpy.com",
         "insecure": false
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "PCyKkjmzYMFpBAi+2jh7tV1KXpYvHEr2eKkPQwJLWmU="
     },
     {
       "type": "vless",
@@ -77,26 +77,21 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-      "server": "cdn.dobrotogether.fun",
+      "server": "72.56.38.83",
       "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "uuid": "1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.dobrotogether.fun",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
+        "server_name": "absolute-disaster.org",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "cdn.dobrotogether.fun"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8",
+          "short_id": ""
         }
       }
     },
@@ -124,6 +119,84 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
+      "server": "95.129.236.176",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.playremote.stream",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.playremote.stream"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
+      "server": "91.215.42.128",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu",
+      "server": "91.215.42.128",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.dobrotogether.fun",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session-ws",
+        "headers": {
+          "Host": "cdn.dobrotogether.fun"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -134,7 +207,10 @@
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu"
       ]
     },
     {
@@ -147,7 +223,10 @@
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 09 - xiaoyu",
+        "🇷🇺 俄罗斯 (Russia) 10 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 03 - xiaoyu",
-      "server": "158.173.18.208",
+      "server": "158.173.18.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇺 澳大利亚 (Australia) 04 - xiaoyu",
-      "server": "158.173.18.8",
+      "server": "158.173.18.208",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -46,27 +46,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇦🇺 澳大利亚 (Australia) 05 - xiaoyu",
-      "server": "51.161.204.242",
-      "server_port": 443,
-      "uuid": "3c778768-d511-4221-8be3-3eba45640e9e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "l0I4SmPtUDyjp1PAeSxBJ5qr9vubCOl9w3b-eDI4x24",
-          "short_id": "d432fe14bbdc17f6"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -74,8 +53,7 @@
         "🇦🇺 澳大利亚 (Australia) 01 - xiaoyu",
         "🇦🇺 澳大利亚 (Australia) 02 - xiaoyu",
         "🇦🇺 澳大利亚 (Australia) 03 - xiaoyu",
-        "🇦🇺 澳大利亚 (Australia) 04 - xiaoyu",
-        "🇦🇺 澳大利亚 (Australia) 05 - xiaoyu"
+        "🇦🇺 澳大利亚 (Australia) 04 - xiaoyu"
       ]
     },
     {
@@ -85,8 +63,7 @@
         "🇦🇺 澳大利亚 (Australia) 01 - xiaoyu",
         "🇦🇺 澳大利亚 (Australia) 02 - xiaoyu",
         "🇦🇺 澳大利亚 (Australia) 03 - xiaoyu",
-        "🇦🇺 澳大利亚 (Australia) 04 - xiaoyu",
-        "🇦🇺 澳大利亚 (Australia) 05 - xiaoyu"
+        "🇦🇺 澳大利亚 (Australia) 04 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
