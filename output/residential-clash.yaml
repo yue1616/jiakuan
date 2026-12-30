@@ -11,17 +11,13 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu
-  server: 126.25.69.241
-  port: 2082
+- name: 🇰🇷 韩国 (South Korea) 02 (家宽) - xiaoyu
+  server: 107.174.178.50
+  port: 10093
   udp: true
-  type: vmess
-  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+  type: ss
+  cipher: aes-128-gcm
+  password: zbks5bFgbYeSpZyEQ6QY0Xiw
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
   server: 42.200.230.114
   port: 443
@@ -35,27 +31,7 @@ proxies:
     short-id: f3d8f175622f37
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  server: 103.225.22.54
-  port: 56780
-  udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
-  server: 107.174.178.50
-  port: 10093
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: zbks5bFgbYeSpZyEQ6QY0Xiw
-- name: 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
+- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -63,36 +39,32 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
-  server: 123.31.38.177
-  port: 19999
+- name: 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - xiaoyu
+  server: trtn.fusetea.ir
+  port: 4050
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: 0tOUnml_H3lHtCC4DUt6FQIt4V3aU452
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
-  - 🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
-  - 🇯🇵 日本 (Japan) 02 (家宽) - xiaoyu
+  - 🇰🇷 韩国 (South Korea) 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  - 🇰🇷 韩国 (South Korea) 05 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 06 (家宽) - xiaoyu
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+  - 🇹🇷 土耳其 (Turkey) 05 (移动家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
