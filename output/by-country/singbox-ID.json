@@ -23,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -35,7 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 03 - xiaoyu",
-      "server": "87.229.48.6",
+      "server": "87.229.48.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -70,7 +70,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -93,21 +93,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaoyu",
-      "server": "87.229.48.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "hysteria2",
-      "tag": "🇮🇩 印尼 (Indonesia) 08 - xiaoyu",
+      "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaoyu",
       "server": "172.235.244.154",
       "server_port": 2443,
       "password": "b652305a-0c63-4527-8cb3-0ea582076124",
@@ -115,6 +102,27 @@
         "enabled": true,
         "server_name": "ja.freeguard.org",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇩 印尼 (Indonesia) 08 - xiaoyu",
+      "server": "3.168.50.167",
+      "server_port": 443,
+      "uuid": "41a279e7-7547-452e-9d45-fc9ab2756a12",
+      "tls": {
+        "enabled": true,
+        "server_name": "d1jcauqygny66c.cloudfront.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "httpupgrade",
+        "path": "/upvless",
+        "host": "d1jcauqygny66c.cloudfront.net"
       }
     },
     {
