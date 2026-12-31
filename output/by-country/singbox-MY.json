@@ -4,8 +4,27 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "trojan",
       "tag": "🇲🇾 马来西亚 (Malaysia) 01 - xiaoyu",
+      "server": "www.wto.org",
+      "server_port": 8443,
+      "password": "ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f",
+      "tls": {
+        "enabled": true,
+        "server_name": "jiangjc.pages.dev",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "jiangjc.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - xiaoyu",
       "server": "152.233.3.33",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,16 +32,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇲🇾 马来西亚 (Malaysia) 02 - xiaoyu",
-      "server": "151.244.14.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 03 - xiaoyu",
-      "server": "151.244.14.18",
+      "server": "151.244.14.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -36,17 +47,12 @@
       "security": "auto"
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 (Malaysia) 05 - xiaoyu",
-      "server": "152.233.3.33",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "151.244.14.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
@@ -96,6 +102,19 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇲🇾 马来西亚 (Malaysia) 09 - xiaoyu",
+      "server": "152.233.3.33",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -107,7 +126,8 @@
         "🇲🇾 马来西亚 (Malaysia) 05 - xiaoyu",
         "🇲🇾 马来西亚 (Malaysia) 06 - xiaoyu",
         "🇲🇾 马来西亚 (Malaysia) 07 - xiaoyu",
-        "🇲🇾 马来西亚 (Malaysia) 08 - xiaoyu"
+        "🇲🇾 马来西亚 (Malaysia) 08 - xiaoyu",
+        "🇲🇾 马来西亚 (Malaysia) 09 - xiaoyu"
       ]
     },
     {
@@ -121,7 +141,8 @@
         "🇲🇾 马来西亚 (Malaysia) 05 - xiaoyu",
         "🇲🇾 马来西亚 (Malaysia) 06 - xiaoyu",
         "🇲🇾 马来西亚 (Malaysia) 07 - xiaoyu",
-        "🇲🇾 马来西亚 (Malaysia) 08 - xiaoyu"
+        "🇲🇾 马来西亚 (Malaysia) 08 - xiaoyu",
+        "🇲🇾 马来西亚 (Malaysia) 09 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

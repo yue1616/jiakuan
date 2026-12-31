@@ -12,8 +12,34 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
+      "server": "136.176.125.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
+      "server": "136.176.125.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
       "server": "136.176.125.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -33,32 +59,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
-      "server": "136.176.125.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
-      "server": "136.176.125.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu",
       "server": "5.180.52.135",
@@ -68,25 +68,10 @@
       "tls": {
         "enabled": true,
         "server_name": "kz1.yndx-game.com",
-        "insecure": true,
+        "insecure": false,
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaoyu",
-      "server": "3h-kazakhstan1.09vpn.com",
-      "server_port": 80,
-      "uuid": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/vmess/",
-        "headers": {
-          "Host": "wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc"
         }
       }
     },
@@ -99,8 +84,7 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu"
       ]
     },
     {
@@ -111,8 +95,7 @@
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - xiaoyu",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - xiaoyu",
         "🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu",
-        "🇰🇿 哈萨克斯坦 (Kazakhstan) 06 - xiaoyu"
+        "🇰🇿 哈萨克斯坦 (Kazakhstan) 05 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

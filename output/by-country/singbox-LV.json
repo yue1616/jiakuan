@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 01 - xiaoyu",
-      "server": "87.82.206.16",
+      "server": "87.82.206.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -40,7 +40,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - xiaoyu",
-      "server": "87.82.206.6",
+      "server": "87.82.206.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -54,14 +54,35 @@
       "type": "shadowsocks",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - xiaoyu",
       "server": "185.135.86.175",
-      "server_port": 9068,
+      "server_port": 9017,
       "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
+      "password": "HAVAdE3nXhqA5nHp"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaoyu",
+      "server": "185.135.86.175",
+      "server_port": 9033,
+      "method": "aes-256-cfb",
+      "password": "UTJA57ypk2XKQpnm"
     },
     {
       "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - xiaoyu",
-      "server": "87.82.206.15",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - xiaoyu",
+      "server": "87.82.206.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - xiaoyu",
+      "server": "87.82.206.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -73,7 +94,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu",
+      "server": "87.82.206.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu",
       "server": "185.135.86.175",
       "server_port": 9082,
       "method": "aes-256-cfb",
@@ -81,89 +110,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - xiaoyu",
       "server": "185.135.86.175",
-      "server_port": 9017,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "HAVAdE3nXhqA5nHp"
+      "password": "mwgRg9hRq3b4Qnwb"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - xiaoyu",
-      "server": "185.135.86.175",
-      "server_port": 9033,
-      "method": "aes-256-cfb",
-      "password": "UTJA57ypk2XKQpnm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 09 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - xiaoyu",
       "server": "185.135.86.175",
       "server_port": 9007,
       "method": "aes-256-cfb",
       "password": "kSPmvwdFzGMMW5pY"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 10 - xiaoyu",
-      "server": "185.135.86.175",
-      "server_port": 9094,
-      "method": "aes-256-cfb",
-      "password": "rpgbNnU9rDDU4aWZ"
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 11 - xiaoyu",
-      "server": "87.82.206.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - xiaoyu",
-      "server": "87.82.206.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - xiaoyu",
-      "server": "195.123.208.230",
-      "server_port": 443,
-      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.ubuntu.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
-          "short_id": "0487227ce0c90d69"
-        }
-      }
-    },
-    {
       "type": "trojan",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 14 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 12 - xiaoyu",
       "server": "31.58.46.233",
       "server_port": 443,
       "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
@@ -185,21 +148,29 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 15 - xiaoyu",
-      "server": "87.82.206.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 13 - xiaoyu",
+      "server": "195.123.213.218",
+      "server_port": 443,
+      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
+          "short_id": "3893b2c91ed5b2e3"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 14 - xiaoyu",
       "server": "46.28.64.160",
       "server_port": 443,
       "uuid": "351955cd-fcd8-437a-85fa-1e8f223aa662",
@@ -220,7 +191,28 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 17 - xiaoyu",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 15 - xiaoyu",
+      "server": "195.123.208.230",
+      "server_port": 443,
+      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
+          "short_id": "0487227ce0c90d69"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu",
       "server": "31.76.104.19",
       "server_port": 2083,
       "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
@@ -236,27 +228,6 @@
       "transport": {
         "type": "ws",
         "path": "/vless-ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 18 - xiaoyu",
-      "server": "195.123.213.218",
-      "server_port": 443,
-      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
-          "short_id": "3893b2c91ed5b2e3"
-        }
       }
     },
     {
@@ -279,9 +250,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 13 - xiaoyu",
         "🇱🇻 拉脱维亚 (Latvia) 14 - xiaoyu",
         "🇱🇻 拉脱维亚 (Latvia) 15 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 17 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 18 - xiaoyu"
+        "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu"
       ]
     },
     {
@@ -303,9 +272,7 @@
         "🇱🇻 拉脱维亚 (Latvia) 13 - xiaoyu",
         "🇱🇻 拉脱维亚 (Latvia) 14 - xiaoyu",
         "🇱🇻 拉脱维亚 (Latvia) 15 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 17 - xiaoyu",
-        "🇱🇻 拉脱维亚 (Latvia) 18 - xiaoyu"
+        "🇱🇻 拉脱维亚 (Latvia) 16 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

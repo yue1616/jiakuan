@@ -12,35 +12,33 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇮 芬兰 (Finland) 02 - xiaoyu
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
   server: 107.149.35.18
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
-  server: 107.149.35.7
-  port: 52014
+- name: 🇫🇮 芬兰 (Finland) 03 - xiaoyu
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaoyu
   server: 107.149.35.15
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 (Finland) 05 - xiaoyu
+  server: 107.149.35.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -61,7 +59,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇮 芬兰 (Finland) 07 - xiaoyu
-  server: 107.149.35.16
+  server: 107.149.35.7
   port: 52014
   udp: true
   type: vless
@@ -74,6 +72,19 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 08 - xiaoyu
+  server: 107.149.35.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 09 - xiaoyu
   server: 77.83.247.149
   port: 443
   udp: true
@@ -86,37 +97,7 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 09 - xiaoyu
-  server: 65.109.219.49
-  port: 443
-  udp: true
-  type: vless
-  uuid: fc27b8cf-e2d4-4e72-a6bb-b87c73476257
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 5jZHFhjZlqvsukF_WDvL5JRukrPOyqQb144NbPJdjV4
-    short-id: e0a9a29791b649a4
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 10 - xiaoyu
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: iDtGSHvG2ia2paEC61rQrSjnKW9ac5-j
-- name: 🇫🇮 芬兰 (Finland) 11 - xiaoyu
-  server: s.vnexjet.ir
-  port: 9443
-  udp: true
-  type: vless
-  uuid: VnexVpn
-  tls: true
-  servername: s.vnexjet.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 12 - xiaoyu
   server: 144.31.150.19
   port: 443
   udp: true
@@ -129,7 +110,7 @@ proxies:
     short-id: 56cf3d9448b626bf
   servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 13 - xiaoyu
+- name: 🇫🇮 芬兰 (Finland) 11 - xiaoyu
   server: 66.151.34.234
   port: 443
   udp: true
@@ -140,6 +121,16 @@ proxies:
     public-key: 4eQItUpygXb5-K6w56pQXpYshFZs8TPSsSZhT_AA3VY
     short-id: '92'
   servername: 5post-gate.x5.ru
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 12 - xiaoyu
+  server: s.vnexjet.ir
+  port: 9443
+  udp: true
+  type: vless
+  uuid: VnexVpn
+  tls: true
+  servername: s.vnexjet.ir
+  skip-cert-verify: false
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
@@ -158,7 +149,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 10 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 11 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 12 - xiaoyu
-  - 🇫🇮 芬兰 (Finland) 13 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -176,6 +166,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 10 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 11 - xiaoyu
   - 🇫🇮 芬兰 (Finland) 12 - xiaoyu
-  - 🇫🇮 芬兰 (Finland) 13 - xiaoyu
 rules:
 - MATCH,PROXIES
