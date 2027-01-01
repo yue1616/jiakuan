@@ -5,14 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - xiaoyu
-  server: 158.173.197.18
+  server: 158.173.197.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - xiaoyu
-  server: 158.173.197.9
+  server: 158.173.197.18
   port: 19999
   udp: true
   type: ss
@@ -50,21 +50,19 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 06 - xiaoyu
-  server: 158.173.197.16
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu
   server: 158.173.197.15
   port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇪 爱沙尼亚 (Estonia) 07 - xiaoyu
+  server: 158.173.197.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -85,6 +83,32 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
+  server: 158.173.197.16
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  server: 141.0.187.228
+  port: 2083
+  udp: true
+  type: vless
+  uuid: 71b9b927-f2bd-4443-bd61-85518410be69
+  tls: true
+  servername: speedtestmark.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless-ws
+- name: 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
   server: 2.27.243.120
   port: 443
   udp: true
@@ -99,17 +123,6 @@ proxies:
     path: /
     headers:
       Host: germanyhetz.onlineblog.ir
-- name: 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
-  server: 158.173.197.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -125,6 +138,7 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -140,5 +154,6 @@ proxy-groups:
   - 🇪🇪 爱沙尼亚 (Estonia) 08 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 09 - xiaoyu
   - 🇪🇪 爱沙尼亚 (Estonia) 10 - xiaoyu
+  - 🇪🇪 爱沙尼亚 (Estonia) 11 - xiaoyu
 rules:
 - MATCH,PROXIES

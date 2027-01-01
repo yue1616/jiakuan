@@ -12,31 +12,23 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 02 - xiaoyu",
-      "server": "87.229.48.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "server": "87.229.48.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 03 - xiaoyu",
-      "server": "87.229.48.15",
-      "server_port": 11371,
+      "server": "87.229.48.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -57,7 +49,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -67,16 +59,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaoyu",
-      "server": "87.229.48.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "server": "87.229.48.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
@@ -95,7 +95,7 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 07 - xiaoyu",
-      "server": "87.229.48.6",
+      "server": "87.229.48.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -118,27 +118,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 09 - xiaoyu",
-      "server": "3.168.50.167",
-      "server_port": 443,
-      "uuid": "41a279e7-7547-452e-9d45-fc9ab2756a12",
-      "tls": {
-        "enabled": true,
-        "server_name": "d1jcauqygny66c.cloudfront.net",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "httpupgrade",
-        "path": "/upvless",
-        "host": "d1jcauqygny66c.cloudfront.net"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -150,8 +129,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - xiaoyu",
         "🇮🇩 印尼 (Indonesia) 06 - xiaoyu",
         "🇮🇩 印尼 (Indonesia) 07 - xiaoyu",
-        "🇮🇩 印尼 (Indonesia) 08 - xiaoyu",
-        "🇮🇩 印尼 (Indonesia) 09 - xiaoyu"
+        "🇮🇩 印尼 (Indonesia) 08 - xiaoyu"
       ]
     },
     {
@@ -165,8 +143,7 @@
         "🇮🇩 印尼 (Indonesia) 05 - xiaoyu",
         "🇮🇩 印尼 (Indonesia) 06 - xiaoyu",
         "🇮🇩 印尼 (Indonesia) 07 - xiaoyu",
-        "🇮🇩 印尼 (Indonesia) 08 - xiaoyu",
-        "🇮🇩 印尼 (Indonesia) 09 - xiaoyu"
+        "🇮🇩 印尼 (Indonesia) 08 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

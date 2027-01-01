@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - xiaoyu",
-      "server": "185.199.71.118",
-      "server_port": 555,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu",
       "server": "87.83.171.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,55 +13,23 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - xiaoyu",
+      "server": "masterplus.mlbaz.ir",
+      "server_port": 555,
+      "method": "2022-blake3-aes-256-gcm",
+      "password": "MAYI9GDAAX7wRA8m3vAYrYsRQ5b5h6WBeh2lkEgzNFA=:rXzaiTc3E5Lxrm1R/BA/9zjfjY3ge5N8F/tJbA0SnRA="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 (Hong Kong) 03 - xiaoyu",
-      "server": "151.247.44.9",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
-      "server": "202.81.230.109",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "O4YwsBZpivojUY8c"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu",
       "server": "151.247.44.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu",
-      "server": "103.149.183.113",
-      "server_port": 8388,
-      "method": "chacha20-ietf",
-      "password": "asd123456"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
-      "server": "103.254.108.18",
-      "server_port": 443,
-      "method": "aes-256-gcm",
-      "password": "VR9gZ7n5yC8vete4vRwn"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
-      "server": "138.199.62.226",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - xiaoyu",
       "server": "156.226.169.36",
       "server_port": 12753,
       "uuid": "e9b7976f-44c7-47c2-98cb-471481a022db",
@@ -83,66 +43,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu",
-      "server": "108.165.255.247",
-      "server_port": 443,
-      "uuid": "788e3dcd-678d-4f3b-9d05-21bba808d0a3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mqhLngU5Ca_Hl55BBlHU1QhNtMuac176HZhMpDY1vgA",
-          "short_id": "4937bba3910cddd1"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu",
-      "server": "31.57.248.176",
-      "server_port": 50160,
-      "password": "b0917015b656b3dd2286b5633af0c5c1",
-      "tls": {
-        "enabled": true,
-        "server_name": "31.57.248.176",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
-      "server": "202.146.222.89",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2fclashv8%5cu0001f1e8%5cu0001f1f3",
-        "insecure": true
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
-      "server": "151.247.44.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - xiaoyu",
       "server": "151.247.44.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -154,30 +56,9 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 15 - xiaoyu",
-      "server": "39.109.101.59",
-      "server_port": 443,
-      "uuid": "938463b7-7a71-4d2a-872b-9db71009f440",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg",
-          "short_id": "b23efa60"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 16 - xiaoyu",
-      "server": "151.247.44.17",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - xiaoyu",
+      "server": "87.83.171.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -189,28 +70,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 17 - xiaoyu",
-      "server": "39.109.101.59",
-      "server_port": 8443,
-      "uuid": "938463b7-7a71-4d2a-872b-9db71009f440",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg",
-          "short_id": "b23efa60"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 18 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 07 - xiaoyu",
       "server": "181.215.18.22",
       "server_port": 443,
       "uuid": "b0f584cf-d5a1-41db-92a5-aa5b22b24bed",
@@ -230,29 +90,20 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 19 - xiaoyu",
-      "server": "151.247.44.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 08 - xiaoyu",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252591%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252596",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 20 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 09 - xiaoyu",
       "server": "151.247.44.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -272,21 +123,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 21 - xiaoyu",
-      "server": "87.83.171.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 22 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 10 - xiaoyu",
       "server": "103.38.83.82",
       "server_port": 443,
       "uuid": "d7ceaf26-59f6-44ac-b2c5-60abd815ae3e",
@@ -307,7 +145,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 11 - xiaoyu",
       "server": "202.146.222.54",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -318,22 +156,18 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 24 - xiaoyu",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/wangcai2≡ƒç",
-        "insecure": true
-      }
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 12 - xiaoyu",
+      "server": "138.199.62.226",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "vmess",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 25 - xiaoyu",
-      "server": "151.247.44.6",
-      "server_port": 11371,
+      "tag": "🇭🇰 中国香港 (Hong Kong) 13 - xiaoyu",
+      "server": "151.247.44.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -344,28 +178,41 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 26 - xiaoyu",
-      "server": "34.92.24.42",
-      "server_port": 20000,
-      "uuid": "bb0e22f6-a0b2-4ae7-84fe-99ae256e5dbe",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 14 - xiaoyu",
+      "server": "39.109.101.59",
+      "server_port": 443,
+      "uuid": "938463b7-7a71-4d2a-872b-9db71009f440",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.intel.com",
+        "server_name": "www.microsoft.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "OSb-jo5x2NiSi019B2Y5ciM8hvQSTfeWkJeycC9E8XI",
-          "short_id": "0ed91ee678e60f8b"
+          "public_key": "gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg",
+          "short_id": "b23efa60"
         }
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 15 - xiaoyu",
+      "server": "151.247.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 27 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 16 - xiaoyu",
       "server": "103.238.227.211",
       "server_port": 21002,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -374,7 +221,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -385,27 +232,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 28 - xiaoyu",
-      "server": "103.238.227.211",
-      "server_port": 21004,
-      "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
-          "short_id": "2f34703f16523c80"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 29 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 17 - xiaoyu",
       "server": "103.238.227.211",
       "server_port": 21001,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -425,7 +252,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 30 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 18 - xiaoyu",
       "server": "103.238.227.211",
       "server_port": 21003,
       "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
@@ -445,7 +272,59 @@
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 31 - xiaoyu",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 19 - xiaoyu",
+      "server": "103.238.227.211",
+      "server_port": 21004,
+      "uuid": "52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo",
+          "short_id": "2f34703f16523c80"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 20 - xiaoyu",
+      "server": "45.153.129.65",
+      "server_port": 8313,
+      "method": "chacha20-ietf-poly1305",
+      "password": "lengyue!"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 21 - xiaoyu",
+      "server": "vpn.ruby-chatgpt.cn",
+      "server_port": 8388,
+      "method": "chacha20-ietf-poly1305",
+      "password": "FZh5icSzB5JbuesNccpBP7LL"
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 22 - xiaoyu",
+      "server": "152.32.254.68",
+      "server_port": 5010,
+      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
+      "tls": {
+        "enabled": true,
+        "server_name": "152.32.254.68",
+        "insecure": true
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu",
       "server": "85.155.149.171",
       "server_port": 443,
       "uuid": "9285b55d-ad50-4908-a1ad-9be28427c462",
@@ -462,22 +341,6 @@
           "public_key": "TA40HnnTC91oXccGREVMJzWD_eOUbD2ZNeCowk6oOh0",
           "short_id": "131762b75bb6de0e"
         }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 32 - xiaoyu",
-      "server": "152.32.254.68",
-      "server_port": 5010,
-      "password": "eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ",
-      "tls": {
-        "enabled": true,
-        "server_name": "152.32.254.68",
-        "insecure": true
-      },
-      "obfs": {
-        "type": "salamander",
-        "password": "7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9"
       }
     },
     {
@@ -507,16 +370,7 @@
         "🇭🇰 中国香港 (Hong Kong) 20 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 21 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 22 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 24 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 25 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 26 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 27 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 28 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 29 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 30 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 31 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 32 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu"
       ]
     },
     {
@@ -545,16 +399,7 @@
         "🇭🇰 中国香港 (Hong Kong) 20 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 21 - xiaoyu",
         "🇭🇰 中国香港 (Hong Kong) 22 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 24 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 25 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 26 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 27 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 28 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 29 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 30 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 31 - xiaoyu",
-        "🇭🇰 中国香港 (Hong Kong) 32 - xiaoyu"
+        "🇭🇰 中国香港 (Hong Kong) 23 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
