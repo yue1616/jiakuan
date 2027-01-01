@@ -1,0 +1,27 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇳 CN 01 - xiaoyu
+  server: 139.198.124.119
+  port: 30334
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '428774759975'
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇳 CN 01 - xiaoyu
+- name: AUTO
+  type: url-test
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇳 CN 01 - xiaoyu
+rules:
+- MATCH,PROXIES

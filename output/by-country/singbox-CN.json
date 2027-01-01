@@ -5,25 +5,25 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "🇲🇪 ME 01 - xiaoyu",
-      "server": "104.224.80.123",
-      "server_port": 48048,
+      "tag": "🇨🇳 CN 01 - xiaoyu",
+      "server": "139.198.124.119",
+      "server_port": 30334,
       "method": "chacha20-ietf-poly1305",
-      "password": "FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy"
+      "password": "428774759975"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇪 ME 01 - xiaoyu"
+        "🇨🇳 CN 01 - xiaoyu"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇪 ME 01 - xiaoyu"
+        "🇨🇳 CN 01 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

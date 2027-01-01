@@ -4,24 +4,24 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇪 ME 01 - xiaoyu
-  server: 104.224.80.123
-  port: 48048
+- name: 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu
+  server: 123.31.38.177
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: FDKQkKoUQwkcm4V4ysPLL894ZVevZujsBSw8iTzyRpdngc86FMNbWH18knxqgUJfRCTYMVZSSutTYYKTzjgfxttmLiACttBy
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇪 ME 01 - xiaoyu
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇪 ME 01 - xiaoyu
+  - 🇻🇳 越南 (Vietnam) 01 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES
