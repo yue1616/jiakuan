@@ -25,19 +25,32 @@ proxies:
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
 - name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  server: 103.225.22.54
-  port: 56780
+  server: 42.200.230.114
+  port: 443
   udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9yekigKaUTSYpxtiZ0LFCP7Axfy9s-TCHhX4wY0lZGA
+    short-id: f3d8f175622f37
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
+  server: 209.9.201.184
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
   server: iikk.j7qe.47mb.a.rros.cc
   port: 9444
   udp: true
@@ -53,7 +66,8 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,6 +76,7 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 02 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 04 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

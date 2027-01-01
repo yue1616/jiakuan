@@ -12,8 +12,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 02 - xiaoyu",
+      "server": "136.176.124.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
       "server": "136.176.124.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,27 +47,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "XucGhpfovQDF/VZJON+XMOWBTZ19Pv+NwU8n1pr6sRw="
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
-      "server": "81.163.22.114",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "oecxdhvdfbmwptoldi.fcloudservices.lat",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
+      "password": "HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ="
     },
     {
       "type": "vless",
@@ -79,6 +84,9 @@
         "enabled": true,
         "server_name": "cdn.playremote.stream",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -93,47 +101,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-      "server": "136.176.124.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu",
-      "server": "russia-tcp.h1.vpnprime.ru",
-      "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-      "tls": {
-        "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -143,9 +110,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu"
       ]
     },
     {
@@ -157,9 +122,7 @@
         "🇷🇺 俄罗斯 (Russia) 03 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 04 - xiaoyu",
         "🇷🇺 俄罗斯 (Russia) 05 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 07 - xiaoyu",
-        "🇷🇺 俄罗斯 (Russia) 08 - xiaoyu"
+        "🇷🇺 俄罗斯 (Russia) 06 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,6 +12,19 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇷🇺 俄罗斯 (Russia) 02 - xiaoyu
+  server: 136.176.124.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
   server: 136.176.124.8
   port: 1270
   udp: true
@@ -22,23 +35,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaoyu
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: XucGhpfovQDF/VZJON+XMOWBTZ19Pv+NwU8n1pr6sRw=
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
-  server: 81.163.22.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: oecxdhvdfbmwptoldi.fcloudservices.lat
-  skip-cert-verify: false
-  client-fingerprint: ios
+  password: HQW9+LRPACRMivwHJBH1voKp59L5IyIHjY7tKvupBYQ=
 - name: 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   server: 84.75.64.108
   port: 443
@@ -67,31 +70,6 @@ proxies:
     path: /session-ws
     headers:
       Host: cdn.playremote.stream
-- name: 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  server: 136.176.124.7
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
-  server: russia-tcp.h1.vpnprime.ru
-  port: 443
-  udp: true
-  type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-  tls: true
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -103,8 +81,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -116,7 +92,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 05 - xiaoyu
   - 🇷🇺 俄罗斯 (Russia) 06 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 07 - xiaoyu
-  - 🇷🇺 俄罗斯 (Russia) 08 - xiaoyu
 rules:
 - MATCH,PROXIES
