@@ -30,8 +30,8 @@
     {
       "type": "vmess",
       "tag": "🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu",
-      "server": "172.111.130.8",
-      "server_port": 1270,
+      "server": "172.111.130.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -52,7 +52,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
@@ -64,7 +64,7 @@
     {
       "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
-      "server": "172.111.130.16",
+      "server": "172.111.130.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -73,7 +73,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -96,37 +96,43 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
-      "server": "172.111.130.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - xiaoyu",
-      "server": "172.111.130.6",
-      "server_port": 11371,
+      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
+      "server": "172.111.130.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - xiaoyu",
+      "server": "82.148.239.211",
+      "server_port": 443,
+      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "tls": {
+        "enabled": true,
+        "server_name": "de10-ru.node.aleque-cdn.net",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/entry/aleque/de10",
+        "headers": {
+          "Host": "de10-ru.node.aleque-cdn.net"
+        }
       }
     },
     {
