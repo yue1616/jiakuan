@@ -53,17 +53,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇿 新西兰 (New Zealand) 06 - xiaoyu
-  server: 151.241.36.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇳🇿 新西兰 (New Zealand) 07 - xiaoyu
   server: 151.241.36.6
   port: 11371
   udp: true
@@ -74,8 +63,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇳🇿 新西兰 (New Zealand) 07 - xiaoyu
+  server: 151.241.36.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇳🇿 新西兰 (New Zealand) 08 - xiaoyu
-  server: 151.241.36.16
+  server: 151.241.36.7
   port: 52014
   udp: true
   type: vless
@@ -88,7 +88,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇳🇿 新西兰 (New Zealand) 09 - xiaoyu
-  server: 151.241.36.7
+  server: 151.241.36.16
   port: 52014
   udp: true
   type: vless

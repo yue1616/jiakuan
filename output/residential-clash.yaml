@@ -4,53 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
-  server: 87.82.61.108
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  server: 103.225.22.54
-  port: 56780
-  udp: true
-  type: vmess
-  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
-    headers:
-      Host: www.bing.com
-- name: 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
-  server: ercefigyhlynzpzaax.ffssslsonline.buzz
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
-    short-id: 586d97f1697041
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
-  server: 209.9.201.184
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
-    short-id: e9d638b375f67e5b
-  servername: fastcdn.hoyoverse.com
-  client-fingerprint: ios
-- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
+- name: 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
   server: 154.9.247.40
   port: 443
   udp: true
@@ -63,7 +17,20 @@ proxies:
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaoyu
+  server: 87.82.61.106
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
   server: 42.200.230.114
   port: 443
   udp: true
@@ -76,36 +43,66 @@ proxies:
     short-id: f3d8f175622f37
   servername: fastcdn.hoyoverse.com
   client-fingerprint: ios
-- name: 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
-  server: 123.31.38.177
-  port: 19999
+- name: 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
+  server: 103.225.22.54
+  port: 56780
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: 17e42a50-debe-461d-91ea-0fca3b99fb9f
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /17e42a50-debe-461d-91ea-0fca3b99fb9f-vm
+    headers:
+      Host: www.bing.com
+- name: 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
+  server: ercefigyhlynzpzaax.ffssslsonline.buzz
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: zgkTzXOw0NXuaQVKrsWDyMf63cnJ8vuXSctDRDWIYxg
+    short-id: 586d97f1697041
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
+- name: 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
+  server: 209.9.201.184
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6fd67056-b936-4e7c-bf43-fc4b69c965d8
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: k3nlGRWkGBxBsj97xuUU2n50Z2tcSpwVwp343h-6f3A
+    short-id: e9d638b375f67e5b
+  servername: fastcdn.hoyoverse.com
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) - xiaoyu
-  - 🇭🇰 中国香港 (Hong Kong) 02 (家宽) - xiaoyu
-  - 🇹🇼 中国台湾 (Taiwan) 03 (家宽) - xiaoyu
+  - 🇹🇼 中国台湾 (Taiwan) 01 (家宽) - xiaoyu
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) - xiaoyu
+  - 🇭🇰 中国香港 (Hong Kong) 03 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 04 (家宽) - xiaoyu
   - 🇹🇼 中国台湾 (Taiwan) 05 (家宽) - xiaoyu
   - 🇭🇰 中国香港 (Hong Kong) 06 (家宽) - xiaoyu
-  - 🇻🇳 越南 (Vietnam) 07 (家宽) - xiaoyu
 rules:
 - MATCH,PROXIES

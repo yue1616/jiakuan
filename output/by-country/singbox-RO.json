@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 01 - xiaoyu",
-      "server": "149.102.239.195",
+      "server": "172.111.130.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇴 罗马尼亚 (Romania) 02 - xiaoyu",
-      "server": "172.111.130.9",
+      "server": "149.102.239.195",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -28,8 +28,29 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇷🇴 罗马尼亚 (Romania) 04 - xiaoyu",
+      "server": "172.111.130.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
       "server": "172.111.130.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -41,50 +62,8 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
-      "server": "46.28.67.55",
-      "server_port": 443,
-      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
-          "short_id": "d06d78e974491b6e"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
-      "server": "172.111.130.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
       "server": "172.111.130.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -97,7 +76,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu",
       "server": "172.111.130.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -110,55 +89,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 09 - xiaoyu",
-      "server": "82.148.239.211",
+      "tag": "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
+      "server": "46.28.67.55",
       "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
+      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de10-ru.node.aleque-cdn.net",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/entry/aleque/de10",
-        "headers": {
-          "Host": "de10-ru.node.aleque-cdn.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 10 - xiaoyu",
-      "server": "178.236.254.198",
-      "server_port": 443,
-      "uuid": "bbc9327b-666a-42c2-b6df-0e41f4ca2322",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl4-ru.node.aleque-cdn.net",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
+          "fingerprint": ""
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/entry/aleque/nl4",
-        "headers": {
-          "Host": "nl4-ru.node.aleque-cdn.net"
+          "public_key": "i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU",
+          "short_id": "d06d78e974491b6e"
         }
       }
     },
@@ -174,9 +120,7 @@
         "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 09 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 10 - xiaoyu"
+        "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu"
       ]
     },
     {
@@ -190,9 +134,7 @@
         "🇷🇴 罗马尼亚 (Romania) 05 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 06 - xiaoyu",
         "🇷🇴 罗马尼亚 (Romania) 07 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 09 - xiaoyu",
-        "🇷🇴 罗马尼亚 (Romania) 10 - xiaoyu"
+        "🇷🇴 罗马尼亚 (Romania) 08 - xiaoyu"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
